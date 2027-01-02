@@ -15187,6 +15187,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "badminton-scoreboard",
+    category: "games",
+    icon: "shuttlecock",
+    tags: [
+      "badminton scoreboard",
+      "badminton score keeper",
+      "badminton scoring",
+      "15 points",
+      "21 points",
+      "rally scoring",
+      "service court",
+      "singles",
+      "doubles",
+    ],
+    locales: {
+      ar: {
+        name: "لوحة نتائج الريشة الطائرة",
+        description:
+          "سجّل نقاط الريشة الطائرة بنظام 15 أو 21 نقطة للشوط. تابع الطرف المرسل ومربع الإرسال الأيمن أو الأيسر وتبديل جانبي الملعب ونتيجة المباراة بملء الشاشة.",
+      },
+      de: {
+        name: "Badminton-Anzeigetafel",
+        description:
+          "Zähle beim Badminton Sätze bis 15 oder 21 Punkte. Verfolge im Vollbild, wer von rechts oder links aufschlägt, wann die Seiten wechseln und wie das Spiel ausgeht.",
+      },
+      en: {
+        name: "Badminton Scoreboard",
+        description:
+          "Keep badminton scores in 15- or 21-point games. Track the serving side, left or right service court, changes of ends and match results in full screen.",
+      },
+      es: {
+        name: "Marcador de bádminton",
+        description:
+          "Lleva el marcador de bádminton en sets de 15 o 21 puntos. Consulta quién saca y desde qué lado, los cambios de campo y el resultado a pantalla completa.",
+      },
+      fr: {
+        name: "Tableau de score de badminton",
+        description:
+          "Comptez les points au badminton en sets de 15 ou 21 points. Suivez en plein écran le camp au service, la zone de service, les changements de côté et le résultat du match.",
+      },
+      he: {
+        name: "לוח תוצאות בדמינטון",
+        description:
+          "רשמו תוצאות בדמינטון במערכות של 15 או 21 נקודות. עקבו במסך מלא אחר הצד המגיש, משבצת ההגשה מימין או משמאל, חילופי הצדדים ותוצאת המשחק.",
+      },
+      hi: {
+        name: "बैडमिंटन स्कोरबोर्ड",
+        description:
+          "बैडमिंटन में 15 या 21 अंक के गेम का स्कोर रखें। फ़ुल स्क्रीन पर सर्विस करने वाली टीम, दायाँ या बायाँ सर्विस कोर्ट, छोर बदलने का समय और मैच का नतीजा देखें।",
+      },
+      id: {
+        name: "Papan Skor Bulu Tangkis",
+        description:
+          "Catat skor bulu tangkis untuk gim 15 atau 21 poin. Pantau pihak yang melakukan servis, bidang servis kiri atau kanan, pergantian tempat, dan hasil pertandingan dalam layar penuh.",
+      },
+      it: {
+        name: "Segnapunti per il badminton",
+        description:
+          "Tieni il punteggio del badminton con set a 15 o 21 punti. Segui a schermo intero chi serve, l’area di servizio destra o sinistra, i cambi di campo e il risultato.",
+      },
+      ja: {
+        name: "バドミントンスコアボード",
+        description:
+          "バドミントンのシングルスとダブルスを15点制・21点制で記録。サービス権のあるサイド、左右のサービスコート、チェンジエンドのタイミング、試合結果を全画面で確認できます。",
+      },
+      ko: {
+        name: "배드민턴 점수판",
+        description:
+          "배드민턴 단식과 복식 경기를 15점제 또는 21점제로 기록하세요. 서브권이 있는 팀과 왼쪽 또는 오른쪽 서비스 코트, 코트 교대 시점, 경기 결과를 전체 화면으로 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Papan Skor Badminton",
+        description:
+          "Catat skor badminton bagi set 15 atau 21 mata. Pantau pihak yang membuat servis, petak servis kiri atau kanan, pertukaran tempat dan keputusan perlawanan pada skrin penuh.",
+      },
+      nl: {
+        name: "Badmintonscorebord",
+        description:
+          "Houd de stand bij in badmintonwedstrijden met games tot 15 of 21 punten. Bekijk op volledig scherm wie serveert, het linker of rechter serveervak, de kantwissels en de uitslag.",
+      },
+      no: {
+        name: "Resultattavle for badminton",
+        description:
+          "Før poeng i badmintonsett til 15 eller 21. Se hvem som server, høyre eller venstre servefelt, sidebytter og kampresultatet i fullskjerm.",
+      },
+      pl: {
+        name: "Tablica wyników do badmintona",
+        description:
+          "Licz punkty w setach do 15 lub 21 punktów. Na pełnym ekranie sprawdzisz, kto serwuje, z którego pola, kiedy następuje zmiana stron i jaki jest wynik meczu.",
+      },
+      pt: {
+        name: "Placar de badminton",
+        description:
+          "Marque os pontos de badminton em sets de 15 ou 21 pontos. Veja em tela cheia quem saca, a área de saque à esquerda ou à direita, as trocas de lado e o resultado da partida.",
+      },
+      ru: {
+        name: "Табло для бадминтона",
+        description:
+          "Ведите счёт в геймах до 15 или 21 очка. В полноэкранном режиме следите за подающей стороной, левым и правым полями подачи, сменой сторон и результатом матча.",
+      },
+      sv: {
+        name: "Resultattavla för badminton",
+        description:
+          "Räkna poäng i badminton med set till 15 eller 21 poäng. Se vem som servar, höger eller vänster serveruta, sidbyten och matchresultat i helskärm.",
+      },
+      th: {
+        name: "กระดานคะแนนแบดมินตัน",
+        description:
+          "นับคะแนนแบดมินตันประเภทเดี่ยวและคู่แบบเกมละ 15 หรือ 21 แต้ม ดูฝ่ายที่เสิร์ฟ เขตเสิร์ฟซ้ายหรือขวา จังหวะเปลี่ยนแดน และผลการแข่งขันแบบเต็มหน้าจอ",
+      },
+      tr: {
+        name: "Badminton skor tablosu",
+        description:
+          "Badmintonda 15 veya 21 sayılık setlerin skorunu tutun. Servis atan tarafı, sağ veya sol servis alanını, saha değişimlerini ve maç sonucunu tam ekranda takip edin.",
+      },
+      vi: {
+        name: "Bảng điểm cầu lông",
+        description:
+          "Ghi điểm cầu lông đơn hoặc đôi theo thể thức 15 hoặc 21 điểm mỗi ván. Theo dõi bên giao cầu, ô giao cầu trái hoặc phải, thời điểm đổi sân và kết quả ở chế độ toàn màn hình.",
+      },
+      "zh-CN": {
+        name: "羽毛球计分板",
+        description:
+          "在线记录羽毛球单打或双打比分，支持 15 分制和 21 分制。全屏查看发球方、左右发球区、交换场地提示和比赛结果。",
+      },
+      "zh-TW": {
+        name: "羽球計分板",
+        description:
+          "線上記錄羽球單打或雙打比數，支援 15 分制與 21 分制。全螢幕查看發球方、左右發球區、換邊提示及比賽結果。",
+      },
+    },
+    relatedTools: [
+      "online-scoreboard",
+      "tournament-bracket-scheduler",
+      "table-tennis-scoreboard",
+      "volleyball-scoreboard",
+    ],
+  },
+  {
     slug: "bakers-percentage-calculator",
     category: "math",
     icon: "wheat",
@@ -253755,6 +253894,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "unit-converter",
       "gpx-viewer",
       "sunrise-sunset-calculator",
+    ],
+  },
+  "badminton-scoreboard": {
+    slug: "badminton-scoreboard",
+    category: "games",
+    icon: "shuttlecock",
+    tags: [
+      "badminton scoreboard",
+      "badminton score keeper",
+      "badminton scoring",
+      "15 points",
+      "21 points",
+      "rally scoring",
+      "service court",
+      "singles",
+      "doubles",
+    ],
+    locales: {
+      ar: {
+        name: "لوحة نتائج الريشة الطائرة",
+        description:
+          "سجّل نقاط الريشة الطائرة بنظام 15 أو 21 نقطة للشوط. تابع الطرف المرسل ومربع الإرسال الأيمن أو الأيسر وتبديل جانبي الملعب ونتيجة المباراة بملء الشاشة.",
+      },
+      de: {
+        name: "Badminton-Anzeigetafel",
+        description:
+          "Zähle beim Badminton Sätze bis 15 oder 21 Punkte. Verfolge im Vollbild, wer von rechts oder links aufschlägt, wann die Seiten wechseln und wie das Spiel ausgeht.",
+      },
+      en: {
+        name: "Badminton Scoreboard",
+        description:
+          "Keep badminton scores in 15- or 21-point games. Track the serving side, left or right service court, changes of ends and match results in full screen.",
+      },
+      es: {
+        name: "Marcador de bádminton",
+        description:
+          "Lleva el marcador de bádminton en sets de 15 o 21 puntos. Consulta quién saca y desde qué lado, los cambios de campo y el resultado a pantalla completa.",
+      },
+      fr: {
+        name: "Tableau de score de badminton",
+        description:
+          "Comptez les points au badminton en sets de 15 ou 21 points. Suivez en plein écran le camp au service, la zone de service, les changements de côté et le résultat du match.",
+      },
+      he: {
+        name: "לוח תוצאות בדמינטון",
+        description:
+          "רשמו תוצאות בדמינטון במערכות של 15 או 21 נקודות. עקבו במסך מלא אחר הצד המגיש, משבצת ההגשה מימין או משמאל, חילופי הצדדים ותוצאת המשחק.",
+      },
+      hi: {
+        name: "बैडमिंटन स्कोरबोर्ड",
+        description:
+          "बैडमिंटन में 15 या 21 अंक के गेम का स्कोर रखें। फ़ुल स्क्रीन पर सर्विस करने वाली टीम, दायाँ या बायाँ सर्विस कोर्ट, छोर बदलने का समय और मैच का नतीजा देखें।",
+      },
+      id: {
+        name: "Papan Skor Bulu Tangkis",
+        description:
+          "Catat skor bulu tangkis untuk gim 15 atau 21 poin. Pantau pihak yang melakukan servis, bidang servis kiri atau kanan, pergantian tempat, dan hasil pertandingan dalam layar penuh.",
+      },
+      it: {
+        name: "Segnapunti per il badminton",
+        description:
+          "Tieni il punteggio del badminton con set a 15 o 21 punti. Segui a schermo intero chi serve, l’area di servizio destra o sinistra, i cambi di campo e il risultato.",
+      },
+      ja: {
+        name: "バドミントンスコアボード",
+        description:
+          "バドミントンのシングルスとダブルスを15点制・21点制で記録。サービス権のあるサイド、左右のサービスコート、チェンジエンドのタイミング、試合結果を全画面で確認できます。",
+      },
+      ko: {
+        name: "배드민턴 점수판",
+        description:
+          "배드민턴 단식과 복식 경기를 15점제 또는 21점제로 기록하세요. 서브권이 있는 팀과 왼쪽 또는 오른쪽 서비스 코트, 코트 교대 시점, 경기 결과를 전체 화면으로 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Papan Skor Badminton",
+        description:
+          "Catat skor badminton bagi set 15 atau 21 mata. Pantau pihak yang membuat servis, petak servis kiri atau kanan, pertukaran tempat dan keputusan perlawanan pada skrin penuh.",
+      },
+      nl: {
+        name: "Badmintonscorebord",
+        description:
+          "Houd de stand bij in badmintonwedstrijden met games tot 15 of 21 punten. Bekijk op volledig scherm wie serveert, het linker of rechter serveervak, de kantwissels en de uitslag.",
+      },
+      no: {
+        name: "Resultattavle for badminton",
+        description:
+          "Før poeng i badmintonsett til 15 eller 21. Se hvem som server, høyre eller venstre servefelt, sidebytter og kampresultatet i fullskjerm.",
+      },
+      pl: {
+        name: "Tablica wyników do badmintona",
+        description:
+          "Licz punkty w setach do 15 lub 21 punktów. Na pełnym ekranie sprawdzisz, kto serwuje, z którego pola, kiedy następuje zmiana stron i jaki jest wynik meczu.",
+      },
+      pt: {
+        name: "Placar de badminton",
+        description:
+          "Marque os pontos de badminton em sets de 15 ou 21 pontos. Veja em tela cheia quem saca, a área de saque à esquerda ou à direita, as trocas de lado e o resultado da partida.",
+      },
+      ru: {
+        name: "Табло для бадминтона",
+        description:
+          "Ведите счёт в геймах до 15 или 21 очка. В полноэкранном режиме следите за подающей стороной, левым и правым полями подачи, сменой сторон и результатом матча.",
+      },
+      sv: {
+        name: "Resultattavla för badminton",
+        description:
+          "Räkna poäng i badminton med set till 15 eller 21 poäng. Se vem som servar, höger eller vänster serveruta, sidbyten och matchresultat i helskärm.",
+      },
+      th: {
+        name: "กระดานคะแนนแบดมินตัน",
+        description:
+          "นับคะแนนแบดมินตันประเภทเดี่ยวและคู่แบบเกมละ 15 หรือ 21 แต้ม ดูฝ่ายที่เสิร์ฟ เขตเสิร์ฟซ้ายหรือขวา จังหวะเปลี่ยนแดน และผลการแข่งขันแบบเต็มหน้าจอ",
+      },
+      tr: {
+        name: "Badminton skor tablosu",
+        description:
+          "Badmintonda 15 veya 21 sayılık setlerin skorunu tutun. Servis atan tarafı, sağ veya sol servis alanını, saha değişimlerini ve maç sonucunu tam ekranda takip edin.",
+      },
+      vi: {
+        name: "Bảng điểm cầu lông",
+        description:
+          "Ghi điểm cầu lông đơn hoặc đôi theo thể thức 15 hoặc 21 điểm mỗi ván. Theo dõi bên giao cầu, ô giao cầu trái hoặc phải, thời điểm đổi sân và kết quả ở chế độ toàn màn hình.",
+      },
+      "zh-CN": {
+        name: "羽毛球计分板",
+        description:
+          "在线记录羽毛球单打或双打比分，支持 15 分制和 21 分制。全屏查看发球方、左右发球区、交换场地提示和比赛结果。",
+      },
+      "zh-TW": {
+        name: "羽球計分板",
+        description:
+          "線上記錄羽球單打或雙打比數，支援 15 分制與 21 分制。全螢幕查看發球方、左右發球區、換邊提示及比賽結果。",
+      },
+    },
+    relatedTools: [
+      "online-scoreboard",
+      "tournament-bracket-scheduler",
+      "table-tennis-scoreboard",
+      "volleyball-scoreboard",
     ],
   },
   "bakers-percentage-calculator": {

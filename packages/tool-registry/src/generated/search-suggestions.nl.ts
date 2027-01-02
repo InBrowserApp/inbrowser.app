@@ -563,6 +563,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "backpacking-weight-calculator",
   },
   {
+    category: "games",
+    name: "Badmintonscorebord",
+    slug: "badminton-scoreboard",
+  },
+  {
     category: "math",
     name: "Bakkerspercentage berekenen",
     slug: "bakers-percentage-calculator",

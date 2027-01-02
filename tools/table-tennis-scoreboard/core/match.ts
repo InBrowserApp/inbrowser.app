@@ -1,4 +1,4 @@
-export type Player = 0 | 1
+type Player = 0 | 1
 type Pair = [number, number]
 
 export type Match = {
@@ -39,7 +39,7 @@ export function restore(raw: string | null): Match {
   return initial
 }
 
-export function other(i: Player): Player {
+function other(i: Player): Player {
   return i === 0 ? 1 : 0
 }
 

@@ -152,6 +152,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "azw3-to-pdf-converter": () => import("@tool/azw3-to-pdf-converter/page"),
   "backpacking-weight-calculator": () =>
     import("@tool/backpacking-weight-calculator/page"),
+  "badminton-scoreboard": () => import("@tool/badminton-scoreboard/page"),
   "bakers-percentage-calculator": () =>
     import("@tool/bakers-percentage-calculator/page"),
   "balance-transfer-calculator": () =>
