@@ -55,7 +55,7 @@ test("keeps full coupon periods and localized inputs, including exact ties", () 
       {
         frequency: "quarterly",
         years: "０，２５",
-        rate: "๐,๐๐๐๒",
+        rate: "０，０００２",
         ytm: "0",
         shift: "＋０",
       },
@@ -94,4 +94,25 @@ test("rejects malformed rates, fractional basis points, ranges and partial perio
     { shift: "" },
   ])
     expect(calc(input).result).toBeNull()
+})
+test("accepts pasted localized percentages only in rate fields", () => {
+  for (const [lang, ytm] of [
+    ["en", "-2.0000%"],
+    ["fr", "−2,0000 %"],
+    ["tr", "-%2,0000"],
+    ["th", "-๒.๐๐๐๐%"],
+    ["ar", "-٢٫٠٠٠٠٪"],
+  ] as const) {
+    expect(calc({ ytm, rate: "５％" }, lang).result).toEqual(
+      calc({ ytm: "-2" }, lang).result
+    )
+  }
+  expect(
+    calc({ rate: "5%%", ytm: "%2%", years: "5%", shift: "1%" }).errors
+  ).toEqual({
+    rate: "rateError",
+    ytm: "ytmError",
+    years: "yearsError",
+    shift: "shiftError",
+  })
 })

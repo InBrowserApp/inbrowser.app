@@ -51,7 +51,7 @@ export default function BondDurationCalculator({
   const copy = result
     ? [
         ...fields.map((k) =>
-          line(m[k], k === "frequency" ? m[input.frequency] : input[k])
+          line(m[k], k === "frequency" ? m[input.frequency] : input[k].trim())
         ),
         line(m.modified, result.modified),
         ...rows.map((k) => line(m[k], result[k])),
@@ -121,7 +121,11 @@ export default function BondDurationCalculator({
                 className="h-11 tabular-nums md:text-base"
                 value={input[k]}
                 aria-invalid={!!error}
-                aria-describedby={error ? id + k + "error" : undefined}
+                aria-describedby={
+                  [error && id + k + "error", k === "shift" && id + "hint"]
+                    .filter(Boolean)
+                    .join(" ") || undefined
+                }
                 onChange={(e) =>
                   setInput({
                     ...input,
@@ -141,7 +145,9 @@ export default function BondDurationCalculator({
             </div>
           )
         })}
-        <p className="text-sm text-muted-foreground">{m.hint}</p>
+        <p id={id + "hint"} className="text-sm text-muted-foreground">
+          {m.hint}
+        </p>
       </fieldset>
       <section className="grid min-w-0 gap-3 rounded-xl border bg-card p-4 sm:p-5">
         <div className="flex flex-wrap items-center justify-between gap-2">

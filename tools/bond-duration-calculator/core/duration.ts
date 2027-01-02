@@ -7,7 +7,8 @@ type Field = Exclude<(typeof fields)[number], "frequency">
 export type Entries = Record<Field, string> & {
   frequency: keyof typeof periods
 }
-const scale = 1_000_000n // Rates as fractions, in steps of 0.0001 percentage point.
+const inputScale = 10_000n
+const scale = 100n * inputScale // Rates as fractions, in steps of 0.0001 percentage point.
 
 // Discount backwards, keeping price and time-weighted price over the same
 // denominator. Each coupon is rate/base of par and principal is paid once.
@@ -31,17 +32,18 @@ export function calculate(input: Entries, lang: string) {
   function read(key: Field) {
     const raw = input[key].trim()
     if (!raw) return null
-    const parsed =
-      raw.length > 32
-        ? null
-        : parseDecimalText(
-            raw
-              .replace(/[０-９．，＋－]/g, (c) => c.normalize("NFKC"))
-              .replace(/−/g, "-")
-              .replace(/[๐-๙]/g, (c) => String(c.charCodeAt(0) - 0xe50)),
-            lang,
-            { allowGrouping: false }
-          )
+    if (raw.length > 32) {
+      errors[key] = `${key}Error`
+      return null
+    }
+    let text = raw
+      .replace(/[０-９．，＋－％]/g, (c) => c.normalize("NFKC"))
+      .replace(/−/g, "-")
+    if (key === "rate" || key === "ytm") {
+      // Intl places the percent sign before the digits in Turkish.
+      text = text.replace(/^([+-]?)[%٪](?=\d)|[%٪]$/u, "$1")
+    }
+    const parsed = parseDecimalText(text, lang, { allowGrouping: false })
     if (
       parsed?.kind === "valid" &&
       /^[+-]?\d{1,8}(?:\.\d{0,4})?$/.test(parsed.value)
@@ -49,13 +51,23 @@ export function calculate(input: Entries, lang: string) {
       const [whole, fraction = ""] = parsed.value.split(".")
       const n = BigInt(whole + fraction.padEnd(4, "0"))
       if (key === "shift") {
-        if (n % 10000n === 0n && n >= -5n * scale && n <= 5n * scale)
+        if (
+          n % inputScale === 0n &&
+          n >= -500n * inputScale &&
+          n <= 500n * inputScale
+        )
           return n / 100n
       } else if (key === "years") {
-        if (n > 0n && n <= scale && (n * frequency) % 10000n === 0n)
-          return (n * frequency) / 10000n
+        if (
+          n > 0n &&
+          n <= 100n * inputScale &&
+          (n * frequency) % inputScale === 0n
+        )
+          return (n * frequency) / inputScale
       } else if (
-        key === "rate" ? n >= 0n && n <= scale : n >= -50000n && n <= 500000n
+        key === "rate"
+          ? n >= 0n && n <= 100n * inputScale
+          : n >= -5n * inputScale && n <= 50n * inputScale
       )
         return n
     }
@@ -82,7 +94,7 @@ export function calculate(input: Entries, lang: string) {
   })
   function format(n: bigint, d: bigint, pct = false) {
     const magnitude = n < 0n ? -n : n
-    const rounded = (magnitude * (pct ? scale : 10000n) + d / 2n) / d
+    const rounded = (magnitude * (pct ? scale : inputScale) + d / 2n) / d
     const digits = n < 0n ? -rounded : rounded
     if (pct) return percent.format(`${digits}e-6` as `${number}`)
     if (!rounded) return "< " + money.format(0.0001)
