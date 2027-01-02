@@ -87,3 +87,17 @@ test("shows an error when a worker cannot start", () => {
   fireEvent.click(screen.getByText(m.example))
   expect(screen.getByText(m.error)).toBeTruthy()
 })
+
+test("prevents folder autolinks, ignores directional overrides and keeps joined emoji", async () => {
+  const data = await convert(
+    file(
+      '<dl><h3>www.example.org foo@example.org</h3><dl><a href="https://example.org/">\u200b\u202e</a><a href="https://example.org/x">👩‍🔧\u202e</a><h3>\u200b</h3><dl></dl></dl></dl>'
+    )
+  )
+  expect(data).toEqual({
+    total: 2,
+    skipped: 0,
+    markdown:
+      "- **www\\.example\\.org foo\\@example\\.org**\n  - [https://example.org/](<https://example.org/>)\n  - [👩‍🔧](<https://example.org/x>)\n  - **…**\n",
+  })
+})
