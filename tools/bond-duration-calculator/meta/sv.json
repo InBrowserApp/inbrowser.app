@@ -1,0 +1,4 @@
+{
+  "name": "Beräkna duration för obligationer",
+  "description": "Beräkna modifierad duration, Macaulay-duration och obligationskurs per 100 i nominellt belopp. Jämför den uppskattade kurseffekten av ändrat avkastningskrav med en fullständig omvärdering."
+}

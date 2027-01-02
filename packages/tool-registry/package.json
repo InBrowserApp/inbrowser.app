@@ -183,6 +183,7 @@
     "@tool/body-fat-calculator": "workspace:*",
     "@tool/body-surface-area-calculator": "workspace:*",
     "@tool/bolt-circle-calculator": "workspace:*",
+    "@tool/bond-duration-calculator": "workspace:*",
     "@tool/bond-yield-calculator": "workspace:*",
     "@tool/book-spine-width-calculator": "workspace:*",
     "@tool/bookmarks-html-generator": "workspace:*",

@@ -1,0 +1,4 @@
+{
+  "name": "Tahvil Durasyonu Hesaplama",
+  "description": "Düzeltilmiş durasyonu, Macaulay durasyonunu ve 100 birim nominal değer için tahvil fiyatını hesaplayın. Getiri değişiminin tahmini etkisini yeniden fiyatlama sonucuyla karşılaştırın."
+}

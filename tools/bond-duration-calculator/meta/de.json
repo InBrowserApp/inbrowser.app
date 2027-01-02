@@ -1,0 +1,4 @@
+{
+  "name": "Duration von Anleihen berechnen",
+  "description": "Berechnen Sie die modifizierte Duration, die Macaulay-Duration und den Kurs je 100 Nennwert. Vergleichen Sie die geschätzte Kursänderung mit einer vollständigen Neubewertung."
+}

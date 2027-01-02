@@ -884,6 +884,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "债券久期计算器",
+    slug: "bond-duration-calculator",
+  },
+  {
+    category: "finance",
     name: "债券收益率计算器",
     slug: "bond-yield-calculator",
   },

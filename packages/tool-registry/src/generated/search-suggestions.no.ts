@@ -884,6 +884,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Durasjonskalkulator for obligasjoner",
+    slug: "bond-duration-calculator",
+  },
+  {
+    category: "finance",
     name: "Beregn avkastning på obligasjoner",
     slug: "bond-yield-calculator",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "Bond Duration Calculator",
+  "description": "Calculate modified duration, Macaulay duration and bond price per 100 of face value. Compare the estimated impact of a yield change with full bond repricing."
+}

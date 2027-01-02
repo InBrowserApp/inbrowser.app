@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de duración de bonos",
+  "description": "Calcula la duración modificada, la duración de Macaulay y el precio por cada 100 de nominal. Compara el efecto estimado de un cambio de rendimiento con el nuevo precio calculado."
+}

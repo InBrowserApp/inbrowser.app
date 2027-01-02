@@ -884,6 +884,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Калькулятор дюрации облигации",
+    slug: "bond-duration-calculator",
+  },
+  {
+    category: "finance",
     name: "Калькулятор доходности облигаций",
     slug: "bond-yield-calculator",
   },

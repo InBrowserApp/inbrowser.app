@@ -884,6 +884,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "حاسبة مدة السند",
+    slug: "bond-duration-calculator",
+  },
+  {
+    category: "finance",
     name: "حاسبة عائد السندات",
     slug: "bond-yield-calculator",
   },

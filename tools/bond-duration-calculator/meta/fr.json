@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de duration obligataire",
+  "description": "Calculez la duration modifiée, la duration de Macaulay et le prix pour 100 de nominal. Comparez l’effet estimé d’une variation du rendement au résultat d’une réévaluation complète."
+}

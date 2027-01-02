@@ -884,6 +884,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "채권 듀레이션 계산기",
+    slug: "bond-duration-calculator",
+  },
+  {
+    category: "finance",
     name: "채권 수익률 계산기",
     slug: "bond-yield-calculator",
   },
