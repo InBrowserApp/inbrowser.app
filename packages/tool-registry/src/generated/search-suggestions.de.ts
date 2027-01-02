@@ -1393,6 +1393,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "claude-to-markdown",
   },
   {
+    category: "math",
+    name: "Tonschwindung berechnen",
+    slug: "clay-shrinkage-calculator",
+  },
+  {
     category: "document",
     name: "Jupyter-Notebook-Ausgaben löschen",
     slug: "clear-notebook-outputs",

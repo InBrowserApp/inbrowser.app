@@ -285,6 +285,7 @@
     "@tool/cityhash64-hash-text-or-file": "workspace:*",
     "@tool/classroom-seating-chart-maker": "workspace:*",
     "@tool/claude-to-markdown": "workspace:*",
+    "@tool/clay-shrinkage-calculator": "workspace:*",
     "@tool/clear-notebook-outputs": "workspace:*",
     "@tool/click-speed-test": "workspace:*",
     "@tool/clock-out-calculator": "workspace:*",

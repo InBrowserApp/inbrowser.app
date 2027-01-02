@@ -1393,6 +1393,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "claude-to-markdown",
   },
   {
+    category: "math",
+    name: "Kalkulator Pengecutan Tanah Liat",
+    slug: "clay-shrinkage-calculator",
+  },
+  {
     category: "document",
     name: "Kosongkan Output Buku Nota Jupyter",
     slug: "clear-notebook-outputs",

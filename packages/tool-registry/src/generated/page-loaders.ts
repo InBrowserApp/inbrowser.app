@@ -380,6 +380,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "classroom-seating-chart-maker": () =>
     import("@tool/classroom-seating-chart-maker/page"),
   "claude-to-markdown": () => import("@tool/claude-to-markdown/page"),
+  "clay-shrinkage-calculator": () =>
+    import("@tool/clay-shrinkage-calculator/page"),
   "clear-notebook-outputs": () => import("@tool/clear-notebook-outputs/page"),
   "click-speed-test": () => import("@tool/click-speed-test/page"),
   "clock-out-calculator": () => import("@tool/clock-out-calculator/page"),

@@ -1393,6 +1393,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "claude-to-markdown",
   },
   {
+    category: "math",
+    name: "Krimp van klei berekenen",
+    slug: "clay-shrinkage-calculator",
+  },
+  {
     category: "document",
     name: "Jupyter-notebookuitvoer wissen",
     slug: "clear-notebook-outputs",

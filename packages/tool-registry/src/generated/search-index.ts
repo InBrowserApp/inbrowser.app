@@ -36450,6 +36450,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "clay-shrinkage-calculator",
+    category: "math",
+    secondaryCategories: ["science"],
+    icon: "ruler",
+    tags: [
+      "clay shrinkage calculator",
+      "pottery shrinkage",
+      "ceramic shrinkage",
+      "wet clay size",
+      "fired dimensions",
+      "clay test bar",
+      "linear shrinkage",
+      "pottery template",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة انكماش طين الخزف",
+        description:
+          "احسب مقاس الطين الرطب للحصول على إناء بالمقاس المطلوب أو توقّع مقاسه بعد الحرق. أدخل الانكماش الكلي أو قِس شريط اختبار لحساب نسبة الانكماش وتكبير القالب.",
+      },
+      de: {
+        name: "Tonschwindung berechnen",
+        description:
+          "Berechne das Nassmaß oder das Maß nach dem Brand. Gib die Gesamtschwindung ein oder miss einen Probestab, um Schwindung und Vergrößerung der Vorlage zu bestimmen.",
+      },
+      en: {
+        name: "Clay Shrinkage Calculator",
+        description:
+          "Find the wet clay size for a finished pot or predict its fired size. Enter total shrinkage or measure a test bar to calculate the percentage and pattern enlargement.",
+      },
+      es: {
+        name: "Calculadora de contracción de la arcilla",
+        description:
+          "Calcula qué tamaño dar a la arcilla húmeda o cuánto medirá la pieza cocida. Introduce la contracción total o mide una probeta para obtener el porcentaje y la ampliación de la plantilla.",
+      },
+      fr: {
+        name: "Calculateur de retrait de l’argile",
+        description:
+          "Calculez les dimensions de l’argile humide ou de la pièce cuite. Saisissez le retrait total ou mesurez une éprouvette pour obtenir le taux de retrait et l’agrandissement du patron.",
+      },
+      he: {
+        name: "מחשבון התכווצות חימר",
+        description:
+          "חשבו את מידת החימר הרטוב הדרושה לכלי בגודל הרצוי או חזו את המידה לאחר השריפה. הזינו התכווצות כוללת או מדדו פס בדיקה לחישוב אחוז ההתכווצות והגדלת התבנית.",
+      },
+      hi: {
+        name: "मिट्टी की सिकुड़न का कैलकुलेटर",
+        description:
+          "तैयार बर्तन के लिए गीली मिट्टी का माप निकालें या पकने के बाद का माप जानें। कुल सिकुड़न दर्ज करें या नमूना पट्टी नापकर सिकुड़न का प्रतिशत और पैटर्न का बढ़ा हुआ स्केल निकालें।",
+      },
+      id: {
+        name: "Kalkulator Penyusutan Tanah Liat",
+        description:
+          "Hitung ukuran tanah liat basah untuk membuat gerabah sesuai ukuran akhir atau perkirakan ukurannya setelah dibakar. Masukkan penyusutan total atau ukur batang uji untuk menghitung persentase susut dan pembesaran pola.",
+      },
+      it: {
+        name: "Calcolatore del ritiro dell’argilla",
+        description:
+          "Calcola le dimensioni dell’argilla umida o del pezzo cotto. Inserisci il ritiro totale o misura un provino per ricavare la percentuale di ritiro e l’ingrandimento della sagoma.",
+      },
+      ja: {
+        name: "陶土の収縮率計算ツール",
+        description:
+          "焼き上がりの寸法から成形時の大きさを逆算したり、焼成後の寸法を予測したりできます。全収縮率を入力するか、テストピースを測って収縮率と型紙の拡大率を求めます。",
+      },
+      ko: {
+        name: "도자기 수축률 계산기",
+        description:
+          "완성 크기에서 성형 직후의 크기를 역산하거나 소성 후 크기를 예측하세요. 전체 수축률을 입력하거나 시험편을 측정해 수축률과 도안 확대 비율을 구할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Pengecutan Tanah Liat",
+        description:
+          "Hitung saiz tanah liat basah untuk menghasilkan tembikar mengikut saiz yang diingini atau anggarkan saiz selepas dibakar. Masukkan jumlah pengecutan atau ukur jalur ujian untuk mengira peratus pengecutan dan pembesaran pola.",
+      },
+      nl: {
+        name: "Krimp van klei berekenen",
+        description:
+          "Bereken de maat van natte klei of voorspel de maat na het bakken. Vul de totale krimp in of meet een krimpstaafje om de krimp en de vergroting van je patroon te berekenen.",
+      },
+      no: {
+        name: "Krympekalkulator for leire",
+        description:
+          "Beregn målene i våt leire eller etter brenning. Oppgi total krymping eller mål en prøvestav for å finne krympeprosenten og hvor mye malen må forstørres.",
+      },
+      pl: {
+        name: "Kalkulator skurczu gliny",
+        description:
+          "Oblicz wymiar w mokrej glinie lub po wypale. Podaj skurcz całkowity albo zmierz próbkę, aby obliczyć procent skurczu i potrzebne powiększenie szablonu.",
+      },
+      pt: {
+        name: "Calculadora de retração da argila",
+        description:
+          "Calcule as medidas da argila úmida ou da peça após a queima. Informe a retração total ou meça uma barra de teste para obter o percentual de retração e a ampliação do molde.",
+      },
+      ru: {
+        name: "Калькулятор усадки глины",
+        description:
+          "Рассчитайте размер изделия из сырой глины или после обжига. Укажите полную усадку или измерьте пробный брусок, чтобы узнать процент усадки и масштаб увеличения шаблона.",
+      },
+      sv: {
+        name: "Beräkna lerans krympning",
+        description:
+          "Beräkna måtten i våt lera eller efter bränning. Ange den totala krympningen eller mät en provstav för att få krympningen i procent och förstoringen av mallen.",
+      },
+      th: {
+        name: "คำนวณการหดตัวของดินเซรามิก",
+        description:
+          "คำนวณขนาดดินเปียกที่ต้องขึ้นรูปจากขนาดชิ้นงานหลังเผา หรือประเมินขนาดหลังเผา กรอกอัตราการหดตัวรวมหรือวัดแท่งทดสอบเพื่อหาเปอร์เซ็นต์การหดตัวและอัตราขยายแบบ",
+      },
+      tr: {
+        name: "Seramik çamuru küçülme hesabı",
+        description:
+          "Yaş çamurun veya pişmiş parçanın ölçüsünü hesaplayın. Toplam küçülmeyi girin ya da test çubuğunu ölçerek küçülme yüzdesini ve şablonun ne kadar büyütüleceğini bulun.",
+      },
+      vi: {
+        name: "Tính độ co ngót của đất sét",
+        description:
+          "Tính kích thước phôi ướt từ kích thước đồ gốm sau nung hoặc dự đoán kích thước sau nung. Nhập độ co tổng hoặc đo thanh mẫu để tính tỷ lệ co ngót và mức phóng to bản mẫu.",
+      },
+      "zh-CN": {
+        name: "陶土收缩率计算器",
+        description:
+          "根据烧成尺寸反推湿坯尺寸，或预测陶器烧成后的大小。可直接输入总收缩率，也可测量试条，计算收缩率和样板放大比例。",
+      },
+      "zh-TW": {
+        name: "陶土收縮率計算機",
+        description:
+          "從燒成尺寸回推濕坯尺寸，或預估陶器燒成後的大小。可直接輸入總收縮率，也可測量試條，算出收縮率與紙型放大比例。",
+      },
+    },
+  },
+  {
     slug: "clear-notebook-outputs",
     category: "document",
     icon: "eraser",

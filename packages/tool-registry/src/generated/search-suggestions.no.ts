@@ -1393,6 +1393,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "claude-to-markdown",
   },
   {
+    category: "math",
+    name: "Krympekalkulator for leire",
+    slug: "clay-shrinkage-calculator",
+  },
+  {
     category: "document",
     name: "Fjern utdata fra Jupyter-notatbok",
     slug: "clear-notebook-outputs",

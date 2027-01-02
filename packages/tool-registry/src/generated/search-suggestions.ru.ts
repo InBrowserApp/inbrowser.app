@@ -1393,6 +1393,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "claude-to-markdown",
   },
   {
+    category: "math",
+    name: "Калькулятор усадки глины",
+    slug: "clay-shrinkage-calculator",
+  },
+  {
     category: "document",
     name: "Очистить вывод ячеек Jupyter",
     slug: "clear-notebook-outputs",

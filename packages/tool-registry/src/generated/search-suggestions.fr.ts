@@ -1393,6 +1393,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "claude-to-markdown",
   },
   {
+    category: "math",
+    name: "Calculateur de retrait de l’argile",
+    slug: "clay-shrinkage-calculator",
+  },
+  {
     category: "document",
     name: "Effacer les sorties d’un notebook Jupyter",
     slug: "clear-notebook-outputs",
