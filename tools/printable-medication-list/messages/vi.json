@@ -1,0 +1,18 @@
+{
+  "paper": "Khổ giấy",
+  "letter": "US Letter",
+  "rows": "Số dòng mỗi trang",
+  "print": "In hoặc lưu PDF",
+  "hint": "In mẫu rồi điền bằng tay. Chọn ít dòng hơn để có thêm chỗ viết.",
+  "title": "Danh sách thuốc đang dùng",
+  "name": "Họ tên",
+  "updated": "Ngày cập nhật",
+  "allergies": "Tác nhân dị ứng và phản ứng",
+  "pharmacy": "Nhà thuốc và số điện thoại",
+  "medicine": "Tên thuốc và hàm lượng",
+  "dose": "Lượng mỗi lần",
+  "when": "Giờ và tần suất",
+  "reason": "Lý do dùng",
+  "prescriber": "Người kê đơn",
+  "notes": "Ghi chú và câu hỏi"
+}

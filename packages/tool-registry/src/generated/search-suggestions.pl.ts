@@ -6174,6 +6174,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Lista przyjmowanych leków do druku",
+    slug: "printable-medication-list",
+  },
+  {
+    category: "document",
     name: "Tabela przyjmowania leków do wydruku",
     slug: "printable-medication-tracker",
   },

@@ -1,0 +1,18 @@
+{
+  "paper": "Pappersstorlek",
+  "letter": "US Letter",
+  "rows": "Rader per sida",
+  "print": "Skriv ut eller spara som PDF",
+  "hint": "Fyll i det utskrivna bladet för hand. Välj färre rader om du vill ha mer skrivutrymme.",
+  "title": "Aktuella läkemedel",
+  "name": "Namn",
+  "updated": "Uppdaterad",
+  "allergies": "Allergier och reaktioner",
+  "pharmacy": "Apotek och telefon",
+  "medicine": "Läkemedel och styrka",
+  "dose": "Mängd per gång",
+  "when": "När och hur ofta",
+  "reason": "Orsak",
+  "prescriber": "Förskrivare",
+  "notes": "Anteckningar och frågor"
+}

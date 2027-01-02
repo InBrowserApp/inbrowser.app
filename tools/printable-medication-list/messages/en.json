@@ -1,0 +1,18 @@
+{
+  "paper": "Paper size",
+  "letter": "US Letter",
+  "rows": "Rows per page",
+  "print": "Print or save as PDF",
+  "hint": "Fill in the printed sheet by hand. Choose fewer rows for more writing space.",
+  "title": "Current medications",
+  "name": "Name",
+  "updated": "Updated on",
+  "allergies": "Allergies and reactions",
+  "pharmacy": "Pharmacy and phone",
+  "medicine": "Medicine and strength",
+  "dose": "Amount taken",
+  "when": "When and how often",
+  "reason": "Reason",
+  "prescriber": "Prescriber",
+  "notes": "Notes and questions"
+}

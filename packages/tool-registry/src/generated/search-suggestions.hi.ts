@@ -6174,6 +6174,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "प्रिंट करने योग्य दवा सूची",
+    slug: "printable-medication-list",
+  },
+  {
+    category: "document",
     name: "दवा लेने का साप्ताहिक चार्ट प्रिंट करें",
     slug: "printable-medication-tracker",
   },

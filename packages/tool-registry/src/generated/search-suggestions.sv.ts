@@ -6174,6 +6174,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Läkemedelslista att skriva ut",
+    slug: "printable-medication-list",
+  },
+  {
+    category: "document",
     name: "Utskrivbar checklista för läkemedel",
     slug: "printable-medication-tracker",
   },

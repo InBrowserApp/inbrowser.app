@@ -1,0 +1,4 @@
+{
+  "name": "Lista dei farmaci da stampare",
+  "description": "Stampa una scheda da compilare per la visita medica con dosi, orari, allergie e nomi dei prescrittori. Scegli 6, 10 o 14 righe in formato A4 o Letter USA."
+}

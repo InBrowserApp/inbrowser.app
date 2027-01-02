@@ -1,0 +1,18 @@
+{
+  "paper": "용지 크기",
+  "letter": "미국 레터(US Letter)",
+  "rows": "페이지당 행 수",
+  "print": "인쇄 또는 PDF 저장",
+  "hint": "인쇄한 뒤 손으로 작성하세요. 행 수를 줄이면 적을 공간이 넓어집니다.",
+  "title": "현재 사용 중인 약",
+  "name": "이름",
+  "updated": "갱신일",
+  "allergies": "알레르기 원인과 증상",
+  "pharmacy": "약국명과 전화번호",
+  "medicine": "약 이름 및 함량",
+  "dose": "1회 사용량",
+  "when": "시간 및 빈도",
+  "reason": "사용 목적",
+  "prescriber": "처방 의사",
+  "notes": "메모 및 질문"
+}

@@ -1,0 +1,18 @@
+{
+  "paper": "Ukuran kertas",
+  "letter": "US Letter",
+  "rows": "Baris per halaman",
+  "print": "Cetak atau simpan sebagai PDF",
+  "hint": "Isi lembar cetak dengan tulisan tangan. Pilih lebih sedikit baris agar ruang tulis lebih luas.",
+  "title": "Obat yang sedang digunakan",
+  "name": "Nama",
+  "updated": "Tanggal pembaruan",
+  "allergies": "Alergi dan reaksi",
+  "pharmacy": "Apotek dan nomor telepon",
+  "medicine": "Nama dan kekuatan obat",
+  "dose": "Jumlah per kali pakai",
+  "when": "Waktu dan frekuensi",
+  "reason": "Alasan",
+  "prescriber": "Pemberi resep",
+  "notes": "Catatan dan pertanyaan"
+}

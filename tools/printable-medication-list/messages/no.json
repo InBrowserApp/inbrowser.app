@@ -1,0 +1,18 @@
+{
+  "paper": "Papirformat",
+  "letter": "US Letter",
+  "rows": "Rader per side",
+  "print": "Skriv ut eller lagre som PDF",
+  "hint": "Fyll ut arket for hånd etter utskrift. Velg færre rader for å få bedre plass til å skrive.",
+  "title": "Medisiner i bruk",
+  "name": "Navn",
+  "updated": "Oppdatert",
+  "allergies": "Allergier og reaksjoner",
+  "pharmacy": "Apotek og telefon",
+  "medicine": "Medisin og styrke",
+  "dose": "Mengde per gang",
+  "when": "Når og hvor ofte",
+  "reason": "Grunn",
+  "prescriber": "Skrevet ut av",
+  "notes": "Notater og spørsmål"
+}

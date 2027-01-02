@@ -6174,6 +6174,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Printable Medication List",
+    slug: "printable-medication-list",
+  },
+  {
+    category: "document",
     name: "Printable Medication Tracker",
     slug: "printable-medication-tracker",
   },

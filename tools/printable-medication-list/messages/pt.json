@@ -1,0 +1,18 @@
+{
+  "paper": "Tamanho do papel",
+  "letter": "Carta (EUA)",
+  "rows": "Linhas por página",
+  "print": "Imprimir ou salvar em PDF",
+  "hint": "Preencha a ficha impressa à mão. Escolha menos linhas para ter mais espaço para escrever.",
+  "title": "Medicamentos em uso",
+  "name": "Nome",
+  "updated": "Atualização em",
+  "allergies": "Alergias e reações",
+  "pharmacy": "Farmácia e telefone",
+  "medicine": "Medicamento e concentração",
+  "dose": "Dose usada",
+  "when": "Horário e frequência",
+  "reason": "Motivo",
+  "prescriber": "Quem receitou",
+  "notes": "Anotações e perguntas"
+}

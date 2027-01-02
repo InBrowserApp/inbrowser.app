@@ -6174,6 +6174,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Medicatieoverzicht om af te drukken",
+    slug: "printable-medication-list",
+  },
+  {
+    category: "document",
     name: "Afvinklijst voor medicijnen om te printen",
     slug: "printable-medication-tracker",
   },

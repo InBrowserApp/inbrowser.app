@@ -6174,6 +6174,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "인쇄용 복용 약 목록",
+    slug: "printable-medication-list",
+  },
+  {
+    category: "document",
     name: "인쇄용 주간 복약 체크표",
     slug: "printable-medication-tracker",
   },

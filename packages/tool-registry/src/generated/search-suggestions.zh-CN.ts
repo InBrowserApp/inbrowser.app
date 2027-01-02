@@ -6174,6 +6174,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "可打印的用药清单",
+    slug: "printable-medication-list",
+  },
+  {
+    category: "document",
     name: "每周用药记录表（可打印）",
     slug: "printable-medication-tracker",
   },

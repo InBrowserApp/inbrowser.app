@@ -1,0 +1,18 @@
+{
+  "paper": "Formato carta",
+  "letter": "Letter USA",
+  "rows": "Righe per pagina",
+  "print": "Stampa o salva in PDF",
+  "hint": "Compila a mano il foglio stampato. Scegli meno righe per avere più spazio per scrivere.",
+  "title": "Farmaci in uso",
+  "name": "Nome",
+  "updated": "Aggiornato il",
+  "allergies": "Allergie e reazioni",
+  "pharmacy": "Farmacia e telefono",
+  "medicine": "Farmaco e dosaggio",
+  "dose": "Dose assunta",
+  "when": "Orario e frequenza",
+  "reason": "Motivo",
+  "prescriber": "Prescrittore",
+  "notes": "Note e domande"
+}

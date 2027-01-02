@@ -6174,6 +6174,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Danh sách thuốc đang dùng để in",
+    slug: "printable-medication-list",
+  },
+  {
+    category: "document",
     name: "Bảng theo dõi uống thuốc hằng tuần để in",
     slug: "printable-medication-tracker",
   },

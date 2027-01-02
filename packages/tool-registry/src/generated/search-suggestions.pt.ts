@@ -6174,6 +6174,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Lista de medicamentos para imprimir",
+    slug: "printable-medication-list",
+  },
+  {
+    category: "document",
     name: "Tabela de controle de medicamentos para imprimir",
     slug: "printable-medication-tracker",
   },

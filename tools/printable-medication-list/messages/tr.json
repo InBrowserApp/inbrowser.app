@@ -1,0 +1,18 @@
+{
+  "paper": "Kâğıt boyutu",
+  "letter": "ABD Letter",
+  "rows": "Sayfa başına satır",
+  "print": "Yazdır veya PDF olarak kaydet",
+  "hint": "Çıktıyı elle doldurun. Daha fazla yazı alanı için daha az satır seçin.",
+  "title": "Kullandığım ilaçlar",
+  "name": "Ad soyad",
+  "updated": "Güncelleme tarihi",
+  "allergies": "Alerjiler ve tepkiler",
+  "pharmacy": "Eczane ve telefon",
+  "medicine": "İlaç ve birim dozu",
+  "dose": "Alınan miktar",
+  "when": "Zaman ve sıklık",
+  "reason": "Nedeni",
+  "prescriber": "Reçete yazan",
+  "notes": "Notlar ve sorular"
+}
