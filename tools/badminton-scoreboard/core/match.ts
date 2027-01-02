@@ -1,4 +1,8 @@
-import type { Player, RallyMatch } from "@workspace/ui/lib/rally-score"
+import {
+  readRally,
+  type Player,
+  type RallyMatch,
+} from "@workspace/ui/lib/rally-score"
 
 export type Match = RallyMatch & { target: 15 | 21 }
 export const initial: Match = {
@@ -10,26 +14,15 @@ export const initial: Match = {
 }
 
 export function restore(raw: string | null): Match {
-  if (!raw) return initial
-  try {
-    const match = JSON.parse(raw)
-    if (
-      Array.isArray(match?.names) &&
-      match.names.length === 2 &&
-      match.names.every(
-        (s: unknown) => typeof s === "string" && s.length <= 32
-      ) &&
-      (match.first === 0 || match.first === 1) &&
-      (match.target === 15 || match.target === 21) &&
-      typeof match.swapped === "boolean" &&
-      typeof match.history === "string" &&
-      /^[01]{0,177}$/.test(match.history)
-    )
-      return match
-  } catch {
-    // Ignore a damaged tab session.
-  }
-  return initial
+  const match = readRally(raw)
+  // A game can last at most 41 or 59 rallies.
+  if (
+    !match ||
+    (match.target !== 15 && match.target !== 21) ||
+    match.history.length > 3 * (match.target === 15 ? 41 : 59)
+  )
+    return initial
+  return { ...match, target: match.target }
 }
 
 type Pair = [number, number]

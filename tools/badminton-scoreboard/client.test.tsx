@@ -1,4 +1,11 @@
-import { cleanup, render, screen, fireEvent } from "@testing-library/react"
+import {
+  cleanup,
+  waitFor,
+  within,
+  render,
+  screen,
+  fireEvent,
+} from "@testing-library/react"
 import { afterEach, expect, test } from "vitest"
 import { initial, restore, score } from "./core/match"
 import Board from "./client"
@@ -48,7 +55,7 @@ test("restores a bounded match or starts fresh for a damaged session", () => {
     "{",
     "null",
     JSON.stringify({ ...initial, target: 11 }),
-    JSON.stringify({ ...initial, history: "1".repeat(178) }),
+    JSON.stringify({ ...initial, target: 21, history: "1".repeat(178) }),
   ])
     expect(restore(raw)).toEqual(initial)
   const match = { ...initial, first: 1, history: "01" }
@@ -62,7 +69,10 @@ test("shows the new serving court, undoes changes and identifies a deciding poin
   click(m.to21)
   click(m.switchServer)
   expect(status()).toContain("Serving · Right · Side 2")
-  click("Add point · Side 1 · 0")
+  fireEvent.click(
+    screen.getByRole("button", { name: "Add point · Side 1 · 0" }),
+    { detail: 1 }
+  )
   expect(status()).toContain("Serving · Left · Side 1")
   click(m.undo)
   expect(status()).toContain("Serving · Right · Side 2")
@@ -76,3 +86,27 @@ test("shows the new serving court, undoes changes and identifies a deciding poin
   click("Add point · Side 2 · 20")
   expect(status()).toContain("Serving · Right · Side 2")
 })
+test.each([false, true])(
+  "moves keyboard focus to undo on match point, full screen %s",
+  async (expanded) => {
+    sessionStorage.setItem(
+      "tools:badminton-scoreboard",
+      JSON.stringify({ ...initial, history: "0".repeat(29) })
+    )
+    const { container } = render(<Board messages={m} />)
+    if (expanded) fireEvent.click(screen.getByRole("button", { name: m.open }))
+    const panel = within(
+      expanded
+        ? screen.getByRole("dialog")
+        : container.querySelector("fieldset")!
+    )
+    const point = panel.getByRole("button", { name: "Add point · Side 1 · 14" })
+    point.focus()
+    fireEvent.click(point, { detail: 0 })
+    await waitFor(() =>
+      expect(document.activeElement).toBe(
+        panel.getByRole("button", { name: m.undo })
+      )
+    )
+  }
+)

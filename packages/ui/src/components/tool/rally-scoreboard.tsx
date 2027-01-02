@@ -147,14 +147,22 @@ export function RallyScoreboard<T extends RallyMatch>({
                   type="button"
                   className={`flex w-full flex-1 touch-manipulation flex-col items-center justify-center gap-2 rounded-xl font-semibold focus-visible:outline-2 focus-visible:outline-current enabled:hover:bg-background/40 enabled:active:bg-background/70 ${expanded ? "[container-type:size] min-h-24" : "[container-type:inline-size] min-h-36 sm:min-h-48"}`}
                   disabled={finished}
-                  aria-label={
-                    (finished ? m.gamesWon : m.point) +
-                    " · " +
-                    name(i) +
-                    " · " +
-                    value
-                  }
-                  onClick={() => {
+                  aria-label={[
+                    finished ? m.gamesWon : m.point,
+                    name(i),
+                    value,
+                  ].join(" · ")}
+                  onClick={(event) => {
+                    const button = event.currentTarget
+                    // A keyboard match point disables the focused score button.
+                    if (event.detail === 0)
+                      requestAnimationFrame(() => {
+                        if (button.disabled)
+                          button
+                            .closest("fieldset")
+                            ?.querySelector<HTMLButtonElement>("[data-undo]")
+                            ?.focus()
+                      })
                     remember(null)
                     set({ ...board, history: history + i })
                   }}
@@ -205,6 +213,7 @@ export function RallyScoreboard<T extends RallyMatch>({
         >
           {history ? (
             <Button
+              data-undo
               variant="outline"
               onClick={() => set({ ...board, history: history.slice(0, -1) })}
             >

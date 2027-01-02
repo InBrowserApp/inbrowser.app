@@ -99,3 +99,27 @@ export function rallyDisplay(
     game,
   }
 }
+
+export function readRally(
+  raw: string | null
+): (RallyMatch & Record<string, unknown>) | null {
+  if (!raw) return null
+  try {
+    const match = JSON.parse(raw)
+    if (
+      Array.isArray(match?.names) &&
+      match.names.length === 2 &&
+      match.names.every(
+        (s: unknown) => typeof s === "string" && s.length <= 32
+      ) &&
+      (match.first === 0 || match.first === 1) &&
+      typeof match.swapped === "boolean" &&
+      typeof match.history === "string" &&
+      /^[01]*$/.test(match.history)
+    )
+      return match
+  } catch {
+    // Ignore a damaged tab session.
+  }
+  return null
+}
