@@ -240,6 +240,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "body-surface-area-calculator": () =>
     import("@tool/body-surface-area-calculator/page"),
   "bolt-circle-calculator": () => import("@tool/bolt-circle-calculator/page"),
+  "bond-duration-calculator": () =>
+    import("@tool/bond-duration-calculator/page"),
   "bond-yield-calculator": () => import("@tool/bond-yield-calculator/page"),
   "book-spine-width-calculator": () =>
     import("@tool/book-spine-width-calculator/page"),

@@ -884,6 +884,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Kalkulator Durasi Obligasi",
+    slug: "bond-duration-calculator",
+  },
+  {
+    category: "finance",
     name: "Kalkulator Yield Obligasi",
     slug: "bond-yield-calculator",
   },

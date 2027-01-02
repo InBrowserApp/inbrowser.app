@@ -23062,6 +23062,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "bond-duration-calculator",
+    category: "finance",
+    icon: "landmark",
+    tags: [
+      "bond duration calculator",
+      "modified duration",
+      "Macaulay duration",
+      "bond price calculator",
+      "yield change",
+      "basis points",
+      "interest rate risk",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة مدة السند",
+        description:
+          "احسب المدة المعدّلة ومدة ماكولي وسعر السند لكل 100 من القيمة الاسمية. قارن الأثر التقديري لتغيّر العائد بنتيجة إعادة تسعير السند بالكامل.",
+      },
+      de: {
+        name: "Duration von Anleihen berechnen",
+        description:
+          "Berechnen Sie die modifizierte Duration, die Macaulay-Duration und den Kurs je 100 Nennwert. Vergleichen Sie die geschätzte Kursänderung mit einer vollständigen Neubewertung.",
+      },
+      en: {
+        name: "Bond Duration Calculator",
+        description:
+          "Calculate modified duration, Macaulay duration and bond price per 100 of face value. Compare the estimated impact of a yield change with full bond repricing.",
+      },
+      es: {
+        name: "Calculadora de duración de bonos",
+        description:
+          "Calcula la duración modificada, la duración de Macaulay y el precio por cada 100 de nominal. Compara el efecto estimado de un cambio de rendimiento con el nuevo precio calculado.",
+      },
+      fr: {
+        name: "Calculateur de duration obligataire",
+        description:
+          "Calculez la duration modifiée, la duration de Macaulay et le prix pour 100 de nominal. Comparez l’effet estimé d’une variation du rendement au résultat d’une réévaluation complète.",
+      },
+      he: {
+        name: "מחשבון מח״מ אג״ח",
+        description:
+          "חשבו מח״מ מתוקן, מח״מ מקולי ומחיר אג״ח לכל 100 ערך נקוב. השוו את ההשפעה המשוערת של שינוי בתשואה לתוצאה של תמחור מלא מחדש.",
+      },
+      hi: {
+        name: "बॉन्ड ड्यूरेशन कैलकुलेटर",
+        description:
+          "मॉडिफ़ाइड ड्यूरेशन, मैकॉले ड्यूरेशन और प्रति 100 अंकित मूल्य पर बॉन्ड की कीमत निकालें। यील्ड बदलने पर कीमत में अनुमानित बदलाव की तुलना पूरी कीमत दोबारा निकालने के नतीजे से करें।",
+      },
+      id: {
+        name: "Kalkulator Durasi Obligasi",
+        description:
+          "Hitung durasi modifikasi, durasi Macaulay, dan harga obligasi per 100 nilai nominal. Bandingkan perkiraan dampak perubahan imbal hasil dengan hasil penghitungan ulang harga secara penuh.",
+      },
+      it: {
+        name: "Calcolatore della duration obbligazionaria",
+        description:
+          "Calcola la duration modificata, la duration di Macaulay e il prezzo per 100 di nominale. Confronta l’effetto stimato di una variazione del rendimento con il ricalcolo completo del prezzo.",
+      },
+      ja: {
+        name: "債券デュレーション計算ツール",
+        description:
+          "修正デュレーション、マコーレー・デュレーション、額面100あたりの債券価格を計算。利回りの変化による価格変動の概算と、全てのキャッシュフローを再評価した結果を比較できます。",
+      },
+      ko: {
+        name: "채권 듀레이션 계산기",
+        description:
+          "수정 듀레이션, 맥콜리 듀레이션과 액면가 100당 채권 가격을 계산하세요. 수익률 변화에 따른 가격 변동 추정치와 모든 현금흐름을 다시 할인한 결과를 비교할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Tempoh Bon",
+        description:
+          "Kira tempoh terubah suai, tempoh Macaulay dan harga bon bagi setiap 100 nilai muka. Bandingkan anggaran kesan perubahan hasil dengan harga yang dikira semula sepenuhnya.",
+      },
+      nl: {
+        name: "Duration van obligaties berekenen",
+        description:
+          "Bereken de modified duration, Macaulay-duration en obligatiekoers per 100 nominale waarde. Vergelijk het geschatte koerseffect van een rendementswijziging met een volledige herwaardering.",
+      },
+      no: {
+        name: "Durasjonskalkulator for obligasjoner",
+        description:
+          "Beregn modifisert durasjon, Macaulay-durasjon og obligasjonskurs per 100 i pålydende verdi. Sammenlign anslått kursendring ved endret avkastningskrav med en full ny verdsettelse.",
+      },
+      pl: {
+        name: "Kalkulator duracji obligacji",
+        description:
+          "Oblicz durację zmodyfikowaną, durację Macaulaya i cenę obligacji na 100 jednostek nominału. Porównaj szacowany wpływ zmiany rentowności z pełną wyceną obligacji.",
+      },
+      pt: {
+        name: "Calculadora de duration de títulos",
+        description:
+          "Calcule a duration modificada, a duration de Macaulay e o preço por 100 de valor nominal. Compare o efeito estimado de uma mudança no rendimento com o recálculo completo do preço.",
+      },
+      ru: {
+        name: "Калькулятор дюрации облигации",
+        description:
+          "Рассчитайте модифицированную дюрацию, дюрацию Маколея и цену облигации на 100 единиц номинала. Сравните оценку влияния изменения доходности с полной переоценкой.",
+      },
+      sv: {
+        name: "Beräkna duration för obligationer",
+        description:
+          "Beräkna modifierad duration, Macaulay-duration och obligationskurs per 100 i nominellt belopp. Jämför den uppskattade kurseffekten av ändrat avkastningskrav med en fullständig omvärdering.",
+      },
+      th: {
+        name: "เครื่องคำนวณดูเรชันตราสารหนี้",
+        description:
+          "คำนวณ Modified Duration, Macaulay Duration และราคาตราสารหนี้ต่อมูลค่าที่ตราไว้ 100 หน่วย เปรียบเทียบผลของการเปลี่ยนแปลงอัตราผลตอบแทนจากค่าประมาณกับการคำนวณราคาใหม่ทุกกระแสเงินสด",
+      },
+      tr: {
+        name: "Tahvil Durasyonu Hesaplama",
+        description:
+          "Düzeltilmiş durasyonu, Macaulay durasyonunu ve 100 birim nominal değer için tahvil fiyatını hesaplayın. Getiri değişiminin tahmini etkisini yeniden fiyatlama sonucuyla karşılaştırın.",
+      },
+      vi: {
+        name: "Tính thời lượng trái phiếu",
+        description:
+          "Tính thời lượng điều chỉnh, thời lượng Macaulay và giá trái phiếu trên 100 đơn vị mệnh giá. So sánh mức biến động giá ước tính khi lợi suất thay đổi với kết quả định giá lại toàn bộ dòng tiền.",
+      },
+      "zh-CN": {
+        name: "债券久期计算器",
+        description:
+          "计算修正久期、麦考利久期和每 100 面值的债券价格。比较收益率变化时用久期估算的价格变动与重新贴现全部现金流得出的结果。",
+      },
+      "zh-TW": {
+        name: "債券存續期間計算機",
+        description:
+          "計算修正存續期間、麥考利存續期間與每 100 面額的債券價格。比較殖利率變動時，以存續期間估算的價格變動與重新折現所有現金流量的結果。",
+      },
+    },
+  },
+  {
     slug: "bond-yield-calculator",
     category: "finance",
     icon: "landmark",

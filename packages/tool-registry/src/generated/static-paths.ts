@@ -16194,6 +16194,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "bond-duration-calculator",
+    language: "ar",
+  },
+  {
+    slug: "bond-duration-calculator",
+    language: "de",
+  },
+  {
+    slug: "bond-duration-calculator",
+    language: "en",
+  },
+  {
+    slug: "bond-duration-calculator",
+    language: "es",
+  },
+  {
+    slug: "bond-duration-calculator",
+    language: "fr",
+  },
+  {
+    slug: "bond-duration-calculator",
+    language: "he",
+  },
+  {
+    slug: "bond-duration-calculator",
+    language: "hi",
+  },
+  {
+    slug: "bond-duration-calculator",
+    language: "id",
+  },
+  {
+    slug: "bond-duration-calculator",
+    language: "it",
+  },
+  {
+    slug: "bond-duration-calculator",
+    language: "ja",
+  },
+  {
+    slug: "bond-duration-calculator",
+    language: "ko",
+  },
+  {
+    slug: "bond-duration-calculator",
+    language: "ms",
+  },
+  {
+    slug: "bond-duration-calculator",
+    language: "nl",
+  },
+  {
+    slug: "bond-duration-calculator",
+    language: "no",
+  },
+  {
+    slug: "bond-duration-calculator",
+    language: "pl",
+  },
+  {
+    slug: "bond-duration-calculator",
+    language: "pt",
+  },
+  {
+    slug: "bond-duration-calculator",
+    language: "ru",
+  },
+  {
+    slug: "bond-duration-calculator",
+    language: "sv",
+  },
+  {
+    slug: "bond-duration-calculator",
+    language: "th",
+  },
+  {
+    slug: "bond-duration-calculator",
+    language: "tr",
+  },
+  {
+    slug: "bond-duration-calculator",
+    language: "vi",
+  },
+  {
+    slug: "bond-duration-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "bond-duration-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "bond-yield-calculator",
     language: "ar",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator duracji obligacji",
+  "description": "Oblicz durację zmodyfikowaną, durację Macaulaya i cenę obligacji na 100 jednostek nominału. Porównaj szacowany wpływ zmiany rentowności z pełną wyceną obligacji."
+}

@@ -884,6 +884,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Duration van obligaties berekenen",
+    slug: "bond-duration-calculator",
+  },
+  {
+    category: "finance",
     name: "Obligatierendement berekenen",
     slug: "bond-yield-calculator",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de duration de títulos",
+  "description": "Calcule a duration modificada, a duration de Macaulay e o preço por 100 de valor nominal. Compare o efeito estimado de uma mudança no rendimento com o recálculo completo do preço."
+}

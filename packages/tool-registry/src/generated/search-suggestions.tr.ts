@@ -884,6 +884,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Tahvil Durasyonu Hesaplama",
+    slug: "bond-duration-calculator",
+  },
+  {
+    category: "finance",
     name: "Tahvil Getirisi Hesaplama",
     slug: "bond-yield-calculator",
   },

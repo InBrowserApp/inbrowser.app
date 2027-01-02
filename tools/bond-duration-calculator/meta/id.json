@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Durasi Obligasi",
+  "description": "Hitung durasi modifikasi, durasi Macaulay, dan harga obligasi per 100 nilai nominal. Bandingkan perkiraan dampak perubahan imbal hasil dengan hasil penghitungan ulang harga secara penuh."
+}

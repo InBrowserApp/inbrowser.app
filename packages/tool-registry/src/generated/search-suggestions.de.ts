@@ -884,6 +884,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Duration von Anleihen berechnen",
+    slug: "bond-duration-calculator",
+  },
+  {
+    category: "finance",
     name: "Anleiherechner für die Rendite bis zur Fälligkeit",
     slug: "bond-yield-calculator",
   },

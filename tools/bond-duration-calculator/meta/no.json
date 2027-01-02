@@ -1,0 +1,4 @@
+{
+  "name": "Durasjonskalkulator for obligasjoner",
+  "description": "Beregn modifisert durasjon, Macaulay-durasjon og obligasjonskurs per 100 i pålydende verdi. Sammenlign anslått kursendring ved endret avkastningskrav med en full ny verdsettelse."
+}

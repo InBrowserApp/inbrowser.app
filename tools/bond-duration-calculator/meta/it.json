@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore della duration obbligazionaria",
+  "description": "Calcola la duration modificata, la duration di Macaulay e il prezzo per 100 di nominale. Confronta l’effetto stimato di una variazione del rendimento con il ricalcolo completo del prezzo."
+}

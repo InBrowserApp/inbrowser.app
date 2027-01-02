@@ -884,6 +884,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Calculateur de duration obligataire",
+    slug: "bond-duration-calculator",
+  },
+  {
+    category: "finance",
     name: "Calculateur de rendement obligataire",
     slug: "bond-yield-calculator",
   },

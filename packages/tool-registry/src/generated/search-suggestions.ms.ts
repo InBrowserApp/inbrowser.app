@@ -884,6 +884,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Kalkulator Tempoh Bon",
+    slug: "bond-duration-calculator",
+  },
+  {
+    category: "finance",
     name: "Kalkulator Hasil Bon",
     slug: "bond-yield-calculator",
   },

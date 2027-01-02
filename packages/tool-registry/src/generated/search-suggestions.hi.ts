@@ -884,6 +884,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "बॉन्ड ड्यूरेशन कैलकुलेटर",
+    slug: "bond-duration-calculator",
+  },
+  {
+    category: "finance",
     name: "बॉन्ड यील्ड कैलकुलेटर",
     slug: "bond-yield-calculator",
   },

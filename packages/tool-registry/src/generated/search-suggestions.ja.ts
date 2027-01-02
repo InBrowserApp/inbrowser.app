@@ -884,6 +884,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "債券デュレーション計算ツール",
+    slug: "bond-duration-calculator",
+  },
+  {
+    category: "finance",
     name: "債券利回り計算ツール",
     slug: "bond-yield-calculator",
   },

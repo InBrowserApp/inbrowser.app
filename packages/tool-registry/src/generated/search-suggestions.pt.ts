@@ -884,6 +884,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Calculadora de duration de títulos",
+    slug: "bond-duration-calculator",
+  },
+  {
+    category: "finance",
     name: "Calculadora de rendimento de títulos",
     slug: "bond-yield-calculator",
   },

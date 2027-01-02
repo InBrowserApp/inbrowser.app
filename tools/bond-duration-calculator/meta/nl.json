@@ -1,0 +1,4 @@
+{
+  "name": "Duration van obligaties berekenen",
+  "description": "Bereken de modified duration, Macaulay-duration en obligatiekoers per 100 nominale waarde. Vergelijk het geschatte koerseffect van een rendementswijziging met een volledige herwaardering."
+}

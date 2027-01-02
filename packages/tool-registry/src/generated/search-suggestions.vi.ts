@@ -884,6 +884,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Tính thời lượng trái phiếu",
+    slug: "bond-duration-calculator",
+  },
+  {
+    category: "finance",
     name: "Máy tính lợi suất trái phiếu",
     slug: "bond-yield-calculator",
   },

@@ -884,6 +884,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "เครื่องคำนวณดูเรชันตราสารหนี้",
+    slug: "bond-duration-calculator",
+  },
+  {
+    category: "finance",
     name: "เครื่องคำนวณผลตอบแทนตราสารหนี้",
     slug: "bond-yield-calculator",
   },

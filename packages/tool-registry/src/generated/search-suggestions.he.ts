@@ -884,6 +884,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "מחשבון מח״מ אג״ח",
+    slug: "bond-duration-calculator",
+  },
+  {
+    category: "finance",
     name: "מחשבון תשואת אג״ח",
     slug: "bond-yield-calculator",
   },
