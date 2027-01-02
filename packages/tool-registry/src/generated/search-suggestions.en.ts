@@ -1059,6 +1059,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Cake Serving Calculator",
+    slug: "cake-serving-calculator",
+  },
+  {
+    category: "math",
     name: "Calories Burned Calculator",
     slug: "calories-burned-calculator",
   },

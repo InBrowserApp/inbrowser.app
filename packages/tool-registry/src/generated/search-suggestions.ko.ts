@@ -1059,6 +1059,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "케이크 인분 계산기",
+    slug: "cake-serving-calculator",
+  },
+  {
+    category: "math",
     name: "칼로리 소모량 계산기",
     slug: "calories-burned-calculator",
   },

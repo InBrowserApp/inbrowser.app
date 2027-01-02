@@ -1059,6 +1059,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Calculadora de fatias de bolo",
+    slug: "cake-serving-calculator",
+  },
+  {
+    category: "math",
     name: "Calculadora de calorias queimadas",
     slug: "calories-burned-calculator",
   },

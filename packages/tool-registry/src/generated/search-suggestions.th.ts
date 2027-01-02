@@ -1059,6 +1059,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "คำนวณจำนวนชิ้นเค้ก",
+    slug: "cake-serving-calculator",
+  },
+  {
+    category: "math",
     name: "เครื่องคำนวณแคลอรีที่เผาผลาญ",
     slug: "calories-burned-calculator",
   },

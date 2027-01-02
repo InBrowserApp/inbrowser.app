@@ -1059,6 +1059,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Taartpunten berekenen",
+    slug: "cake-serving-calculator",
+  },
+  {
+    category: "math",
     name: "Calorieverbruik berekenen",
     slug: "calories-burned-calculator",
   },

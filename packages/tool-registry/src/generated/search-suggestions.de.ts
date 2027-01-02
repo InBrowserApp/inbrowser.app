@@ -1059,6 +1059,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Tortenstücke berechnen",
+    slug: "cake-serving-calculator",
+  },
+  {
+    category: "math",
     name: "Kalorienverbrauch-Rechner",
     slug: "calories-burned-calculator",
   },

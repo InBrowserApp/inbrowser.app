@@ -218,6 +218,7 @@
     "@tool/caj-to-pdf-converter": "workspace:*",
     "@tool/caj-viewer": "workspace:*",
     "@tool/cake-pan-converter": "workspace:*",
+    "@tool/cake-serving-calculator": "workspace:*",
     "@tool/calories-burned-calculator": "workspace:*",
     "@tool/camera": "workspace:*",
     "@tool/camt-to-csv-converter": "workspace:*",

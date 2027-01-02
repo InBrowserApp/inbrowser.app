@@ -1059,6 +1059,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Kalkulator Porsi Kue",
+    slug: "cake-serving-calculator",
+  },
+  {
+    category: "math",
     name: "Kalkulator Kalori Terbakar",
     slug: "calories-burned-calculator",
   },

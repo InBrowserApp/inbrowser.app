@@ -1059,6 +1059,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Tính số phần bánh kem",
+    slug: "cake-serving-calculator",
+  },
+  {
+    category: "math",
     name: "Công cụ tính calo tiêu hao",
     slug: "calories-burned-calculator",
   },

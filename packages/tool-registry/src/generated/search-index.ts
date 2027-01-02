@@ -27689,6 +27689,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "cake-serving-calculator",
+    category: "math",
+    icon: "cake-slice",
+    tags: [
+      "cake serving calculator",
+      "cake cutting guide",
+      "cake portions",
+      "wedding cake servings",
+      "sheet cake",
+      "round cake",
+      "party slices",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة عدد حصص الكيك",
+        description:
+          "اعرف كم شخصًا تكفيه كيكة دائرية أو مربعة أو مستطيلة. اختر حجم الحصة للحفلات أو الأعراس واتبع مخطط التقطيع الذي يوضح عدد القطع وأبعادها.",
+      },
+      de: {
+        name: "Tortenstücke berechnen",
+        description:
+          "Für wie viele Personen reicht eine runde oder quadratische Torte oder ein Blechkuchen? Wähle Party- oder Hochzeitsportionen und sieh im Schnittplan die Stückzahl und Maße.",
+      },
+      en: {
+        name: "Cake Serving Calculator",
+        description:
+          "Estimate how many people a round, square or sheet cake serves. Choose party or wedding portions and follow a cutting diagram with slice counts and measurements.",
+      },
+      es: {
+        name: "Calculadora de porciones de tarta",
+        description:
+          "Calcula para cuántas personas alcanza una tarta redonda, cuadrada o rectangular. Elige porciones de fiesta o de boda y consulta el esquema de corte con medidas y cantidades.",
+      },
+      fr: {
+        name: "Calculateur de parts de gâteau",
+        description:
+          "Estimez le nombre de parts d’un gâteau rond, carré ou rectangulaire. Choisissez des parts de fête ou de mariage et suivez le plan de découpe avec les dimensions et le nombre de parts.",
+      },
+      he: {
+        name: "מחשבון מנות לעוגה",
+        description:
+          "בדקו לכמה אנשים תספיק עוגה עגולה, מרובעת או מלבנית. בחרו גודל מנה למסיבה או לחתונה וקבלו תרשים חיתוך עם מספר הפרוסות ומידותיהן.",
+      },
+      hi: {
+        name: "केक सर्विंग कैलकुलेटर",
+        description:
+          "जानें कि गोल, चौकोर या आयताकार केक कितने लोगों के लिए काफ़ी है। पार्टी या शादी के लिए हिस्से का आकार चुनें और कटाई के चित्र में टुकड़ों की संख्या और माप देखें।",
+      },
+      id: {
+        name: "Kalkulator Porsi Kue",
+        description:
+          "Perkirakan untuk berapa orang kue bulat, persegi, atau persegi panjang bisa disajikan. Pilih porsi pesta atau pernikahan dan lihat jumlah serta ukuran potongan pada diagram.",
+      },
+      it: {
+        name: "Calcolatore di porzioni per torte",
+        description:
+          "Scopri per quante persone basta una torta rotonda, quadrata o rettangolare. Scegli le porzioni da festa o da matrimonio e segui lo schema di taglio con numero e misure delle fette.",
+      },
+      ja: {
+        name: "ケーキの切り分け計算ツール",
+        description:
+          "丸型・正方形・長方形のケーキが何人分になるかを計算。パーティー用と結婚式用から選んで、切り分け方の図や個数、寸法を確認できます。",
+      },
+      ko: {
+        name: "케이크 인분 계산기",
+        description:
+          "원형, 정사각형, 직사각형 케이크를 몇 명이 먹을 수 있는지 계산하세요. 파티용 또는 결혼식용 크기를 선택하고 자르는 방법과 조각 수, 치수를 그림으로 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Hidangan Kek",
+        description:
+          "Anggarkan berapa orang boleh menikmati kek bulat, segi empat sama atau segi empat tepat. Pilih saiz hidangan untuk parti atau majlis perkahwinan dan lihat bilangan serta ukuran potongan pada rajah.",
+      },
+      nl: {
+        name: "Taartpunten berekenen",
+        description:
+          "Bereken voor hoeveel personen een ronde, vierkante of rechthoekige taart is. Kies feest- of bruiloftsporties en bekijk het snijschema met aantallen en afmetingen.",
+      },
+      no: {
+        name: "Beregn antall kakestykker",
+        description:
+          "Se hvor mange en rund kake, en kvadratisk kake eller en langpannekake rekker til. Velg porsjoner til fest eller bryllup og få en skjæreplan med antall stykker og mål.",
+      },
+      pl: {
+        name: "Kalkulator porcji tortu",
+        description:
+          "Sprawdź, na ile osób wystarczy tort okrągły, kwadratowy lub prostokątny. Wybierz porcje na przyjęcie albo wesele i zobacz schemat krojenia z liczbą i wymiarami kawałków.",
+      },
+      pt: {
+        name: "Calculadora de fatias de bolo",
+        description:
+          "Veja quantas pessoas um bolo redondo, quadrado ou retangular serve. Escolha fatias para festa ou casamento e siga o esquema de corte com a quantidade e as medidas das fatias.",
+      },
+      ru: {
+        name: "Калькулятор порций торта",
+        description:
+          "Узнайте, на сколько человек хватит круглого, квадратного или прямоугольного торта. Выберите праздничные или свадебные порции и получите схему нарезки с числом и размерами кусков.",
+      },
+      sv: {
+        name: "Beräkna antal tårtbitar",
+        description:
+          "Se hur många en rund, kvadratisk eller rektangulär tårta räcker till. Välj bitar för fest eller bröllop och få ett skärschema med antal bitar och mått.",
+      },
+      th: {
+        name: "คำนวณจำนวนชิ้นเค้ก",
+        description:
+          "ดูว่าเค้กทรงกลม สี่เหลี่ยมจัตุรัส หรือสี่เหลี่ยมผืนผ้าแบ่งได้กี่คน เลือกขนาดสำหรับงานเลี้ยงหรืองานแต่งงาน แล้วดูแผนภาพวิธีตัดพร้อมจำนวนชิ้นและขนาด",
+      },
+      tr: {
+        name: "Pasta Porsiyonu Hesaplama",
+        description:
+          "Yuvarlak, kare veya dikdörtgen pastanızın kaç kişilik olduğunu hesaplayın. Parti ya da düğün porsiyonunu seçin, dilim sayısını ve ölçülerini kesim şemasında görün.",
+      },
+      vi: {
+        name: "Tính số phần bánh kem",
+        description:
+          "Ước tính bánh kem hình tròn, vuông hoặc chữ nhật đủ cho bao nhiêu người. Chọn phần bánh cho tiệc thường hoặc tiệc cưới và xem sơ đồ cắt kèm số miếng và kích thước.",
+      },
+      "zh-CN": {
+        name: "蛋糕份数计算器",
+        description:
+          "估算圆形、正方形或长方形蛋糕够几个人吃。选择派对或婚礼份量，按切分示意图查看每圈的块数或每块的尺寸。",
+      },
+      "zh-TW": {
+        name: "蛋糕份數計算機",
+        description:
+          "估算圓形、正方形或長方形蛋糕夠幾個人吃。選擇派對或婚宴份量，依切法示意圖查看每圈的塊數或每塊的尺寸。",
+      },
+    },
+  },
+  {
     slug: "calories-burned-calculator",
     category: "math",
     secondaryCategories: ["games"],

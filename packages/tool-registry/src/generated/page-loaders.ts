@@ -286,6 +286,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "caj-to-pdf-converter": () => import("@tool/caj-to-pdf-converter/page"),
   "caj-viewer": () => import("@tool/caj-viewer/page"),
   "cake-pan-converter": () => import("@tool/cake-pan-converter/page"),
+  "cake-serving-calculator": () => import("@tool/cake-serving-calculator/page"),
   "calories-burned-calculator": () =>
     import("@tool/calories-burned-calculator/page"),
   camera: () => import("@tool/camera/page"),
