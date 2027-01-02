@@ -25578,6 +25578,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "clay-shrinkage-calculator",
+    language: "ar",
+  },
+  {
+    slug: "clay-shrinkage-calculator",
+    language: "de",
+  },
+  {
+    slug: "clay-shrinkage-calculator",
+    language: "en",
+  },
+  {
+    slug: "clay-shrinkage-calculator",
+    language: "es",
+  },
+  {
+    slug: "clay-shrinkage-calculator",
+    language: "fr",
+  },
+  {
+    slug: "clay-shrinkage-calculator",
+    language: "he",
+  },
+  {
+    slug: "clay-shrinkage-calculator",
+    language: "hi",
+  },
+  {
+    slug: "clay-shrinkage-calculator",
+    language: "id",
+  },
+  {
+    slug: "clay-shrinkage-calculator",
+    language: "it",
+  },
+  {
+    slug: "clay-shrinkage-calculator",
+    language: "ja",
+  },
+  {
+    slug: "clay-shrinkage-calculator",
+    language: "ko",
+  },
+  {
+    slug: "clay-shrinkage-calculator",
+    language: "ms",
+  },
+  {
+    slug: "clay-shrinkage-calculator",
+    language: "nl",
+  },
+  {
+    slug: "clay-shrinkage-calculator",
+    language: "no",
+  },
+  {
+    slug: "clay-shrinkage-calculator",
+    language: "pl",
+  },
+  {
+    slug: "clay-shrinkage-calculator",
+    language: "pt",
+  },
+  {
+    slug: "clay-shrinkage-calculator",
+    language: "ru",
+  },
+  {
+    slug: "clay-shrinkage-calculator",
+    language: "sv",
+  },
+  {
+    slug: "clay-shrinkage-calculator",
+    language: "th",
+  },
+  {
+    slug: "clay-shrinkage-calculator",
+    language: "tr",
+  },
+  {
+    slug: "clay-shrinkage-calculator",
+    language: "vi",
+  },
+  {
+    slug: "clay-shrinkage-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "clay-shrinkage-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "clear-notebook-outputs",
     language: "ar",
   },

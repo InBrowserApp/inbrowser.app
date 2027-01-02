@@ -1393,6 +1393,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "claude-to-markdown",
   },
   {
+    category: "math",
+    name: "คำนวณการหดตัวของดินเซรามิก",
+    slug: "clay-shrinkage-calculator",
+  },
+  {
     category: "document",
     name: "ล้างผลลัพธ์ Jupyter Notebook",
     slug: "clear-notebook-outputs",
