@@ -1059,6 +1059,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Kalkulator Hidangan Kek",
+    slug: "cake-serving-calculator",
+  },
+  {
+    category: "math",
     name: "Kalkulator Kalori Dibakar",
     slug: "calories-burned-calculator",
   },

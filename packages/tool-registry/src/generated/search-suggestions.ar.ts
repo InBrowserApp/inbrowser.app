@@ -1059,6 +1059,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "حاسبة عدد حصص الكيك",
+    slug: "cake-serving-calculator",
+  },
+  {
+    category: "math",
     name: "حاسبة السعرات الحرارية المحروقة",
     slug: "calories-burned-calculator",
   },

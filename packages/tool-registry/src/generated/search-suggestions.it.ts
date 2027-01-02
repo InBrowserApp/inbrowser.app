@@ -1059,6 +1059,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Calcolatore di porzioni per torte",
+    slug: "cake-serving-calculator",
+  },
+  {
+    category: "math",
     name: "Calcolatore calorie bruciate",
     slug: "calories-burned-calculator",
   },

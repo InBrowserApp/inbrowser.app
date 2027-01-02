@@ -1059,6 +1059,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "מחשבון מנות לעוגה",
+    slug: "cake-serving-calculator",
+  },
+  {
+    category: "math",
     name: "מחשבון קלוריות שנשרפו",
     slug: "calories-burned-calculator",
   },

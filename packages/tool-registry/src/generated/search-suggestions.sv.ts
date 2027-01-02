@@ -1059,6 +1059,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Beräkna antal tårtbitar",
+    slug: "cake-serving-calculator",
+  },
+  {
+    category: "math",
     name: "Beräkna kaloriförbrukning",
     slug: "calories-burned-calculator",
   },

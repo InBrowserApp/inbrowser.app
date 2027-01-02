@@ -1059,6 +1059,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Pasta Porsiyonu Hesaplama",
+    slug: "cake-serving-calculator",
+  },
+  {
+    category: "math",
     name: "Yakılan Kalori Hesaplama",
     slug: "calories-burned-calculator",
   },

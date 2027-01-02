@@ -1059,6 +1059,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "ケーキの切り分け計算ツール",
+    slug: "cake-serving-calculator",
+  },
+  {
+    category: "math",
     name: "消費カロリー計算",
     slug: "calories-burned-calculator",
   },

@@ -19414,6 +19414,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "cake-serving-calculator",
+    language: "ar",
+  },
+  {
+    slug: "cake-serving-calculator",
+    language: "de",
+  },
+  {
+    slug: "cake-serving-calculator",
+    language: "en",
+  },
+  {
+    slug: "cake-serving-calculator",
+    language: "es",
+  },
+  {
+    slug: "cake-serving-calculator",
+    language: "fr",
+  },
+  {
+    slug: "cake-serving-calculator",
+    language: "he",
+  },
+  {
+    slug: "cake-serving-calculator",
+    language: "hi",
+  },
+  {
+    slug: "cake-serving-calculator",
+    language: "id",
+  },
+  {
+    slug: "cake-serving-calculator",
+    language: "it",
+  },
+  {
+    slug: "cake-serving-calculator",
+    language: "ja",
+  },
+  {
+    slug: "cake-serving-calculator",
+    language: "ko",
+  },
+  {
+    slug: "cake-serving-calculator",
+    language: "ms",
+  },
+  {
+    slug: "cake-serving-calculator",
+    language: "nl",
+  },
+  {
+    slug: "cake-serving-calculator",
+    language: "no",
+  },
+  {
+    slug: "cake-serving-calculator",
+    language: "pl",
+  },
+  {
+    slug: "cake-serving-calculator",
+    language: "pt",
+  },
+  {
+    slug: "cake-serving-calculator",
+    language: "ru",
+  },
+  {
+    slug: "cake-serving-calculator",
+    language: "sv",
+  },
+  {
+    slug: "cake-serving-calculator",
+    language: "th",
+  },
+  {
+    slug: "cake-serving-calculator",
+    language: "tr",
+  },
+  {
+    slug: "cake-serving-calculator",
+    language: "vi",
+  },
+  {
+    slug: "cake-serving-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "cake-serving-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "calories-burned-calculator",
     language: "ar",
   },

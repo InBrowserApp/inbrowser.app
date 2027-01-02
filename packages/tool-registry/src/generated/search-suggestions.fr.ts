@@ -1059,6 +1059,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Calculateur de parts de gâteau",
+    slug: "cake-serving-calculator",
+  },
+  {
+    category: "math",
     name: "Calculateur de calories brûlées",
     slug: "calories-burned-calculator",
   },
