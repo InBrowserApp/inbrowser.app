@@ -10,7 +10,7 @@
   "wet": "Saiz tanah liat basah",
   "hint": "Gunakan unit yang sama untuk semua ukuran. Pecahan seperti 3 1/2 juga boleh digunakan.",
   "percent": "Masukkan jumlah pengecutan antara 0% hingga 50%.",
-  "length": "Masukkan panjang dari 0.001 hingga 1,000,000.",
+  "length": "Masukkan panjang dari 0.001 hingga 1000000.",
   "range": "Panjang selepas dibakar mestilah antara separuh dengan keseluruhan panjang semasa basah.",
   "empty": "Masukkan peratus pengecutan atau kedua-dua ukuran jalur ujian untuk melihat hasilnya.",
   "missing": "Masukkan satu ukuran objek untuk mengira ukuran yang satu lagi.",

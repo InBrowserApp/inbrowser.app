@@ -176,7 +176,11 @@ export default function ClayShrinkageCalculator({
           {result && (
             <div className="grid gap-3">
               {sizes.map((k) => (
-                <div key={k} className="grid gap-1 text-sm">
+                <div
+                  key={k}
+                  aria-hidden={k === target}
+                  className="grid gap-1 text-sm"
+                >
                   <div className={row}>
                     <span>{m[k]}</span>
                     <bdi dir="ltr" className="tabular-nums">

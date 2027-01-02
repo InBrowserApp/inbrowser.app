@@ -10,7 +10,7 @@
   "wet": "Kích thước phôi ướt",
   "hint": "Dùng cùng một đơn vị cho mọi số đo. Có thể nhập phân số như 3 1/2.",
   "percent": "Nhập độ co tổng từ 0% đến 50%.",
-  "length": "Nhập chiều dài từ 0,001 đến 1.000.000.",
+  "length": "Nhập chiều dài từ 0,001 đến 1000000.",
   "range": "Chiều dài sau nung phải bằng ít nhất một nửa chiều dài lúc ướt và không vượt quá chiều dài lúc ướt.",
   "empty": "Nhập độ co hoặc cả hai số đo của thanh mẫu để xem kết quả.",
   "missing": "Nhập kích thước sản phẩm để tính kích thước ở giai đoạn còn lại.",

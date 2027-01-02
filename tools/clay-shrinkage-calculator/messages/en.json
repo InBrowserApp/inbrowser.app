@@ -10,7 +10,7 @@
   "wet": "Wet clay size",
   "hint": "Use the same unit throughout. Fractions such as 3 1/2 are welcome.",
   "percent": "Enter total shrinkage from 0% to 50%.",
-  "length": "Enter a length from 0.001 to 1,000,000.",
+  "length": "Enter a length from 0.001 to 1000000.",
   "range": "The fired length must be between half and all of the wet length.",
   "empty": "Enter the shrinkage or both test lengths to see the result.",
   "missing": "Enter a piece size to calculate the other dimension.",

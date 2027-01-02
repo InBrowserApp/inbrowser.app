@@ -75,3 +75,28 @@ test("handles endpoints and nonzero loss below display precision", () => {
     calculate({ ...example, rate: "0.0001" }, "known", "wet", "en").stats?.loss
   ).toBe("< 0.01%")
 })
+
+test("accepts percentages isolated for right-to-left guides and copied summaries", () => {
+  for (const [lang, number] of [
+    ["ar", "12٫6%"],
+    ["he", "12.6%"],
+  ] as const) {
+    const clipboard = new Intl.NumberFormat(lang, {
+      style: "percent",
+      maximumFractionDigits: 2,
+    }).format(0.126)
+    const expected = calculate(
+      { ...example, rate: "12.6" },
+      "known",
+      "wet",
+      lang
+    )
+    expect(expected.stats?.loss).toBe(clipboard)
+    for (const text of [number, clipboard]) {
+      const rate = "\u2066" + text + "\u2069"
+      expect(calculate({ ...example, rate }, "known", "wet", lang)).toEqual(
+        expected
+      )
+    }
+  }
+})

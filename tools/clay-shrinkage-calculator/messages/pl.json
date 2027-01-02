@@ -10,7 +10,7 @@
   "wet": "Wymiar w mokrej glinie",
   "hint": "Używaj tej samej jednostki. Możesz wpisywać ułamki, np. 3 1/2.",
   "percent": "Podaj skurcz całkowity od 0% do 50%.",
-  "length": "Podaj długość od 0,001 do 1 000 000.",
+  "length": "Podaj długość od 0,001 do 1000000.",
   "range": "Długość po wypale musi wynosić od połowy do pełnej długości mokrej próbki.",
   "empty": "Podaj skurcz lub obie długości próbki, aby zobaczyć wynik.",
   "missing": "Podaj jeden wymiar przedmiotu, aby obliczyć drugi.",

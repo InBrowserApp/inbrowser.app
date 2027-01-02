@@ -10,7 +10,7 @@
   "wet": "Mål i våt leire",
   "hint": "Bruk samme enhet hele veien. Du kan også skrive brøker som 3 1/2.",
   "percent": "Oppgi total krymping fra 0 % til 50 %.",
-  "length": "Oppgi en lengde fra 0,001 til 1 000 000.",
+  "length": "Oppgi en lengde fra 0,001 til 1000000.",
   "range": "Lengden etter brenning må være mellom halvparten og hele lengden i våt tilstand.",
   "empty": "Oppgi krympingen eller begge målene fra prøvestaven for å se resultatet.",
   "missing": "Oppgi ett mål på gjenstanden for å beregne det andre.",

@@ -10,7 +10,7 @@
   "wet": "Mått i våt lera",
   "hint": "Använd samma enhet genomgående. Du kan även skriva bråktal som 3 1/2.",
   "percent": "Ange en total krympning från 0 % till 50 %.",
-  "length": "Ange en längd från 0,001 till 1 000 000.",
+  "length": "Ange en längd från 0,001 till 1000000.",
   "range": "Längden efter bränning måste ligga mellan halva och hela längden i vått tillstånd.",
   "empty": "Ange krympningen eller båda måtten på provstaven för att se resultatet.",
   "missing": "Ange ett mått på föremålet för att beräkna det andra.",

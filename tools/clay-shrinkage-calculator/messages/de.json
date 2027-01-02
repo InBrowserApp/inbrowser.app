@@ -10,7 +10,7 @@
   "wet": "Nassmaß",
   "hint": "Verwende durchgehend dieselbe Einheit. Auch Brüche wie 3 1/2 sind möglich.",
   "percent": "Gib eine Gesamtschwindung von 0 % bis 50 % ein.",
-  "length": "Gib eine Länge von 0,001 bis 1.000.000 ein.",
+  "length": "Gib eine Länge von 0,001 bis 1000000 ein.",
   "range": "Die Länge nach dem Brand muss zwischen der Hälfte und der vollen Länge im nassen Zustand liegen.",
   "empty": "Gib die Schwindung oder beide Messlängen ein, um das Ergebnis zu sehen.",
   "missing": "Gib ein Maß des Werkstücks ein, um das andere zu berechnen.",

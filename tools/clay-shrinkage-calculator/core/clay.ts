@@ -17,7 +17,7 @@ export function calculate(
     const raw =
       key === "rate"
         ? text
-            .replace(/[\u061c\u200e\u200f]/g, "")
+            .replaceAll(/\p{Bidi_Control}/gu, "")
             .trim()
             .replace(/^[%٪％]|[%٪％]$/, "")
         : text
@@ -69,24 +69,17 @@ export function calculate(
   const loss = format(d - n, d, pct)
   const increase = format(d - n, n, pct)
   const scale = format(d, n, pct)
-  const result = size
-    ? {
-        wet: format(
-          size.n * (given === "wet" ? 1n : d),
-          size.d * (given === "wet" ? 1n : n),
-          length
-        ),
-        fired: format(
-          size.n * (given === "fired" ? 1n : n),
-          size.d * (given === "fired" ? 1n : d),
-          length
-        ),
-      }
-    : undefined
+  function dimensions() {
+    if (!size) return
+    const original = format(size.n, size.d, length)
+    return given === "wet"
+      ? { wet: original, fired: format(size.n * n, size.d * d, length) }
+      : { wet: format(size.n * d, size.d * n, length), fired: original }
+  }
   return {
     errors,
     stats: { loss, increase, scale },
-    result,
+    result: dimensions(),
     retained: Number(n) / Number(d),
   }
 }

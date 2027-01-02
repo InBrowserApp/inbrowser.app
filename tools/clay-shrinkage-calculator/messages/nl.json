@@ -10,7 +10,7 @@
   "wet": "Maat van de natte klei",
   "hint": "Gebruik overal dezelfde eenheid. Breuken zoals 3 1/2 zijn ook mogelijk.",
   "percent": "Vul een totale krimp van 0% tot en met 50% in.",
-  "length": "Vul een lengte van 0,001 tot en met 1.000.000 in.",
+  "length": "Vul een lengte van 0,001 tot en met 1000000 in.",
   "range": "De lengte na het bakken moet tussen de helft en de volledige natte lengte liggen.",
   "empty": "Vul de krimp of beide meetlengtes in om het resultaat te zien.",
   "missing": "Vul een maat van je werkstuk in om de andere te berekenen.",
