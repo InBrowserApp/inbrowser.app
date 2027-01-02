@@ -7723,6 +7723,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "tap-drill-size-calculator",
   },
   {
+    category: "3d-cad",
+    name: "테이퍼 각도 계산기",
+    slug: "taper-angle-calculator",
+  },
+  {
     category: "spreadsheet",
     name: "TCX를 CSV로 변환",
     slug: "tcx-to-csv-converter",

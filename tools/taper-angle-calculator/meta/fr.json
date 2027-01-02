@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur d’angle de cône",
+  "description": "Calculez le demi-angle et l’angle au sommet à partir de deux diamètres et de la longueur axiale ou du rapport de conicité. Obtenez la variation du diamètre par pouce et par pied pour le tournage et la CAO."
+}

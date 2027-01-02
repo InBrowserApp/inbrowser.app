@@ -7723,6 +7723,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "tap-drill-size-calculator",
   },
   {
+    category: "3d-cad",
+    name: "מחשבון זווית קונוס",
+    slug: "taper-angle-calculator",
+  },
+  {
     category: "spreadsheet",
     name: "ממיר TCX ל־CSV",
     slug: "tcx-to-csv-converter",

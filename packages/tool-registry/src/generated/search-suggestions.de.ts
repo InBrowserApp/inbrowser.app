@@ -7723,6 +7723,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "tap-drill-size-calculator",
   },
   {
+    category: "3d-cad",
+    name: "Kegelwinkel berechnen",
+    slug: "taper-angle-calculator",
+  },
+  {
     category: "spreadsheet",
     name: "TCX in CSV umwandeln",
     slug: "tcx-to-csv-converter",

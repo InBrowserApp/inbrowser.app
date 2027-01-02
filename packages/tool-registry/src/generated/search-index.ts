@@ -201783,6 +201783,141 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "taper-angle-calculator",
+    category: "3d-cad",
+    secondaryCategories: ["math"],
+    icon: "drafting-compass",
+    tags: [
+      "taper calculator",
+      "taper angle calculator",
+      "lathe taper",
+      "taper turning",
+      "cone angle",
+      "included angle",
+      "half angle",
+      "taper per foot",
+      "taper ratio",
+      "machining",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة زاوية الاستدقاق",
+        description:
+          "احسب نصف زاوية المخروط والزاوية الكاملة من قطرين والطول المحوري أو من نسبة الاستدقاق. اعرف تغيّر القطر لكل بوصة ولكل قدم في الخراطة والتصميم بمساعدة الحاسوب.",
+      },
+      de: {
+        name: "Kegelwinkel berechnen",
+        description:
+          "Berechne halben und vollen Kegelwinkel aus zwei Durchmessern und der axialen Länge oder dem Kegelverhältnis. Ermittle die Durchmesseränderung pro Zoll und Fuß für Drehbank und CAD.",
+      },
+      en: {
+        name: "Taper Angle Calculator",
+        description:
+          "Find the taper half-angle and included angle from two diameters and axial length or a taper ratio. Get diameter change per inch and per foot for lathe and CAD work.",
+      },
+      es: {
+        name: "Calculadora de ángulos de conicidad",
+        description:
+          "Calcula el semiángulo y el ángulo total del cono a partir de dos diámetros y la longitud axial o de la conicidad. Obtén la variación del diámetro por pulgada y por pie para torno y CAD.",
+      },
+      fr: {
+        name: "Calculateur d’angle de cône",
+        description:
+          "Calculez le demi-angle et l’angle au sommet à partir de deux diamètres et de la longueur axiale ou du rapport de conicité. Obtenez la variation du diamètre par pouce et par pied pour le tournage et la CAO.",
+      },
+      he: {
+        name: "מחשבון זווית קונוס",
+        description:
+          "חשבו את חצי זווית הקונוס ואת זווית הראש לפי שני קטרים ואורך צירי או לפי יחס קוניות. קבלו את השינוי בקוטר לאינץ׳ ולרגל לחריטה ולתכנון ב־CAD.",
+      },
+      hi: {
+        name: "टेपर एंगल कैलकुलेटर",
+        description:
+          "दो व्यास और अक्षीय लंबाई या टेपर अनुपात से आधा और पूरा टेपर कोण निकालें। खराद और CAD के काम के लिए प्रति इंच और प्रति फुट व्यास में बदलाव जानें।",
+      },
+      id: {
+        name: "Kalkulator Sudut Tirus",
+        description:
+          "Hitung setengah sudut dan sudut penuh dari dua diameter dan panjang aksial atau dari rasio ketirusan. Dapatkan perubahan diameter per inci dan per kaki untuk pembubutan dan CAD.",
+      },
+      it: {
+        name: "Calcolatore dell’angolo di conicità",
+        description:
+          "Calcola il semiangolo e l’angolo al vertice dai due diametri e dalla lunghezza assiale o dal rapporto di conicità. Trova la variazione del diametro per pollice e per piede per tornitura e CAD.",
+      },
+      ja: {
+        name: "テーパー角度計算ツール",
+        description:
+          "大径・小径・軸方向の長さ、またはテーパー比から半角と全角を計算。旋盤加工や CAD 製図に使う、インチあたりとフィートあたりの直径変化量も確認できます。",
+      },
+      ko: {
+        name: "테이퍼 각도 계산기",
+        description:
+          "큰 지름과 작은 지름, 축 방향 길이 또는 테이퍼 비로 반각과 꼭지각을 계산하세요. 선반 가공과 CAD 설계에 필요한 인치당 및 피트당 지름 변화량도 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Sudut Tirus",
+        description:
+          "Kira separuh sudut dan sudut penuh daripada dua diameter dan panjang paksi atau nisbah ketirusan. Dapatkan perubahan diameter setiap inci dan setiap kaki untuk kerja melarik dan CAD.",
+      },
+      nl: {
+        name: "Conushoek berekenen",
+        description:
+          "Bereken de halve en volledige conushoek uit twee diameters en de axiale lengte of uit de coniciteit. Bekijk de diameterverandering per inch en per voet voor draaiwerk en CAD.",
+      },
+      no: {
+        name: "Beregn konusvinkel",
+        description:
+          "Finn halv og full konusvinkel fra to diametre og aksial lengde eller fra konusforholdet. Se diameterendringen per tomme og per fot for dreiing og CAD.",
+      },
+      pl: {
+        name: "Kalkulator kąta stożka",
+        description:
+          "Oblicz półkąt i pełny kąt stożka z dwóch średnic i długości osiowej lub ze zbieżności. Sprawdź zmianę średnicy na cal i na stopę przy toczeniu i projektowaniu w CAD.",
+      },
+      pt: {
+        name: "Calculadora de ângulo de conicidade",
+        description:
+          "Calcule o semiângulo e o ângulo total do cone com dois diâmetros e o comprimento axial ou com a razão de conicidade. Veja a variação do diâmetro por polegada e por pé para torneamento e CAD.",
+      },
+      ru: {
+        name: "Калькулятор угла конуса",
+        description:
+          "Рассчитайте угол уклона и полный угол конуса по двум диаметрам и осевой длине или по конусности. Узнайте изменение диаметра на дюйм и на фут для токарных работ и САПР.",
+      },
+      sv: {
+        name: "Beräkna konvinkel",
+        description:
+          "Beräkna halva och hela konvinkeln från två diametrar och den axiella längden eller från koniciteten. Se diameterändringen per tum och per fot för svarvning och CAD.",
+      },
+      th: {
+        name: "เครื่องคำนวณมุมเรียว",
+        description:
+          "คำนวณมุมครึ่งเรียวและมุมรวมจากเส้นผ่านศูนย์กลางสองด้านกับความยาวตามแนวแกน หรือจากอัตราเรียว ดูระยะเปลี่ยนแปลงของเส้นผ่านศูนย์กลางต่อนิ้วและต่อฟุตสำหรับงานกลึงและงาน CAD",
+      },
+      tr: {
+        name: "Koniklik açısı hesaplama",
+        description:
+          "İki çap ve eksenel uzunluktan ya da koniklik oranından yarım açıyı ve tepe açısını hesaplayın. Torna ve CAD çalışmaları için inç ve fit başına çap değişimini bulun.",
+      },
+      vi: {
+        name: "Máy tính góc côn",
+        description:
+          "Tính nửa góc côn và góc côn toàn phần từ hai đường kính và chiều dài dọc trục hoặc từ tỷ số côn. Xem mức thay đổi đường kính trên mỗi inch và mỗi foot khi tiện hoặc vẽ CAD.",
+      },
+      "zh-CN": {
+        name: "锥度与锥角计算器",
+        description:
+          "输入大端直径、小端直径和轴向长度，或直接输入锥度比，计算圆锥半角和完整锥角。查看每英寸和每英尺的直径变化量，方便车削加工和 CAD 制图。",
+      },
+      "zh-TW": {
+        name: "錐度與錐角計算機",
+        description:
+          "輸入大徑、小徑與軸向長度，或直接輸入錐度比，計算圓錐半角與全角。查看每英吋及每英呎的直徑變化量，方便車床加工與 CAD 製圖。",
+      },
+    },
+  },
+  {
     slug: "tcx-to-csv-converter",
     category: "spreadsheet",
     secondaryCategories: ["geo"],

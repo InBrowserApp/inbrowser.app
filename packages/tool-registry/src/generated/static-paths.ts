@@ -142050,6 +142050,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "taper-angle-calculator",
+    language: "ar",
+  },
+  {
+    slug: "taper-angle-calculator",
+    language: "de",
+  },
+  {
+    slug: "taper-angle-calculator",
+    language: "en",
+  },
+  {
+    slug: "taper-angle-calculator",
+    language: "es",
+  },
+  {
+    slug: "taper-angle-calculator",
+    language: "fr",
+  },
+  {
+    slug: "taper-angle-calculator",
+    language: "he",
+  },
+  {
+    slug: "taper-angle-calculator",
+    language: "hi",
+  },
+  {
+    slug: "taper-angle-calculator",
+    language: "id",
+  },
+  {
+    slug: "taper-angle-calculator",
+    language: "it",
+  },
+  {
+    slug: "taper-angle-calculator",
+    language: "ja",
+  },
+  {
+    slug: "taper-angle-calculator",
+    language: "ko",
+  },
+  {
+    slug: "taper-angle-calculator",
+    language: "ms",
+  },
+  {
+    slug: "taper-angle-calculator",
+    language: "nl",
+  },
+  {
+    slug: "taper-angle-calculator",
+    language: "no",
+  },
+  {
+    slug: "taper-angle-calculator",
+    language: "pl",
+  },
+  {
+    slug: "taper-angle-calculator",
+    language: "pt",
+  },
+  {
+    slug: "taper-angle-calculator",
+    language: "ru",
+  },
+  {
+    slug: "taper-angle-calculator",
+    language: "sv",
+  },
+  {
+    slug: "taper-angle-calculator",
+    language: "th",
+  },
+  {
+    slug: "taper-angle-calculator",
+    language: "tr",
+  },
+  {
+    slug: "taper-angle-calculator",
+    language: "vi",
+  },
+  {
+    slug: "taper-angle-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "taper-angle-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "tcx-to-csv-converter",
     language: "ar",
   },
