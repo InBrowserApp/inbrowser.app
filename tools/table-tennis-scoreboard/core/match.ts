@@ -1,13 +1,10 @@
-export type Player = 0 | 1
+import {
+  readRally,
+  type Player,
+  type RallyMatch,
+} from "@workspace/ui/lib/rally-score"
 type Pair = [number, number]
-
-export type Match = {
-  names: [string, string]
-  first: Player
-  best: 3 | 5 | 7
-  swapped: boolean
-  history: string
-}
+export type Match = RallyMatch & { best: 3 | 5 | 7 }
 export const initial: Match = {
   names: ["", ""],
   first: 0,
@@ -17,29 +14,13 @@ export const initial: Match = {
 }
 
 export function restore(raw: string | null): Match {
-  if (!raw) return initial
-  try {
-    const match = JSON.parse(raw)
-    if (
-      Array.isArray(match?.names) &&
-      match.names.length === 2 &&
-      match.names.every(
-        (s: unknown) => typeof s === "string" && s.length <= 32
-      ) &&
-      (match.first === 0 || match.first === 1) &&
-      (match.best === 3 || match.best === 5 || match.best === 7) &&
-      typeof match.swapped === "boolean" &&
-      typeof match.history === "string" &&
-      /^[01]*$/.test(match.history)
-    )
-      return match
-  } catch {
-    // Ignore a damaged tab session.
-  }
-  return initial
+  const match = readRally(raw)
+  return match && (match.best === 3 || match.best === 5 || match.best === 7)
+    ? { ...match, best: match.best }
+    : initial
 }
 
-export function other(i: Player): Player {
+function other(i: Player): Player {
   return i === 0 ? 1 : 0
 }
 

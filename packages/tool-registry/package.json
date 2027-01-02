@@ -119,6 +119,7 @@
     "@tool/awg-wire-size-converter": "workspace:*",
     "@tool/azw3-to-pdf-converter": "workspace:*",
     "@tool/backpacking-weight-calculator": "workspace:*",
+    "@tool/badminton-scoreboard": "workspace:*",
     "@tool/bakers-percentage-calculator": "workspace:*",
     "@tool/balance-transfer-calculator": "workspace:*",
     "@tool/balloon-payment-calculator": "workspace:*",

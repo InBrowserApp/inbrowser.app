@@ -10306,6 +10306,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "badminton-scoreboard",
+    language: "ar",
+  },
+  {
+    slug: "badminton-scoreboard",
+    language: "de",
+  },
+  {
+    slug: "badminton-scoreboard",
+    language: "en",
+  },
+  {
+    slug: "badminton-scoreboard",
+    language: "es",
+  },
+  {
+    slug: "badminton-scoreboard",
+    language: "fr",
+  },
+  {
+    slug: "badminton-scoreboard",
+    language: "he",
+  },
+  {
+    slug: "badminton-scoreboard",
+    language: "hi",
+  },
+  {
+    slug: "badminton-scoreboard",
+    language: "id",
+  },
+  {
+    slug: "badminton-scoreboard",
+    language: "it",
+  },
+  {
+    slug: "badminton-scoreboard",
+    language: "ja",
+  },
+  {
+    slug: "badminton-scoreboard",
+    language: "ko",
+  },
+  {
+    slug: "badminton-scoreboard",
+    language: "ms",
+  },
+  {
+    slug: "badminton-scoreboard",
+    language: "nl",
+  },
+  {
+    slug: "badminton-scoreboard",
+    language: "no",
+  },
+  {
+    slug: "badminton-scoreboard",
+    language: "pl",
+  },
+  {
+    slug: "badminton-scoreboard",
+    language: "pt",
+  },
+  {
+    slug: "badminton-scoreboard",
+    language: "ru",
+  },
+  {
+    slug: "badminton-scoreboard",
+    language: "sv",
+  },
+  {
+    slug: "badminton-scoreboard",
+    language: "th",
+  },
+  {
+    slug: "badminton-scoreboard",
+    language: "tr",
+  },
+  {
+    slug: "badminton-scoreboard",
+    language: "vi",
+  },
+  {
+    slug: "badminton-scoreboard",
+    language: "zh-CN",
+  },
+  {
+    slug: "badminton-scoreboard",
+    language: "zh-TW",
+  },
+  {
     slug: "bakers-percentage-calculator",
     language: "ar",
   },
