@@ -913,6 +913,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bookmarks-to-csv-converter",
   },
   {
+    category: "web",
+    name: "북마크를 Markdown으로 변환",
+    slug: "bookmarks-to-markdown",
+  },
+  {
     category: "geo",
     name: "시추주상도 작성기",
     slug: "borehole-log-generator",

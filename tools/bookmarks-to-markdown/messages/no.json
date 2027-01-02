@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Velg bokmerkefil",
+  "changeFile": "Bytt fil",
+  "dropHint": "Slipp en HTML-fil med bokmerker her",
+  "privacy": "Filen blir i nettleseren. Lenker og ikoner åpnes aldri.",
+  "example": "Prøv et eksempel",
+  "clear": "Tøm",
+  "download": "Last ned .md",
+  "busy": "Leser bokmerker…",
+  "error": "Kunne ikke lese filen. Eksporter bokmerkene som UTF-8-HTML og prøv igjen.",
+  "large": "Filen overstiger 20 MiB eller den utvidede listen er for stor. Prøv en mindre eksport.",
+  "empty": "Fant ingen støttede nettbokmerker. Velg en HTML-eksport fra nettleseren med HTTP- eller HTTPS-lenker.",
+  "total": "Bokmerker",
+  "skipped": "Lenker hoppet over",
+  "preview": "Markdown-kildetekst",
+  "sampleFolder": "Lesing",
+  "sampleChild": "Nettstandarder",
+  "copy": "Kopier Markdown",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes",
+  "truncated": "Bare begynnelsen vises. Kopier eller last ned listen for å se alt."
+}

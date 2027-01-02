@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Wybierz plik zakładek",
+  "changeFile": "Zmień plik",
+  "dropHint": "Upuść tutaj plik HTML zakładek",
+  "privacy": "Plik pozostaje w tej przeglądarce. Linki i ikony nie są otwierane.",
+  "example": "Wypróbuj przykład",
+  "clear": "Wyczyść",
+  "download": "Pobierz .md",
+  "busy": "Odczytywanie zakładek…",
+  "error": "Nie udało się odczytać pliku. Wyeksportuj zakładki jako HTML w UTF-8 i spróbuj ponownie.",
+  "large": "Plik przekracza 20 MiB lub rozwinięta lista jest zbyt duża. Spróbuj mniejszego eksportu.",
+  "empty": "Nie znaleziono obsługiwanych zakładek internetowych. Wybierz eksport HTML zakładek przeglądarki z linkami HTTP lub HTTPS.",
+  "total": "Zakładki",
+  "skipped": "Pominięte linki",
+  "preview": "Kod źródłowy Markdown",
+  "sampleFolder": "Czytanie",
+  "sampleChild": "Standardy sieciowe",
+  "copy": "Kopiuj Markdown",
+  "copied": "Skopiowano",
+  "failed": "Kopiowanie nie powiodło się",
+  "truncated": "Widać tylko początek listy. Skopiuj ją lub pobierz, aby zobaczyć całość."
+}

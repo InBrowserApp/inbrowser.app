@@ -1,0 +1,13 @@
+{
+  "name": "@workspace/bookmarks-html",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./sample": "./src/sample.ts"
+  },
+  "dependencies": {
+    "parse5": "catalog:"
+  }
+}

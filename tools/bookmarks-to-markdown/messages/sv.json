@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Välj bokmärkesfil",
+  "changeFile": "Byt fil",
+  "dropHint": "Släpp en HTML-fil med bokmärken här",
+  "privacy": "Filen stannar i webbläsaren. Länkar och ikoner öppnas aldrig.",
+  "example": "Prova ett exempel",
+  "clear": "Rensa",
+  "download": "Ladda ner .md",
+  "busy": "Läser bokmärken…",
+  "error": "Kunde inte läsa filen. Exportera bokmärken som UTF-8-HTML och försök igen.",
+  "large": "Filen överstiger 20 MiB eller den utökade listan är för stor. Prova en mindre export.",
+  "empty": "Inga webbokmärken som stöds hittades. Välj en HTML-export från webbläsaren med HTTP- eller HTTPS-länkar.",
+  "total": "Bokmärken",
+  "skipped": "Överhoppade länkar",
+  "preview": "Markdown-källtext",
+  "sampleFolder": "Läsning",
+  "sampleChild": "Webbstandarder",
+  "copy": "Kopiera Markdown",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades",
+  "truncated": "Bara början visas. Kopiera eller ladda ner listan för att se allt."
+}

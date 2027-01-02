@@ -8,10 +8,10 @@
     "./page": "./index.astro"
   },
   "dependencies": {
+    "@workspace/bookmarks-html": "workspace:*",
     "@workspace/record-csv": "workspace:*",
     "@workspace/tool-sdk": "workspace:*",
-    "@workspace/ui": "workspace:*",
-    "parse5": "catalog:"
+    "@workspace/ui": "workspace:*"
   },
   "peerDependencies": {
     "astro": "catalog:",

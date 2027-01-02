@@ -1,3 +1,4 @@
+import { sampleBookmarks } from "@workspace/bookmarks-html/sample"
 import { useRef, useState } from "react"
 import { FileDropPicker } from "@workspace/ui/components/tool/file-drop-picker"
 import { Button } from "@workspace/ui/components/ui/button"
@@ -29,28 +30,6 @@ export default function BookmarksToCsv({
     setResult(undefined)
     run(file, setResult, () => setResult({ error: "error" }))
   }
-  function sample() {
-    open(
-      new File(
-        [
-          `<!DOCTYPE NETSCAPE-Bookmark-file-1>
-<DL><p>
-<DT><H3>${m.sampleFolder}</H3>
-<DL><p>
-<DT><A HREF="https://developer.mozilla.org/" ADD_DATE="1704067200">MDN</A>
-<DT><H3>${m.sampleChild}</H3>
-<DL><p>
-<DT><A HREF="https://www.w3.org/">W3C</A>
-<DT><A HREF="https://html.spec.whatwg.org/">HTML</A>
-</DL><p>
-</DL><p>
-<DT><A HREF="https://developer.mozilla.org/">MDN</A>
-</DL><p>`,
-        ],
-        "bookmarks.html"
-      )
-    )
-  }
   const data = result && "preview" in result ? result : undefined
   const headers = ["URL", m.title, m.folder, m.added]
   const num = new Intl.NumberFormat(lang).format
@@ -63,7 +42,7 @@ export default function BookmarksToCsv({
         accept=".html,.htm,text/html"
         formats="HTML · UTF-8 · 20 MiB"
         onFile={open}
-        example={{ label: m.example, onClick: sample }}
+        example={{ label: m.example, onClick: () => open(sampleBookmarks(m)) }}
       />
       {name && (
         <section className="grid min-w-0 grid-cols-1 gap-3 rounded-xl border bg-card p-4 sm:p-5">

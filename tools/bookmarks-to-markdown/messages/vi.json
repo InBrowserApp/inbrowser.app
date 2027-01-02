@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Chọn tệp dấu trang",
+  "changeFile": "Đổi tệp",
+  "dropHint": "Thả tệp HTML dấu trang vào đây",
+  "privacy": "Tệp nằm trong trình duyệt này. Liên kết và biểu tượng không được mở.",
+  "example": "Dùng ví dụ",
+  "clear": "Xóa",
+  "download": "Tải tệp .md",
+  "busy": "Đang đọc dấu trang…",
+  "error": "Không thể đọc tệp. Hãy xuất dấu trang thành HTML UTF-8 rồi thử lại.",
+  "large": "Tệp vượt 20 MiB hoặc danh sách sau khi mở rộng quá lớn. Hãy thử bản xuất nhỏ hơn.",
+  "empty": "Không tìm thấy dấu trang web được hỗ trợ. Hãy chọn tệp HTML xuất từ trình duyệt có liên kết HTTP hoặc HTTPS.",
+  "total": "Dấu trang",
+  "skipped": "Liên kết đã bỏ qua",
+  "preview": "Mã nguồn Markdown",
+  "sampleFolder": "Đọc",
+  "sampleChild": "Tiêu chuẩn web",
+  "copy": "Sao chép Markdown",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại",
+  "truncated": "Chỉ hiển thị phần đầu. Hãy sao chép hoặc tải xuống để xem toàn bộ danh sách."
+}

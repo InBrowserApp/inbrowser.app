@@ -250,6 +250,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/bookmarks-html-generator/page"),
   "bookmarks-to-csv-converter": () =>
     import("@tool/bookmarks-to-csv-converter/page"),
+  "bookmarks-to-markdown": () => import("@tool/bookmarks-to-markdown/page"),
   "borehole-log-generator": () => import("@tool/borehole-log-generator/page"),
   "bowling-score-calculator": () =>
     import("@tool/bowling-score-calculator/page"),

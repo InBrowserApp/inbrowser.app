@@ -1,0 +1,4 @@
+{
+  "name": "Chuyển dấu trang sang Markdown",
+  "description": "Chuyển tệp HTML chứa dấu trang từ Chrome, Firefox hoặc Edge thành danh sách Markdown nhiều cấp. Giữ nguyên cấu trúc thư mục và thứ tự liên kết, sao chép văn bản hoặc tải tệp .md."
+}

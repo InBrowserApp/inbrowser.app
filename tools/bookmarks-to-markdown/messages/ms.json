@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Pilih fail penanda halaman",
+  "changeFile": "Tukar fail",
+  "dropHint": "Lepaskan fail HTML penanda halaman di sini",
+  "privacy": "Fail kekal dalam pelayar ini. Pautan dan ikon tidak dibuka.",
+  "example": "Cuba contoh",
+  "clear": "Kosongkan",
+  "download": "Muat turun .md",
+  "busy": "Membaca penanda halaman…",
+  "error": "Fail tidak dapat dibaca. Eksport penanda halaman sebagai HTML UTF-8 dan cuba lagi.",
+  "large": "Fail melebihi 20 MiB atau senarai yang dikembangkan terlalu besar. Cuba eksport yang lebih kecil.",
+  "empty": "Tiada penanda halaman web yang disokong. Pilih eksport HTML pelayar yang mempunyai pautan HTTP atau HTTPS.",
+  "total": "Penanda halaman",
+  "skipped": "Pautan dilangkau",
+  "preview": "Teks sumber Markdown",
+  "sampleFolder": "Bacaan",
+  "sampleChild": "Piawaian web",
+  "copy": "Salin Markdown",
+  "copied": "Disalin",
+  "failed": "Salinan gagal",
+  "truncated": "Hanya bahagian awal dipaparkan. Salin atau muat turun untuk mendapatkan senarai lengkap."
+}
