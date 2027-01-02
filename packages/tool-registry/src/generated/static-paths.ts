@@ -16746,6 +16746,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "bookmarks-to-markdown",
+    language: "ar",
+  },
+  {
+    slug: "bookmarks-to-markdown",
+    language: "de",
+  },
+  {
+    slug: "bookmarks-to-markdown",
+    language: "en",
+  },
+  {
+    slug: "bookmarks-to-markdown",
+    language: "es",
+  },
+  {
+    slug: "bookmarks-to-markdown",
+    language: "fr",
+  },
+  {
+    slug: "bookmarks-to-markdown",
+    language: "he",
+  },
+  {
+    slug: "bookmarks-to-markdown",
+    language: "hi",
+  },
+  {
+    slug: "bookmarks-to-markdown",
+    language: "id",
+  },
+  {
+    slug: "bookmarks-to-markdown",
+    language: "it",
+  },
+  {
+    slug: "bookmarks-to-markdown",
+    language: "ja",
+  },
+  {
+    slug: "bookmarks-to-markdown",
+    language: "ko",
+  },
+  {
+    slug: "bookmarks-to-markdown",
+    language: "ms",
+  },
+  {
+    slug: "bookmarks-to-markdown",
+    language: "nl",
+  },
+  {
+    slug: "bookmarks-to-markdown",
+    language: "no",
+  },
+  {
+    slug: "bookmarks-to-markdown",
+    language: "pl",
+  },
+  {
+    slug: "bookmarks-to-markdown",
+    language: "pt",
+  },
+  {
+    slug: "bookmarks-to-markdown",
+    language: "ru",
+  },
+  {
+    slug: "bookmarks-to-markdown",
+    language: "sv",
+  },
+  {
+    slug: "bookmarks-to-markdown",
+    language: "th",
+  },
+  {
+    slug: "bookmarks-to-markdown",
+    language: "tr",
+  },
+  {
+    slug: "bookmarks-to-markdown",
+    language: "vi",
+  },
+  {
+    slug: "bookmarks-to-markdown",
+    language: "zh-CN",
+  },
+  {
+    slug: "bookmarks-to-markdown",
+    language: "zh-TW",
+  },
+  {
     slug: "borehole-log-generator",
     language: "ar",
   },

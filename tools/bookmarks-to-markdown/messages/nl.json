@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Bladwijzerbestand kiezen",
+  "changeFile": "Bestand wijzigen",
+  "dropHint": "Zet hier een HTML-bestand met bladwijzers neer",
+  "privacy": "Je bestand blijft in deze browser. Links en pictogrammen worden nooit geopend.",
+  "example": "Voorbeeld proberen",
+  "clear": "Wissen",
+  "download": ".md downloaden",
+  "busy": "Bladwijzers lezen…",
+  "error": "Kan dit bestand niet lezen. Exporteer je bladwijzers als UTF-8-HTML en probeer opnieuw.",
+  "large": "Het bestand is groter dan 20 MiB of de uitgebreide lijst is te groot. Probeer een kleinere export.",
+  "empty": "Geen ondersteunde webbladwijzers gevonden. Kies een HTML-export van de browser met HTTP- of HTTPS-links.",
+  "total": "Bladwijzers",
+  "skipped": "Overgeslagen links",
+  "preview": "Markdown-broncode",
+  "sampleFolder": "Lezen",
+  "sampleChild": "Webstandaarden",
+  "copy": "Markdown kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt",
+  "truncated": "Je ziet alleen het begin. Kopieer of download de lijst om alles te bekijken."
+}

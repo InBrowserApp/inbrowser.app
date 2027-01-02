@@ -913,6 +913,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bookmarks-to-csv-converter",
   },
   {
+    category: "web",
+    name: "Lesezeichen in Markdown umwandeln",
+    slug: "bookmarks-to-markdown",
+  },
+  {
     category: "geo",
     name: "Bohrprofil-Generator",
     slug: "borehole-log-generator",

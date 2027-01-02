@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Yer imleri dosyası seç",
+  "changeFile": "Dosyayı değiştir",
+  "dropHint": "Yer imleri HTML dosyasını buraya bırakın",
+  "privacy": "Dosyanız bu tarayıcıda kalır. Bağlantılar ve simgeler açılmaz.",
+  "example": "Örneği deneyin",
+  "clear": "Temizle",
+  "download": ".md indir",
+  "busy": "Yer imleri okunuyor…",
+  "error": "Dosya okunamadı. Yer imlerini UTF-8 HTML olarak dışa aktarıp tekrar deneyin.",
+  "large": "Dosya 20 MiB sınırını aşıyor veya genişletilmiş liste çok büyük. Daha küçük bir dışa aktarma deneyin.",
+  "empty": "Desteklenen web yer imi bulunamadı. HTTP veya HTTPS bağlantıları içeren bir tarayıcı yer imleri HTML dışa aktarımı seçin.",
+  "total": "Yer imleri",
+  "skipped": "Atlanan bağlantılar",
+  "preview": "Markdown kaynak metni",
+  "sampleFolder": "Okuma",
+  "sampleChild": "Web standartları",
+  "copy": "Markdown kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız",
+  "truncated": "Yalnızca başlangıç gösteriliyor. Listenin tamamını almak için kopyalayın veya indirin."
+}

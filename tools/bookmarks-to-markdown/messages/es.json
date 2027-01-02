@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Elegir archivo de marcadores",
+  "changeFile": "Cambiar archivo",
+  "dropHint": "Suelta aquí un archivo HTML de marcadores",
+  "privacy": "El archivo permanece en este navegador. Nunca se abren enlaces ni iconos.",
+  "example": "Probar un ejemplo",
+  "clear": "Borrar",
+  "download": "Descargar .md",
+  "busy": "Leyendo marcadores…",
+  "error": "No se pudo leer el archivo. Exporta los marcadores como HTML en UTF-8 y vuelve a intentarlo.",
+  "large": "El archivo supera 20 MiB o la lista expandida es demasiado grande. Prueba una exportación menor.",
+  "empty": "No se encontraron marcadores web compatibles. Elige una exportación HTML del navegador con enlaces HTTP o HTTPS.",
+  "total": "Marcadores",
+  "skipped": "Enlaces omitidos",
+  "preview": "Código fuente de Markdown",
+  "sampleFolder": "Lectura",
+  "sampleChild": "Estándares web",
+  "copy": "Copiar Markdown",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar",
+  "truncated": "Solo se muestra el principio. Copia o descarga la lista completa."
+}

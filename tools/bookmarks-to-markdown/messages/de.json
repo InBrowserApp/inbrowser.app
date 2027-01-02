@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Lesezeichendatei wählen",
+  "changeFile": "Datei wechseln",
+  "dropHint": "HTML-Datei mit Lesezeichen hier ablegen",
+  "privacy": "Die Datei bleibt im Browser. Links und Symbole werden nicht geladen.",
+  "example": "Beispiel testen",
+  "clear": "Leeren",
+  "download": ".md herunterladen",
+  "busy": "Lesezeichen werden gelesen…",
+  "error": "Datei nicht lesbar. Exportiere die Lesezeichen als HTML in UTF-8 und versuche es erneut.",
+  "large": "Die Datei überschreitet 20 MiB oder die Liste mit Ordnerpfaden ist zu groß. Verwende einen kleineren Export.",
+  "empty": "Keine passenden Lesezeichen gefunden. Wähle einen HTML-Export deines Browsers mit HTTP- oder HTTPS-Links.",
+  "total": "Lesezeichen",
+  "skipped": "Übersprungene Links",
+  "preview": "Markdown-Quelltext",
+  "sampleFolder": "Leseliste",
+  "sampleChild": "Webstandards",
+  "copy": "Markdown kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen",
+  "truncated": "Nur der Anfang ist sichtbar. Kopiere die Liste oder lade sie herunter, um sie vollständig zu sehen."
+}

@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Pilih file bookmark",
+  "changeFile": "Ganti file",
+  "dropHint": "Jatuhkan file HTML bookmark di sini",
+  "privacy": "File tetap di browser ini. Tautan dan ikon tidak pernah dibuka.",
+  "example": "Coba contoh",
+  "clear": "Hapus",
+  "download": "Unduh .md",
+  "busy": "Membaca bookmark…",
+  "error": "File tidak dapat dibaca. Ekspor bookmark sebagai HTML UTF-8 lalu coba lagi.",
+  "large": "File melebihi 20 MiB atau daftar yang diperluas terlalu besar. Coba ekspor yang lebih kecil.",
+  "empty": "Tidak ada bookmark web yang didukung. Pilih ekspor HTML bookmark browser dengan tautan HTTP atau HTTPS.",
+  "total": "Bookmark",
+  "skipped": "Tautan dilewati",
+  "preview": "Sumber Markdown",
+  "sampleFolder": "Bacaan",
+  "sampleChild": "Standar web",
+  "copy": "Salin Markdown",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin",
+  "truncated": "Hanya bagian awal yang ditampilkan. Salin atau unduh untuk mendapatkan daftar lengkap."
+}

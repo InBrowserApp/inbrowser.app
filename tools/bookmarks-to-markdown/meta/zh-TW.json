@@ -1,0 +1,4 @@
+{
+  "name": "書籤轉 Markdown 工具",
+  "description": "將 Chrome、Firefox 書籤或 Edge 我的最愛匯出的 HTML 檔轉成多層 Markdown 清單。保留資料夾結構與連結順序，可複製文字或下載 .md 檔。"
+}

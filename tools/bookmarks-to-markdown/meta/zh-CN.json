@@ -1,0 +1,4 @@
+{
+  "name": "浏览器书签转 Markdown",
+  "description": "把 Chrome、Firefox 或 Edge 导出的书签 HTML 文件转换成多级 Markdown 列表。保留文件夹结构和链接顺序，可复制文本或下载 .md 文件。"
+}

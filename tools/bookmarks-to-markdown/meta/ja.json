@@ -1,0 +1,4 @@
+{
+  "name": "ブックマークを Markdown に変換",
+  "description": "Chrome、Firefox、Edge から書き出したブックマークの HTML ファイルを Markdown の階層リストに変換。フォルダー構成とリンクの順序を保ったまま、テキストをコピーしたり .md ファイルをダウンロードしたりできます。"
+}

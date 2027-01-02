@@ -24688,6 +24688,146 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "bookmarks-to-markdown",
+    category: "web",
+    secondaryCategories: ["text"],
+    icon: "bookmark",
+    tags: [
+      "bookmarks to Markdown",
+      "favorites to Markdown",
+      "Chrome bookmarks",
+      "Firefox bookmarks",
+      "Edge favorites",
+      "Netscape bookmarks HTML",
+      "Obsidian",
+      "reading list",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل الإشارات المرجعية إلى Markdown",
+        description:
+          "حوّل ملف HTML للإشارات المرجعية من Chrome أو Firefox أو Edge إلى قائمة Markdown متداخلة مع الحفاظ على المجلدات وترتيب الروابط. انسخ النص أو نزّل ملف .md.",
+      },
+      de: {
+        name: "Lesezeichen in Markdown umwandeln",
+        description:
+          "Wandle deine HTML-Lesezeichen aus Chrome, Firefox oder Edge in eine verschachtelte Markdown-Liste um. Ordner und Linkreihenfolge bleiben erhalten. Kopiere den Text oder lade eine .md-Datei herunter.",
+      },
+      en: {
+        name: "Bookmarks to Markdown",
+        description:
+          "Convert a Chrome, Firefox or Edge bookmarks HTML file into a nested Markdown list. Keep folders and link order, copy the text or download a .md file.",
+      },
+      es: {
+        name: "Marcadores a Markdown",
+        description:
+          "Convierte el HTML de marcadores de Chrome, Firefox o Edge en una lista anidada de Markdown. Conserva las carpetas y el orden de los enlaces. Copia el texto o descarga un archivo .md.",
+      },
+      fr: {
+        name: "Convertir des favoris en Markdown",
+        description:
+          "Transformez le fichier HTML des favoris de Chrome, Firefox ou Edge en liste Markdown imbriquée. Conservez les dossiers et l’ordre des liens, puis copiez le texte ou téléchargez un fichier .md.",
+      },
+      he: {
+        name: "המרת סימניות ל־Markdown",
+        description:
+          "המירו קובץ HTML של סימניות מ־Chrome, מ־Firefox או מ־Edge לרשימת Markdown מקוננת תוך שמירה על התיקיות וסדר הקישורים. העתיקו את הטקסט או הורידו קובץ .md.",
+      },
+      hi: {
+        name: "बुकमार्क से Markdown",
+        description:
+          "Chrome, Firefox या Edge की बुकमार्क HTML फ़ाइल को Markdown की नेस्टेड सूची में बदलें। फ़ोल्डर और लिंक का क्रम बरकरार रखें, टेक्स्ट कॉपी करें या .md फ़ाइल डाउनलोड करें।",
+      },
+      id: {
+        name: "Bookmark ke Markdown",
+        description:
+          "Ubah file HTML bookmark Chrome, Firefox, atau Edge menjadi daftar Markdown bertingkat. Pertahankan susunan folder dan urutan tautan, lalu salin teks atau unduh file .md.",
+      },
+      it: {
+        name: "Da segnalibri a Markdown",
+        description:
+          "Converti il file HTML dei segnalibri di Chrome, Firefox o Edge in un elenco Markdown annidato. Mantieni le cartelle e l’ordine dei link, copia il testo o scarica un file .md.",
+      },
+      ja: {
+        name: "ブックマークを Markdown に変換",
+        description:
+          "Chrome、Firefox、Edge から書き出したブックマークの HTML ファイルを Markdown の階層リストに変換。フォルダー構成とリンクの順序を保ったまま、テキストをコピーしたり .md ファイルをダウンロードしたりできます。",
+      },
+      ko: {
+        name: "북마크를 Markdown으로 변환",
+        description:
+          "Chrome, Firefox, Edge에서 내보낸 북마크 HTML 파일을 Markdown 다단계 목록으로 변환하세요. 폴더 구조와 링크 순서를 유지한 채 텍스트를 복사하거나 .md 파일로 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penanda Halaman ke Markdown",
+        description:
+          "Tukar fail HTML penanda halaman Chrome, Firefox atau Edge kepada senarai Markdown berhierarki. Kekalkan susunan folder dan pautan, salin teks atau muat turun fail .md.",
+      },
+      nl: {
+        name: "Bladwijzers naar Markdown",
+        description:
+          "Zet een HTML-bestand met bladwijzers uit Chrome, Firefox of Edge om naar een geneste Markdown-lijst. Behoud mappen en linkvolgorde, kopieer de tekst of download een .md-bestand.",
+      },
+      no: {
+        name: "Bokmerker til Markdown",
+        description:
+          "Gjør en HTML-fil med bokmerker fra Chrome, Firefox eller Edge om til en Markdown-liste med flere nivåer. Behold mapper og rekkefølge, kopier teksten eller last ned en .md-fil.",
+      },
+      pl: {
+        name: "Zakładki do Markdown",
+        description:
+          "Zamień plik HTML z zakładkami z Chrome, Firefoksa lub Edge na zagnieżdżoną listę Markdown. Zachowaj foldery i kolejność linków, skopiuj tekst lub pobierz plik .md.",
+      },
+      pt: {
+        name: "Favoritos para Markdown",
+        description:
+          "Converta o arquivo HTML de favoritos do Chrome, Firefox ou Edge em uma lista Markdown com sublistas. Mantenha as pastas e a ordem dos links, copie o texto ou baixe um arquivo .md.",
+      },
+      ru: {
+        name: "Закладки в Markdown",
+        description:
+          "Преобразуйте HTML-файл закладок из Chrome, Firefox или Edge во вложенный список Markdown с сохранением папок и порядка ссылок. Скопируйте текст или скачайте файл .md.",
+      },
+      sv: {
+        name: "Bokmärken till Markdown",
+        description:
+          "Gör om en HTML-fil med bokmärken från Chrome, Firefox eller Edge till en Markdown-lista i flera nivåer. Behåll mappar och länkordning, kopiera texten eller ladda ner en .md-fil.",
+      },
+      th: {
+        name: "แปลงบุ๊กมาร์กเป็น Markdown",
+        description:
+          "แปลงไฟล์ HTML บุ๊กมาร์กจาก Chrome, Firefox หรือ Edge เป็นรายการ Markdown หลายระดับ คงโครงสร้างโฟลเดอร์และลำดับลิงก์ไว้ คัดลอกข้อความหรือดาวน์โหลดไฟล์ .md ได้",
+      },
+      tr: {
+        name: "Yer imlerini Markdown’a dönüştürme",
+        description:
+          "Chrome, Firefox veya Edge yer imlerini içeren HTML dosyasını iç içe bir Markdown listesine dönüştürün. Klasörleri ve bağlantı sırasını koruyarak metni kopyalayın veya .md dosyası indirin.",
+      },
+      vi: {
+        name: "Chuyển dấu trang sang Markdown",
+        description:
+          "Chuyển tệp HTML chứa dấu trang từ Chrome, Firefox hoặc Edge thành danh sách Markdown nhiều cấp. Giữ nguyên cấu trúc thư mục và thứ tự liên kết, sao chép văn bản hoặc tải tệp .md.",
+      },
+      "zh-CN": {
+        name: "浏览器书签转 Markdown",
+        description:
+          "把 Chrome、Firefox 或 Edge 导出的书签 HTML 文件转换成多级 Markdown 列表。保留文件夹结构和链接顺序，可复制文本或下载 .md 文件。",
+      },
+      "zh-TW": {
+        name: "書籤轉 Markdown 工具",
+        description:
+          "將 Chrome、Firefox 書籤或 Edge 我的最愛匯出的 HTML 檔轉成多層 Markdown 清單。保留資料夾結構與連結順序，可複製文字或下載 .md 檔。",
+      },
+    },
+    relatedGroups: ["urls"],
+    relatedTools: [
+      "bookmarks-to-csv-converter",
+      "duplicate-bookmark-remover",
+      "markdown-previewer",
+      "html-to-markdown-converter",
+    ],
+  },
+  {
     slug: "borehole-log-generator",
     category: "geo",
     icon: "layers",
@@ -263395,6 +263535,146 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "csv-editor",
       "html-link-extractor",
       "csv-duplicate-remover",
+    ],
+  },
+  "bookmarks-to-markdown": {
+    slug: "bookmarks-to-markdown",
+    category: "web",
+    secondaryCategories: ["text"],
+    icon: "bookmark",
+    tags: [
+      "bookmarks to Markdown",
+      "favorites to Markdown",
+      "Chrome bookmarks",
+      "Firefox bookmarks",
+      "Edge favorites",
+      "Netscape bookmarks HTML",
+      "Obsidian",
+      "reading list",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل الإشارات المرجعية إلى Markdown",
+        description:
+          "حوّل ملف HTML للإشارات المرجعية من Chrome أو Firefox أو Edge إلى قائمة Markdown متداخلة مع الحفاظ على المجلدات وترتيب الروابط. انسخ النص أو نزّل ملف .md.",
+      },
+      de: {
+        name: "Lesezeichen in Markdown umwandeln",
+        description:
+          "Wandle deine HTML-Lesezeichen aus Chrome, Firefox oder Edge in eine verschachtelte Markdown-Liste um. Ordner und Linkreihenfolge bleiben erhalten. Kopiere den Text oder lade eine .md-Datei herunter.",
+      },
+      en: {
+        name: "Bookmarks to Markdown",
+        description:
+          "Convert a Chrome, Firefox or Edge bookmarks HTML file into a nested Markdown list. Keep folders and link order, copy the text or download a .md file.",
+      },
+      es: {
+        name: "Marcadores a Markdown",
+        description:
+          "Convierte el HTML de marcadores de Chrome, Firefox o Edge en una lista anidada de Markdown. Conserva las carpetas y el orden de los enlaces. Copia el texto o descarga un archivo .md.",
+      },
+      fr: {
+        name: "Convertir des favoris en Markdown",
+        description:
+          "Transformez le fichier HTML des favoris de Chrome, Firefox ou Edge en liste Markdown imbriquée. Conservez les dossiers et l’ordre des liens, puis copiez le texte ou téléchargez un fichier .md.",
+      },
+      he: {
+        name: "המרת סימניות ל־Markdown",
+        description:
+          "המירו קובץ HTML של סימניות מ־Chrome, מ־Firefox או מ־Edge לרשימת Markdown מקוננת תוך שמירה על התיקיות וסדר הקישורים. העתיקו את הטקסט או הורידו קובץ .md.",
+      },
+      hi: {
+        name: "बुकमार्क से Markdown",
+        description:
+          "Chrome, Firefox या Edge की बुकमार्क HTML फ़ाइल को Markdown की नेस्टेड सूची में बदलें। फ़ोल्डर और लिंक का क्रम बरकरार रखें, टेक्स्ट कॉपी करें या .md फ़ाइल डाउनलोड करें।",
+      },
+      id: {
+        name: "Bookmark ke Markdown",
+        description:
+          "Ubah file HTML bookmark Chrome, Firefox, atau Edge menjadi daftar Markdown bertingkat. Pertahankan susunan folder dan urutan tautan, lalu salin teks atau unduh file .md.",
+      },
+      it: {
+        name: "Da segnalibri a Markdown",
+        description:
+          "Converti il file HTML dei segnalibri di Chrome, Firefox o Edge in un elenco Markdown annidato. Mantieni le cartelle e l’ordine dei link, copia il testo o scarica un file .md.",
+      },
+      ja: {
+        name: "ブックマークを Markdown に変換",
+        description:
+          "Chrome、Firefox、Edge から書き出したブックマークの HTML ファイルを Markdown の階層リストに変換。フォルダー構成とリンクの順序を保ったまま、テキストをコピーしたり .md ファイルをダウンロードしたりできます。",
+      },
+      ko: {
+        name: "북마크를 Markdown으로 변환",
+        description:
+          "Chrome, Firefox, Edge에서 내보낸 북마크 HTML 파일을 Markdown 다단계 목록으로 변환하세요. 폴더 구조와 링크 순서를 유지한 채 텍스트를 복사하거나 .md 파일로 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penanda Halaman ke Markdown",
+        description:
+          "Tukar fail HTML penanda halaman Chrome, Firefox atau Edge kepada senarai Markdown berhierarki. Kekalkan susunan folder dan pautan, salin teks atau muat turun fail .md.",
+      },
+      nl: {
+        name: "Bladwijzers naar Markdown",
+        description:
+          "Zet een HTML-bestand met bladwijzers uit Chrome, Firefox of Edge om naar een geneste Markdown-lijst. Behoud mappen en linkvolgorde, kopieer de tekst of download een .md-bestand.",
+      },
+      no: {
+        name: "Bokmerker til Markdown",
+        description:
+          "Gjør en HTML-fil med bokmerker fra Chrome, Firefox eller Edge om til en Markdown-liste med flere nivåer. Behold mapper og rekkefølge, kopier teksten eller last ned en .md-fil.",
+      },
+      pl: {
+        name: "Zakładki do Markdown",
+        description:
+          "Zamień plik HTML z zakładkami z Chrome, Firefoksa lub Edge na zagnieżdżoną listę Markdown. Zachowaj foldery i kolejność linków, skopiuj tekst lub pobierz plik .md.",
+      },
+      pt: {
+        name: "Favoritos para Markdown",
+        description:
+          "Converta o arquivo HTML de favoritos do Chrome, Firefox ou Edge em uma lista Markdown com sublistas. Mantenha as pastas e a ordem dos links, copie o texto ou baixe um arquivo .md.",
+      },
+      ru: {
+        name: "Закладки в Markdown",
+        description:
+          "Преобразуйте HTML-файл закладок из Chrome, Firefox или Edge во вложенный список Markdown с сохранением папок и порядка ссылок. Скопируйте текст или скачайте файл .md.",
+      },
+      sv: {
+        name: "Bokmärken till Markdown",
+        description:
+          "Gör om en HTML-fil med bokmärken från Chrome, Firefox eller Edge till en Markdown-lista i flera nivåer. Behåll mappar och länkordning, kopiera texten eller ladda ner en .md-fil.",
+      },
+      th: {
+        name: "แปลงบุ๊กมาร์กเป็น Markdown",
+        description:
+          "แปลงไฟล์ HTML บุ๊กมาร์กจาก Chrome, Firefox หรือ Edge เป็นรายการ Markdown หลายระดับ คงโครงสร้างโฟลเดอร์และลำดับลิงก์ไว้ คัดลอกข้อความหรือดาวน์โหลดไฟล์ .md ได้",
+      },
+      tr: {
+        name: "Yer imlerini Markdown’a dönüştürme",
+        description:
+          "Chrome, Firefox veya Edge yer imlerini içeren HTML dosyasını iç içe bir Markdown listesine dönüştürün. Klasörleri ve bağlantı sırasını koruyarak metni kopyalayın veya .md dosyası indirin.",
+      },
+      vi: {
+        name: "Chuyển dấu trang sang Markdown",
+        description:
+          "Chuyển tệp HTML chứa dấu trang từ Chrome, Firefox hoặc Edge thành danh sách Markdown nhiều cấp. Giữ nguyên cấu trúc thư mục và thứ tự liên kết, sao chép văn bản hoặc tải tệp .md.",
+      },
+      "zh-CN": {
+        name: "浏览器书签转 Markdown",
+        description:
+          "把 Chrome、Firefox 或 Edge 导出的书签 HTML 文件转换成多级 Markdown 列表。保留文件夹结构和链接顺序，可复制文本或下载 .md 文件。",
+      },
+      "zh-TW": {
+        name: "書籤轉 Markdown 工具",
+        description:
+          "將 Chrome、Firefox 書籤或 Edge 我的最愛匯出的 HTML 檔轉成多層 Markdown 清單。保留資料夾結構與連結順序，可複製文字或下載 .md 檔。",
+      },
+    },
+    relatedGroups: ["urls"],
+    relatedTools: [
+      "bookmarks-to-csv-converter",
+      "duplicate-bookmark-remover",
+      "markdown-previewer",
+      "html-to-markdown-converter",
     ],
   },
   "borehole-log-generator": {
