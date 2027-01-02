@@ -216,7 +216,9 @@ export default function TaperAngleCalculator({
               </dl>
             </>
           ) : (
-            <p className="text-sm text-muted-foreground">{m.empty}</p>
+            <p className="text-sm text-muted-foreground">
+              {Object.keys(errors).length ? "—" : m.empty}
+            </p>
           )}
         </div>
         <Diagram m={m} />

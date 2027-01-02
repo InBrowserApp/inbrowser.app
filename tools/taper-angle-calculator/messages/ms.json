@@ -8,6 +8,7 @@
   "hint": "Gunakan unit yang sama untuk ketiga-tiga ukuran. Masukkan 0 bagi diameter kecil jika hujungnya runcing.",
   "ratioHint": "Jika diameter berubah sebanyak 1 unit sepanjang 20 unit, masukkan 20.",
   "invalid": "Masukkan nombor positif hingga 1000000 dengan maksimum enam tempat perpuluhan.",
+  "invalidRatio": "Masukkan nisbah ketirusan positif seperti 1:20.",
   "invalidSmall": "Masukkan sifar atau nombor positif dengan maksimum enam tempat perpuluhan.",
   "order": "Diameter kecil mestilah kurang daripada diameter besar.",
   "half": "Separuh sudut dari paksi",

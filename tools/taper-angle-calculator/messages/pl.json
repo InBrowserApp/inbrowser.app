@@ -8,6 +8,7 @@
   "hint": "Użyj jednej jednostki dla wszystkich trzech wymiarów. Jeśli stożek kończy się wierzchołkiem, podaj 0 jako mniejszą średnicę.",
   "ratioHint": "Jeśli średnica zmienia się o 1 na długości 20, wpisz 20.",
   "invalid": "Podaj liczbę dodatnią do 1000000 z maksymalnie sześcioma miejscami po przecinku.",
+  "invalidRatio": "Podaj dodatnią zbieżność stożka, np. 1:20.",
   "invalidSmall": "Podaj zero lub liczbę dodatnią z maksymalnie sześcioma miejscami po przecinku.",
   "order": "Mniejsza średnica musi być mniejsza od większej.",
   "half": "Półkąt względem osi",

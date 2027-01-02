@@ -8,6 +8,7 @@
   "hint": "Use a mesma unidade nas três medidas. Se o cone terminar em ponta, informe 0 para o diâmetro menor.",
   "ratioHint": "Se o diâmetro variar 1 unidade em um comprimento de 20, informe 20.",
   "invalid": "Informe um número positivo de até 1000000 com no máximo seis casas decimais.",
+  "invalidRatio": "Informe uma razão de conicidade positiva, como 1:20.",
   "invalidSmall": "Informe zero ou um número positivo com até seis casas decimais.",
   "order": "O diâmetro menor deve ser inferior ao maior.",
   "half": "Semiângulo em relação ao eixo",

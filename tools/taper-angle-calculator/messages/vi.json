@@ -8,6 +8,7 @@
   "hint": "Dùng cùng đơn vị cho cả ba kích thước. Nhập 0 cho đường kính nhỏ nếu đầu côn là một điểm nhọn.",
   "ratioHint": "Nếu đường kính thay đổi 1 đơn vị trên chiều dài 20 đơn vị, hãy nhập 20.",
   "invalid": "Nhập số dương không quá 1000000 với tối đa sáu chữ số thập phân.",
+  "invalidRatio": "Nhập tỷ số côn dương, chẳng hạn 1:20.",
   "invalidSmall": "Nhập số 0 hoặc số dương với tối đa sáu chữ số thập phân.",
   "order": "Đường kính nhỏ phải nhỏ hơn đường kính lớn.",
   "half": "Nửa góc côn so với trục",

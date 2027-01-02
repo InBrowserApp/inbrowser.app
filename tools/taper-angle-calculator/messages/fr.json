@@ -8,6 +8,7 @@
   "hint": "Utilisez la même unité pour les trois mesures. Si le cône se termine en pointe, saisissez 0 pour le petit diamètre.",
   "ratioHint": "Si le diamètre varie de 1 sur une longueur de 20, saisissez 20.",
   "invalid": "Saisissez un nombre positif inférieur ou égal à 1000000 avec six décimales au maximum.",
+  "invalidRatio": "Saisissez un rapport de conicité positif, par exemple 1:20.",
   "invalidSmall": "Saisissez zéro ou un nombre positif avec six décimales au maximum.",
   "order": "Le petit diamètre doit être inférieur au grand diamètre.",
   "half": "Demi-angle par rapport à l’axe",

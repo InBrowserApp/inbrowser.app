@@ -8,6 +8,7 @@
   "hint": "Gunakan satuan yang sama untuk ketiga ukuran. Masukkan 0 untuk diameter kecil jika ujungnya runcing.",
   "ratioHint": "Jika diameter berubah 1 satuan sepanjang 20 satuan, masukkan 20.",
   "invalid": "Masukkan bilangan positif hingga 1000000 dengan maksimal enam angka desimal.",
+  "invalidRatio": "Masukkan rasio ketirusan positif seperti 1:20.",
   "invalidSmall": "Masukkan nol atau bilangan positif dengan maksimal enam angka desimal.",
   "order": "Diameter kecil harus kurang dari diameter besar.",
   "half": "Setengah sudut terhadap sumbu",

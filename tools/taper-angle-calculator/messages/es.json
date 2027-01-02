@@ -8,6 +8,7 @@
   "hint": "Usa la misma unidad para las tres medidas. Si el cono acaba en punta, introduce 0 como diámetro menor.",
   "ratioHint": "Si el diámetro cambia 1 unidad en una longitud de 20, introduce 20.",
   "invalid": "Introduce un número positivo de hasta 1000000 con un máximo de seis decimales.",
+  "invalidRatio": "Introduce una relación de conicidad positiva, como 1:20.",
   "invalidSmall": "Introduce cero o un número positivo con un máximo de seis decimales.",
   "order": "El diámetro menor debe ser inferior al mayor.",
   "half": "Semiángulo respecto al eje",

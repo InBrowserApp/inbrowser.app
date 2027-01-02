@@ -8,6 +8,7 @@
   "hint": "Üç ölçü için de aynı birimi kullanın. Uç sivriyse küçük çap için 0 girin.",
   "ratioHint": "20 birim uzunlukta çap 1 birim değişiyorsa 20 girin.",
   "invalid": "En fazla 1000000 olan pozitif bir sayı girin. Virgülden sonra en çok altı basamak kullanın.",
+  "invalidRatio": "1:20 gibi pozitif bir koniklik oranı girin.",
   "invalidSmall": "Sıfır veya pozitif bir sayı girin. Virgülden sonra en çok altı basamak kullanın.",
   "order": "Küçük çap büyük çaptan küçük olmalıdır.",
   "half": "Eksene göre yarım açı",

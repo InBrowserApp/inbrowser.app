@@ -54,8 +54,8 @@ test("does not lose tiny differences or round near-vertical surfaces to 90 degre
   expect(wide.result?.full).toBe("> 179.9999°")
 })
 test("distinguishes missing fields, reversed diameters and invalid entries", () => {
-  for (const key of ["small", "large", "length", "ratio"] as const) {
-    const source = key === "ratio" ? "ratio" : "dimensions"
+  for (const key of ["small", "large", "length"] as const) {
+    const source = "dimensions"
     expect(calculate({ ...example, [key]: "" }, source, "en")).toEqual({
       errors: {},
     })
@@ -77,7 +77,27 @@ test("distinguishes missing fields, reversed diameters and invalid entries", () 
   expect(
     calculate({ ...example, length: "0" }, "dimensions", "en").errors.length
   ).toBe("invalid")
-  expect(
-    calculate({ ...example, ratio: "0" }, "ratio", "en").errors.ratio
-  ).toBe("invalid")
+  expect(calculate({ ...example, ratio: "" }, "ratio", "en")).toEqual({
+    errors: {},
+  })
+  for (const ratio of ["0", "1:0", "foo", "1e3", "1000000000001"]) {
+    expect(calculate({ ...example, ratio }, "ratio", "en").errors.ratio).toBe(
+      "invalidRatio"
+    )
+  }
+})
+test("rounds ratios and per-foot values directly from the measured lengths", () => {
+  const point = (large: string, length: string) =>
+    calculate({ ...example, large, small: "0", length }, "dimensions", "en")
+      .result!
+  expect(point("64", "773").ratio).toBe("1:12.07813")
+  expect(point("219", "2560").foot).toBe("1.026563 in/ft")
+  for (const result of [
+    point("3", "1"),
+    point("1000000", "0.000001"),
+    point("0.000001", "1000000"),
+  ]) {
+    const pasted = calculate({ ...example, ratio: result.ratio }, "ratio", "en")
+    expect(pasted.result?.half).toBe(result.half)
+  }
 })

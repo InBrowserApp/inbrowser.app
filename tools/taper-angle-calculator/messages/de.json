@@ -8,6 +8,7 @@
   "hint": "Verwende für alle drei Maße dieselbe Einheit. Gib bei einer Spitze für den kleinen Durchmesser 0 ein.",
   "ratioHint": "Ändert sich der Durchmesser um 1 auf einer Länge von 20, gib 20 ein.",
   "invalid": "Gib eine positive Zahl bis 1000000 mit höchstens sechs Nachkommastellen ein.",
+  "invalidRatio": "Gib ein positives Kegelverhältnis ein, zum Beispiel 1:20.",
   "invalidSmall": "Gib null oder eine positive Zahl mit höchstens sechs Nachkommastellen ein.",
   "order": "Der kleine Durchmesser muss kleiner als der große sein.",
   "half": "Halber Kegelwinkel zur Achse",

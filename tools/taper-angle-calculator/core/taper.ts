@@ -5,8 +5,9 @@ export type Field = keyof typeof example
 export type Source = "dimensions" | "ratio"
 
 export function calculate(input: typeof example, source: Source, lang: string) {
-  const errors: Partial<Record<Field, "invalid" | "invalidSmall" | "order">> =
-    {}
+  const errors: Partial<
+    Record<Field, "invalid" | "invalidSmall" | "order" | "invalidRatio">
+  > = {}
   function read(key: Field) {
     const raw = input[key]
       .replaceAll(/\p{Bidi_Control}/gu, "")
@@ -18,6 +19,15 @@ export function calculate(input: typeof example, source: Source, lang: string) {
       lang,
       { allowGrouping: false }
     )
+    if (key === "ratio") {
+      // Accept the full range of ratios from six-place dimensions.
+      if (parsed.kind === "valid" && !/[eE]/.test(parsed.value)) {
+        const n = Number(parsed.value)
+        if (n >= 1e-12 && n <= 1e12) return n
+      }
+      errors.ratio = "invalidRatio"
+      return undefined
+    }
     if (parsed.kind === "valid" && /^\+?\d*\.?\d{0,6}$/.test(parsed.value)) {
       const value = Number(parsed.value)
       if (key === "small" && value >= 1000000) {
@@ -34,19 +44,21 @@ export function calculate(input: typeof example, source: Source, lang: string) {
   function taper() {
     if (source === "ratio") {
       const ratio = read("ratio")
-      return ratio && 1e6 / ratio
+      return ratio ? { change: 1, length: ratio } : undefined
     }
     const large = read("large")
     const small = read("small")
     const length = read("length")
     if (large && small !== undefined) {
       if (small >= large) errors.small = "order"
-      else if (length) return (large - small) / length
+      else if (length) return { change: large - small, length }
     }
     return undefined
   }
-  const per = taper()
-  if (!per) return { errors }
+  const slope = taper()
+  if (!slope) return { errors }
+  const { change, length } = slope
+  const per = change / length
   const half = (Math.atan(per / 2) * 180) / Math.PI
   const fmt = new Intl.NumberFormat(lang, {
     maximumSignificantDigits: 7,
@@ -63,9 +75,9 @@ export function calculate(input: typeof example, source: Source, lang: string) {
     result: {
       half: angle(half, 90),
       full: angle(2 * half, 180),
-      ratio: "1:" + fmt(1 / per),
+      ratio: "1:" + fmt(length / change),
       per: fmt(per),
-      foot: fmt(per * 12) + " in/ft",
+      foot: fmt((12 * change) / length) + " in/ft",
     },
   }
 }
