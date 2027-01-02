@@ -38,7 +38,9 @@
   border-collapse: collapse;
   text-align: center;
   line-height: 1.25;
-  height: 32em;
+}
+.medlist-sheet td {
+  height: calc(29em / var(--rows));
 }
 .medlist-sheet :is(th, td) {
   border: 1px solid var(--border);
@@ -72,6 +74,16 @@
   }
   .medlist-scroll {
     overflow-x: auto;
+    /* The local layers cover each shadow at its scroll boundary. */
+    --edge: color-mix(in oklab, currentColor 16%, transparent);
+    background:
+      linear-gradient(to right, var(--background) 50%, transparent) left / 32px
+        100% local,
+      linear-gradient(to left, var(--background) 50%, transparent) right / 32px
+        100% local,
+      linear-gradient(to right, var(--edge), transparent) left / 16px 100%,
+      linear-gradient(to left, var(--edge), transparent) right / 16px 100%;
+    background-repeat: no-repeat;
   }
   .medlist-sheet table {
     min-width: 640px;
@@ -113,11 +125,11 @@
   .medlist-print[data-size="Letter"] {
     page: medlist-letter;
   }
-  .medlist-sheet table {
-    height: 170mm;
+  .medlist-sheet td {
+    height: calc(155mm / var(--rows));
   }
-  .medlist-print[data-size="Letter"] table {
-    height: 154mm;
+  .medlist-print[data-size="Letter"] td {
+    height: calc(139mm / var(--rows));
   }
   .medlist-sheet th {
     font-size: 10pt;

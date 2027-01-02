@@ -45,7 +45,7 @@ export default function MedicationList({
               ))}
             </tr>
           </thead>
-          <tbody>
+          <tbody style={{ "--rows": rows } as React.CSSProperties}>
             {Array.from({ length: rows }, (_, i) => (
               <tr key={i}>
                 {columns.map((k) => (
