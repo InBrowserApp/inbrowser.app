@@ -1,0 +1,18 @@
+{
+  "paper": "紙張大小",
+  "letter": "美式信紙（US Letter）",
+  "rows": "每頁列數",
+  "print": "列印或另存為 PDF",
+  "hint": "列印後請用手寫。選擇較少列數，每列就有更多書寫空間。",
+  "title": "目前用藥清單",
+  "name": "姓名",
+  "updated": "更新日期",
+  "allergies": "過敏原與反應",
+  "pharmacy": "藥局與電話",
+  "medicine": "藥名與規格",
+  "dose": "每次用量",
+  "when": "時間與頻率",
+  "reason": "用藥原因",
+  "prescriber": "開藥醫師",
+  "notes": "備註與問題"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Lista przyjmowanych leków do druku",
+  "description": "Wydrukuj na wizytę u lekarza pustą listę leków z miejscem na dawki, pory przyjmowania, alergie i dane lekarzy przepisujących leki. Wybierz 6, 10 lub 14 wierszy na A4 lub US Letter."
+}

@@ -6174,6 +6174,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "印刷用のお薬リスト",
+    slug: "printable-medication-list",
+  },
+  {
+    category: "document",
     name: "印刷用の週間服薬チェック表",
     slug: "printable-medication-tracker",
   },

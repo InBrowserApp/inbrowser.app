@@ -1,0 +1,18 @@
+{
+  "paper": "Format papieru",
+  "letter": "US Letter",
+  "rows": "Wiersze na stronie",
+  "print": "Drukuj lub zapisz jako PDF",
+  "hint": "Wypełnij wydruk ręcznie. Wybierz mniej wierszy, aby mieć więcej miejsca na wpisy.",
+  "title": "Aktualnie stosowane leki",
+  "name": "Imię i nazwisko",
+  "updated": "Data aktualizacji",
+  "allergies": "Alergie i reakcje",
+  "pharmacy": "Apteka i telefon",
+  "medicine": "Lek i moc",
+  "dose": "Ilość na raz",
+  "when": "Kiedy i jak często",
+  "reason": "Powód",
+  "prescriber": "Kto przepisał",
+  "notes": "Notatki i pytania"
+}

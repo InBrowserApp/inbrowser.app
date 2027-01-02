@@ -1,0 +1,18 @@
+{
+  "paper": "Format du papier",
+  "letter": "Lettre US",
+  "rows": "Lignes par page",
+  "print": "Imprimer ou enregistrer en PDF",
+  "hint": "Remplissez la fiche imprimée à la main. Choisissez moins de lignes pour avoir plus de place pour écrire.",
+  "title": "Traitements en cours",
+  "name": "Nom",
+  "updated": "Mise à jour le",
+  "allergies": "Allergies et réactions",
+  "pharmacy": "Pharmacie et téléphone",
+  "medicine": "Médicament et dosage",
+  "dose": "Dose par prise",
+  "when": "Horaire et fréquence",
+  "reason": "Motif",
+  "prescriber": "Prescripteur",
+  "notes": "Notes et questions"
+}

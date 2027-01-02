@@ -1,0 +1,18 @@
+{
+  "paper": "Papierformaat",
+  "letter": "US Letter",
+  "rows": "Regels per pagina",
+  "print": "Afdrukken of opslaan als pdf",
+  "hint": "Vul het formulier na het afdrukken met de hand in. Kies minder regels voor meer schrijfruimte.",
+  "title": "Huidige medicatie",
+  "name": "Naam",
+  "updated": "Bijgewerkt op",
+  "allergies": "Allergieën en reacties",
+  "pharmacy": "Apotheek en telefoonnummer",
+  "medicine": "Medicijn en sterkte",
+  "dose": "Hoeveel per keer",
+  "when": "Wanneer en hoe vaak",
+  "reason": "Reden",
+  "prescriber": "Voorschrijver",
+  "notes": "Notities en vragen"
+}

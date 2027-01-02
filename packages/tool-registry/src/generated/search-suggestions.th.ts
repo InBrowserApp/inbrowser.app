@@ -6174,6 +6174,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "แบบพิมพ์รายการยาที่ใช้อยู่",
+    slug: "printable-medication-list",
+  },
+  {
+    category: "document",
     name: "ตารางบันทึกการกินยารายสัปดาห์สำหรับพิมพ์",
     slug: "printable-medication-tracker",
   },

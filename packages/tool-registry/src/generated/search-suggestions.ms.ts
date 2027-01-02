@@ -6174,6 +6174,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Senarai Ubat untuk Dicetak",
+    slug: "printable-medication-list",
+  },
+  {
+    category: "document",
     name: "Jadual pemantauan pengambilan ubat untuk dicetak",
     slug: "printable-medication-tracker",
   },

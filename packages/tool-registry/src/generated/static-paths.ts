@@ -113530,6 +113530,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "printable-medication-list",
+    language: "ar",
+  },
+  {
+    slug: "printable-medication-list",
+    language: "de",
+  },
+  {
+    slug: "printable-medication-list",
+    language: "en",
+  },
+  {
+    slug: "printable-medication-list",
+    language: "es",
+  },
+  {
+    slug: "printable-medication-list",
+    language: "fr",
+  },
+  {
+    slug: "printable-medication-list",
+    language: "he",
+  },
+  {
+    slug: "printable-medication-list",
+    language: "hi",
+  },
+  {
+    slug: "printable-medication-list",
+    language: "id",
+  },
+  {
+    slug: "printable-medication-list",
+    language: "it",
+  },
+  {
+    slug: "printable-medication-list",
+    language: "ja",
+  },
+  {
+    slug: "printable-medication-list",
+    language: "ko",
+  },
+  {
+    slug: "printable-medication-list",
+    language: "ms",
+  },
+  {
+    slug: "printable-medication-list",
+    language: "nl",
+  },
+  {
+    slug: "printable-medication-list",
+    language: "no",
+  },
+  {
+    slug: "printable-medication-list",
+    language: "pl",
+  },
+  {
+    slug: "printable-medication-list",
+    language: "pt",
+  },
+  {
+    slug: "printable-medication-list",
+    language: "ru",
+  },
+  {
+    slug: "printable-medication-list",
+    language: "sv",
+  },
+  {
+    slug: "printable-medication-list",
+    language: "th",
+  },
+  {
+    slug: "printable-medication-list",
+    language: "tr",
+  },
+  {
+    slug: "printable-medication-list",
+    language: "vi",
+  },
+  {
+    slug: "printable-medication-list",
+    language: "zh-CN",
+  },
+  {
+    slug: "printable-medication-list",
+    language: "zh-TW",
+  },
+  {
     slug: "printable-medication-tracker",
     language: "ar",
   },

@@ -1,0 +1,140 @@
+.medlist-print {
+  display: none;
+}
+.medlist-sheet {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  line-height: 1.35;
+}
+.medlist-sheet h2 {
+  font-size: 1.5em;
+  font-weight: 600;
+}
+.medlist-pair {
+  display: grid;
+  grid-template-columns: 3fr 2fr;
+  gap: 2em;
+}
+.medlist-pair div,
+.medlist-line {
+  display: flex;
+  gap: 0.7em;
+  align-items: end;
+  margin-block-start: 1.45em;
+}
+.medlist-pair div::after,
+.medlist-line::after {
+  content: "";
+  flex: 1;
+  border-bottom: 1px solid currentColor;
+  min-width: 30%;
+}
+.medlist-scroll {
+  margin-block: 1.4em 1em;
+}
+.medlist-sheet table {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+  text-align: center;
+  line-height: 1.25;
+}
+.medlist-sheet td {
+  height: calc(29em / var(--rows));
+}
+.medlist-sheet :is(th, td) {
+  border: 1px solid var(--border);
+}
+.medlist-sheet th {
+  padding: 0.55em 0.25em;
+  font-weight: 600;
+  background: var(--muted);
+  hyphens: auto;
+}
+.medlist-sheet th:first-child {
+  width: 27%;
+}
+.medlist-sheet th:nth-child(2) {
+  width: 16%;
+}
+.medlist-sheet th:nth-child(3) {
+  width: 22%;
+}
+.medlist-notes {
+  border: 1px solid var(--border);
+  padding: 0.6em;
+  min-height: 5em;
+}
+@media screen {
+  .medlist-sheet {
+    border: 1px solid var(--border);
+    border-radius: 0.75rem;
+    padding: clamp(12px, 2vw, 24px);
+    font-size: clamp(13px, 1.3vw, 15px);
+  }
+  .medlist-scroll {
+    overflow-x: auto;
+    /* The local layers cover each shadow at its scroll boundary. */
+    --edge: color-mix(in oklab, currentColor 16%, transparent);
+    background:
+      linear-gradient(to right, var(--background) 50%, transparent) left / 32px
+        100% local,
+      linear-gradient(to left, var(--background) 50%, transparent) right / 32px
+        100% local,
+      linear-gradient(to right, var(--edge), transparent) left / 16px 100%,
+      linear-gradient(to left, var(--edge), transparent) right / 16px 100%;
+    background-repeat: no-repeat;
+  }
+  .medlist-sheet table {
+    min-width: 640px;
+  }
+  @media (max-width: 600px) {
+    .medlist-pair {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 0;
+    }
+  }
+}
+@media print {
+  @page medlist-a4 {
+    size: A4 portrait;
+    margin: 12mm;
+  }
+  @page medlist-letter {
+    size: letter portrait;
+    margin: 12mm;
+  }
+  body:has(> .medlist-print) {
+    display: block !important;
+    margin: 0 !important;
+    background: white !important;
+  }
+  body:has(> .medlist-print) > :not(.medlist-print) {
+    display: none !important;
+  }
+  .medlist-print {
+    display: block;
+    page: medlist-a4;
+    padding-inline: 1mm;
+    color: #111;
+    background: white;
+    --border: #777;
+    --muted: white;
+    font-size: 11pt;
+  }
+  .medlist-print[data-size="Letter"] {
+    page: medlist-letter;
+  }
+  .medlist-sheet td {
+    height: calc(155mm / var(--rows));
+  }
+  .medlist-print[data-size="Letter"] td {
+    height: calc(139mm / var(--rows));
+  }
+  .medlist-sheet th {
+    font-size: 10pt;
+  }
+  .medlist-notes {
+    min-height: 24mm;
+  }
+}

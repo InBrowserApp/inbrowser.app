@@ -166569,6 +166569,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "printable-medication-list",
+    category: "document",
+    secondaryCategories: ["pdf"],
+    icon: "pill",
+    tags: [
+      "printable medication list",
+      "medicine list template",
+      "current medications",
+      "medication form",
+      "doctor visit",
+      "caregiver",
+      "PDF",
+    ],
+    locales: {
+      ar: {
+        name: "قائمة الأدوية للطباعة",
+        description:
+          "اطبع قائمة أدوية فارغة لزيارة الطبيب، فيها مساحة لتسجيل الجرعات والمواعيد والحساسية ومن وصف الأدوية. اختر 6 أو 10 أو 14 صفًا على ورق A4 أو US Letter.",
+      },
+      de: {
+        name: "Medikamentenliste zum Ausdrucken",
+        description:
+          "Drucke eine leere Medikamentenliste für den Arztbesuch mit Platz für Dosis, Einnahmezeiten, Allergien und verordnende Ärzte. Wähle 6, 10 oder 14 Zeilen auf A4 oder US Letter.",
+      },
+      en: {
+        name: "Printable Medication List",
+        description:
+          "Print a blank medication list for doctor visits with space for doses, timing, allergies and prescribers. Choose 6, 10 or 14 rows on A4 or US Letter.",
+      },
+      es: {
+        name: "Lista de medicamentos para imprimir",
+        description:
+          "Imprime una lista en blanco para la consulta médica. Anota dosis, horarios, alergias y quién recetó cada medicamento. Elige 6, 10 o 14 filas en papel A4 o Carta.",
+      },
+      fr: {
+        name: "Liste de médicaments à imprimer",
+        description:
+          "Imprimez une fiche vierge pour la consultation médicale avec les doses, les horaires, les allergies et les prescripteurs. Choisissez 6, 10 ou 14 lignes au format A4 ou Lettre US.",
+      },
+      he: {
+        name: "רשימת תרופות להדפסה",
+        description:
+          "הדפיסו רשימת תרופות ריקה לביקור אצל הרופא עם מקום למינונים, זמני נטילה, אלרגיות ושמות נותני המרשמים. בחרו 6, 10 או 14 שורות בדף A4 או US Letter.",
+      },
+      hi: {
+        name: "प्रिंट करने योग्य दवा सूची",
+        description:
+          "डॉक्टर से मुलाकात के लिए दवाओं की खाली सूची प्रिंट करें। इसमें खुराक, समय, एलर्जी और दवा लिखने वाले का नाम दर्ज करें। A4 या US Letter पर 6, 10 या 14 पंक्तियाँ चुनें।",
+      },
+      id: {
+        name: "Daftar Obat Siap Cetak",
+        description:
+          "Cetak formulir daftar obat untuk dibawa saat periksa ke dokter. Catat dosis, jadwal, alergi, dan pemberi resep. Pilih 6, 10, atau 14 baris pada kertas A4 atau US Letter.",
+      },
+      it: {
+        name: "Lista dei farmaci da stampare",
+        description:
+          "Stampa una scheda da compilare per la visita medica con dosi, orari, allergie e nomi dei prescrittori. Scegli 6, 10 o 14 righe in formato A4 o Letter USA.",
+      },
+      ja: {
+        name: "印刷用のお薬リスト",
+        description:
+          "受診時に持参するお薬リストの記入用紙を印刷できます。1回量、使用時刻、アレルギー、処方医などを記入できます。A4 または米国レター（US Letter）で 6・10・14 行から選べます。",
+      },
+      ko: {
+        name: "인쇄용 복용 약 목록",
+        description:
+          "진료 시 가져갈 빈 약 목록을 인쇄하세요. 한 번에 쓰는 양, 사용 시간, 알레르기, 처방 의사 등을 적을 수 있습니다. A4 또는 미국 레터(US Letter) 용지에 6행, 10행, 14행 중 하나를 선택하세요.",
+      },
+      ms: {
+        name: "Senarai Ubat untuk Dicetak",
+        description:
+          "Cetak borang senarai ubat untuk dibawa semasa berjumpa doktor. Catat dos, waktu pengambilan, alahan dan pemberi preskripsi. Pilih 6, 10 atau 14 baris pada kertas A4 atau US Letter.",
+      },
+      nl: {
+        name: "Medicatieoverzicht om af te drukken",
+        description:
+          "Print een leeg medicatieoverzicht voor je doktersbezoek met ruimte voor doseringen, tijdstippen, allergieën en voorschrijvers. Kies 6, 10 of 14 regels op A4 of US Letter.",
+      },
+      no: {
+        name: "Medisinliste til utskrift",
+        description:
+          "Skriv ut en tom medisinliste til legetimen med plass til doser, tidspunkt, allergier og hvem som har skrevet ut medisinene. Velg 6, 10 eller 14 rader på A4 eller US Letter.",
+      },
+      pl: {
+        name: "Lista przyjmowanych leków do druku",
+        description:
+          "Wydrukuj na wizytę u lekarza pustą listę leków z miejscem na dawki, pory przyjmowania, alergie i dane lekarzy przepisujących leki. Wybierz 6, 10 lub 14 wierszy na A4 lub US Letter.",
+      },
+      pt: {
+        name: "Lista de medicamentos para imprimir",
+        description:
+          "Imprima uma ficha em branco para a consulta médica. Anote doses, horários, alergias e quem receitou cada medicamento. Escolha 6, 10 ou 14 linhas em papel A4 ou Carta.",
+      },
+      ru: {
+        name: "Список лекарств для печати",
+        description:
+          "Распечатайте пустой бланк для визита к врачу. Укажите дозы, время приёма, аллергии и кто назначил препараты. Выберите 6, 10 или 14 строк на листе A4 или US Letter.",
+      },
+      sv: {
+        name: "Läkemedelslista att skriva ut",
+        description:
+          "Skriv ut en tom läkemedelslista inför läkarbesöket med plats för doser, tider, allergier och förskrivare. Välj 6, 10 eller 14 rader på A4 eller US Letter.",
+      },
+      th: {
+        name: "แบบพิมพ์รายการยาที่ใช้อยู่",
+        description:
+          "พิมพ์แบบฟอร์มเปล่าไว้จดรายการยาเมื่อไปพบแพทย์ มีช่องระบุปริมาณที่ใช้ เวลาใช้ยา ประวัติแพ้ และผู้สั่งยา เลือก 6, 10 หรือ 14 แถว บนกระดาษ A4 หรือ US Letter",
+      },
+      tr: {
+        name: "Yazdırılabilir ilaç listesi",
+        description:
+          "Doktor randevunuz için dozları, kullanım saatlerini, alerjileri ve reçete yazan hekimleri not edebileceğiniz boş bir liste yazdırın. A4 veya ABD Letter boyutunda 6, 10 ya da 14 satır seçin.",
+      },
+      vi: {
+        name: "Danh sách thuốc đang dùng để in",
+        description:
+          "In mẫu danh sách thuốc mang theo khi đi khám, có chỗ ghi liều mỗi lần, giờ dùng, dị ứng và người kê đơn. Chọn 6, 10 hoặc 14 dòng trên giấy A4 hoặc US Letter.",
+      },
+      "zh-CN": {
+        name: "可打印的用药清单",
+        description:
+          "打印就诊用的空白用药清单，手写每次用量、用药时间、过敏反应和开方医生等信息。支持 A4 或美式信纸（US Letter），每页可选 6、10 或 14 行。",
+      },
+      "zh-TW": {
+        name: "可列印的用藥清單",
+        description:
+          "列印看診用的空白用藥清單，手寫每次用量、用藥時間、過敏反應及開藥醫師等資訊。可選 A4 或美式信紙（US Letter），每頁 6、10 或 14 列。",
+      },
+    },
+    relatedTools: [
+      "printable-medication-tracker",
+      "printable-blood-pressure-log",
+      "emergency-contact-card-maker",
+    ],
+  },
+  {
     slug: "printable-medication-tracker",
     category: "document",
     secondaryCategories: ["pdf"],
@@ -405000,6 +405137,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "math-worksheet-generator",
       "multiplication-chart",
       "printable-fraction-strips",
+    ],
+  },
+  "printable-medication-list": {
+    slug: "printable-medication-list",
+    category: "document",
+    secondaryCategories: ["pdf"],
+    icon: "pill",
+    tags: [
+      "printable medication list",
+      "medicine list template",
+      "current medications",
+      "medication form",
+      "doctor visit",
+      "caregiver",
+      "PDF",
+    ],
+    locales: {
+      ar: {
+        name: "قائمة الأدوية للطباعة",
+        description:
+          "اطبع قائمة أدوية فارغة لزيارة الطبيب، فيها مساحة لتسجيل الجرعات والمواعيد والحساسية ومن وصف الأدوية. اختر 6 أو 10 أو 14 صفًا على ورق A4 أو US Letter.",
+      },
+      de: {
+        name: "Medikamentenliste zum Ausdrucken",
+        description:
+          "Drucke eine leere Medikamentenliste für den Arztbesuch mit Platz für Dosis, Einnahmezeiten, Allergien und verordnende Ärzte. Wähle 6, 10 oder 14 Zeilen auf A4 oder US Letter.",
+      },
+      en: {
+        name: "Printable Medication List",
+        description:
+          "Print a blank medication list for doctor visits with space for doses, timing, allergies and prescribers. Choose 6, 10 or 14 rows on A4 or US Letter.",
+      },
+      es: {
+        name: "Lista de medicamentos para imprimir",
+        description:
+          "Imprime una lista en blanco para la consulta médica. Anota dosis, horarios, alergias y quién recetó cada medicamento. Elige 6, 10 o 14 filas en papel A4 o Carta.",
+      },
+      fr: {
+        name: "Liste de médicaments à imprimer",
+        description:
+          "Imprimez une fiche vierge pour la consultation médicale avec les doses, les horaires, les allergies et les prescripteurs. Choisissez 6, 10 ou 14 lignes au format A4 ou Lettre US.",
+      },
+      he: {
+        name: "רשימת תרופות להדפסה",
+        description:
+          "הדפיסו רשימת תרופות ריקה לביקור אצל הרופא עם מקום למינונים, זמני נטילה, אלרגיות ושמות נותני המרשמים. בחרו 6, 10 או 14 שורות בדף A4 או US Letter.",
+      },
+      hi: {
+        name: "प्रिंट करने योग्य दवा सूची",
+        description:
+          "डॉक्टर से मुलाकात के लिए दवाओं की खाली सूची प्रिंट करें। इसमें खुराक, समय, एलर्जी और दवा लिखने वाले का नाम दर्ज करें। A4 या US Letter पर 6, 10 या 14 पंक्तियाँ चुनें।",
+      },
+      id: {
+        name: "Daftar Obat Siap Cetak",
+        description:
+          "Cetak formulir daftar obat untuk dibawa saat periksa ke dokter. Catat dosis, jadwal, alergi, dan pemberi resep. Pilih 6, 10, atau 14 baris pada kertas A4 atau US Letter.",
+      },
+      it: {
+        name: "Lista dei farmaci da stampare",
+        description:
+          "Stampa una scheda da compilare per la visita medica con dosi, orari, allergie e nomi dei prescrittori. Scegli 6, 10 o 14 righe in formato A4 o Letter USA.",
+      },
+      ja: {
+        name: "印刷用のお薬リスト",
+        description:
+          "受診時に持参するお薬リストの記入用紙を印刷できます。1回量、使用時刻、アレルギー、処方医などを記入できます。A4 または米国レター（US Letter）で 6・10・14 行から選べます。",
+      },
+      ko: {
+        name: "인쇄용 복용 약 목록",
+        description:
+          "진료 시 가져갈 빈 약 목록을 인쇄하세요. 한 번에 쓰는 양, 사용 시간, 알레르기, 처방 의사 등을 적을 수 있습니다. A4 또는 미국 레터(US Letter) 용지에 6행, 10행, 14행 중 하나를 선택하세요.",
+      },
+      ms: {
+        name: "Senarai Ubat untuk Dicetak",
+        description:
+          "Cetak borang senarai ubat untuk dibawa semasa berjumpa doktor. Catat dos, waktu pengambilan, alahan dan pemberi preskripsi. Pilih 6, 10 atau 14 baris pada kertas A4 atau US Letter.",
+      },
+      nl: {
+        name: "Medicatieoverzicht om af te drukken",
+        description:
+          "Print een leeg medicatieoverzicht voor je doktersbezoek met ruimte voor doseringen, tijdstippen, allergieën en voorschrijvers. Kies 6, 10 of 14 regels op A4 of US Letter.",
+      },
+      no: {
+        name: "Medisinliste til utskrift",
+        description:
+          "Skriv ut en tom medisinliste til legetimen med plass til doser, tidspunkt, allergier og hvem som har skrevet ut medisinene. Velg 6, 10 eller 14 rader på A4 eller US Letter.",
+      },
+      pl: {
+        name: "Lista przyjmowanych leków do druku",
+        description:
+          "Wydrukuj na wizytę u lekarza pustą listę leków z miejscem na dawki, pory przyjmowania, alergie i dane lekarzy przepisujących leki. Wybierz 6, 10 lub 14 wierszy na A4 lub US Letter.",
+      },
+      pt: {
+        name: "Lista de medicamentos para imprimir",
+        description:
+          "Imprima uma ficha em branco para a consulta médica. Anote doses, horários, alergias e quem receitou cada medicamento. Escolha 6, 10 ou 14 linhas em papel A4 ou Carta.",
+      },
+      ru: {
+        name: "Список лекарств для печати",
+        description:
+          "Распечатайте пустой бланк для визита к врачу. Укажите дозы, время приёма, аллергии и кто назначил препараты. Выберите 6, 10 или 14 строк на листе A4 или US Letter.",
+      },
+      sv: {
+        name: "Läkemedelslista att skriva ut",
+        description:
+          "Skriv ut en tom läkemedelslista inför läkarbesöket med plats för doser, tider, allergier och förskrivare. Välj 6, 10 eller 14 rader på A4 eller US Letter.",
+      },
+      th: {
+        name: "แบบพิมพ์รายการยาที่ใช้อยู่",
+        description:
+          "พิมพ์แบบฟอร์มเปล่าไว้จดรายการยาเมื่อไปพบแพทย์ มีช่องระบุปริมาณที่ใช้ เวลาใช้ยา ประวัติแพ้ และผู้สั่งยา เลือก 6, 10 หรือ 14 แถว บนกระดาษ A4 หรือ US Letter",
+      },
+      tr: {
+        name: "Yazdırılabilir ilaç listesi",
+        description:
+          "Doktor randevunuz için dozları, kullanım saatlerini, alerjileri ve reçete yazan hekimleri not edebileceğiniz boş bir liste yazdırın. A4 veya ABD Letter boyutunda 6, 10 ya da 14 satır seçin.",
+      },
+      vi: {
+        name: "Danh sách thuốc đang dùng để in",
+        description:
+          "In mẫu danh sách thuốc mang theo khi đi khám, có chỗ ghi liều mỗi lần, giờ dùng, dị ứng và người kê đơn. Chọn 6, 10 hoặc 14 dòng trên giấy A4 hoặc US Letter.",
+      },
+      "zh-CN": {
+        name: "可打印的用药清单",
+        description:
+          "打印就诊用的空白用药清单，手写每次用量、用药时间、过敏反应和开方医生等信息。支持 A4 或美式信纸（US Letter），每页可选 6、10 或 14 行。",
+      },
+      "zh-TW": {
+        name: "可列印的用藥清單",
+        description:
+          "列印看診用的空白用藥清單，手寫每次用量、用藥時間、過敏反應及開藥醫師等資訊。可選 A4 或美式信紙（US Letter），每頁 6、10 或 14 列。",
+      },
+    },
+    relatedTools: [
+      "printable-medication-tracker",
+      "printable-blood-pressure-log",
+      "emergency-contact-card-maker",
     ],
   },
   "printable-medication-tracker": {

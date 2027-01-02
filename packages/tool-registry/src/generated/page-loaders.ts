@@ -1628,6 +1628,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/printable-home-inventory/page"),
   "printable-hundreds-chart": () =>
     import("@tool/printable-hundreds-chart/page"),
+  "printable-medication-list": () =>
+    import("@tool/printable-medication-list/page"),
   "printable-medication-tracker": () =>
     import("@tool/printable-medication-tracker/page"),
   "printable-mileage-log": () => import("@tool/printable-mileage-log/page"),

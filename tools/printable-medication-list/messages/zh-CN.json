@@ -1,0 +1,18 @@
+{
+  "paper": "纸张大小",
+  "letter": "美式信纸（US Letter）",
+  "rows": "每页行数",
+  "print": "打印或保存为 PDF",
+  "hint": "打印后请用笔填写。行数越少，每行的书写空间越大。",
+  "title": "当前用药清单",
+  "name": "姓名",
+  "updated": "更新日期",
+  "allergies": "过敏原及反应",
+  "pharmacy": "药房及电话",
+  "medicine": "药名及规格",
+  "dose": "每次用量",
+  "when": "时间及频率",
+  "reason": "用药原因",
+  "prescriber": "开方医生",
+  "notes": "备注和问题"
+}

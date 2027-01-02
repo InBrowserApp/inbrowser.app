@@ -6174,6 +6174,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Yazdırılabilir ilaç listesi",
+    slug: "printable-medication-list",
+  },
+  {
+    category: "document",
     name: "Yazdırılabilir ilaç takip çizelgesi",
     slug: "printable-medication-tracker",
   },

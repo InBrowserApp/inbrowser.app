@@ -1,0 +1,18 @@
+{
+  "paper": "Tamaño del papel",
+  "letter": "Carta (EE. UU.)",
+  "rows": "Filas por página",
+  "print": "Imprimir o guardar como PDF",
+  "hint": "Rellena la hoja impresa a mano. Elige menos filas si necesitas más espacio para escribir.",
+  "title": "Medicación actual",
+  "name": "Nombre",
+  "updated": "Actualización",
+  "allergies": "Alergias y reacciones",
+  "pharmacy": "Farmacia y teléfono",
+  "medicine": "Medicamento y concentración",
+  "dose": "Cantidad por toma",
+  "when": "Horario y frecuencia",
+  "reason": "Motivo",
+  "prescriber": "Quién lo recetó",
+  "notes": "Notas y preguntas"
+}

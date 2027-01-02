@@ -1,0 +1,18 @@
+{
+  "paper": "Papierformat",
+  "letter": "US Letter",
+  "rows": "Zeilen pro Seite",
+  "print": "Drucken oder als PDF speichern",
+  "hint": "Fülle den Ausdruck von Hand aus. Weniger Zeilen lassen mehr Platz zum Schreiben.",
+  "title": "Aktuelle Medikamente",
+  "name": "Name",
+  "updated": "Stand vom",
+  "allergies": "Allergien und Reaktionen",
+  "pharmacy": "Apotheke und Telefon",
+  "medicine": "Medikament und Stärke",
+  "dose": "Menge je Gabe",
+  "when": "Wann und wie oft",
+  "reason": "Grund",
+  "prescriber": "Verordnet von",
+  "notes": "Notizen und Fragen"
+}
