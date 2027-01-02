@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de ángulos de conicidad",
+  "description": "Calcula el semiángulo y el ángulo total del cono a partir de dos diámetros y la longitud axial o de la conicidad. Obtén la variación del diámetro por pulgada y por pie para torno y CAD."
+}

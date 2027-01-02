@@ -2048,6 +2048,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "tank-volume-calculator": () => import("@tool/tank-volume-calculator/page"),
   "tap-drill-size-calculator": () =>
     import("@tool/tap-drill-size-calculator/page"),
+  "taper-angle-calculator": () => import("@tool/taper-angle-calculator/page"),
   "tcx-to-csv-converter": () => import("@tool/tcx-to-csv-converter/page"),
   "tcx-viewer": () => import("@tool/tcx-viewer/page"),
   "telegram-chat-to-csv-converter": () =>

@@ -7723,6 +7723,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "tap-drill-size-calculator",
   },
   {
+    category: "3d-cad",
+    name: "Kalkulator kąta stożka",
+    slug: "taper-angle-calculator",
+  },
+  {
     category: "spreadsheet",
     name: "Konwerter TCX na CSV",
     slug: "tcx-to-csv-converter",
