@@ -8,7 +8,7 @@ La [guía de porciones de Wilton](https://blog.wilton.com/cake-baking-serving-gu
 
 Para una fiesta, corta un círculo a 2 pulgadas del borde. Divide el anillo exterior en **12 porciones** y el centro en **4 porciones triangulares**. En total salen **16 porciones**. Para una boda, las porciones son más pequeñas. Salen 18 del anillo y 6 del centro, en total **24 porciones**.
 
-La calculadora divide el radio en tramos iguales de unas 2 pulgadas. Redondea el número de tramos al entero más cercano, con un mínimo de uno. Divide el área de cada zona entre el área de referencia y redondea cada resultado hacia abajo. El tamaño de las porciones puede variar ligeramente entre anillos y las exteriores llevan más cobertura por el borde. El esquema es orientativo y no está a tamaño real.
+La calculadora divide el radio en tramos iguales de unas 2 pulgadas. Redondea el número de tramos al entero más cercano, con un mínimo de uno. Divide el área de cada zona entre el área de referencia y redondea cada resultado hacia abajo. El tamaño de las porciones puede variar entre anillos y las exteriores llevan más cobertura por el borde. El esquema es orientativo y no está a tamaño real. La estimación corresponde al corte ilustrado. Con otros cortes podrían salir más porciones. Al cambiar el número de zonas, una tarta más grande puede dar menos porciones. Por ejemplo, para una fiesta, una tarta de 9,99 pulgadas dividida en dos zonas da 25 porciones. Con 10 pulgadas y tres zonas salen 24.
 
 ## Cómo cortar una tarta rectangular de 13 × 9 pulgadas
 

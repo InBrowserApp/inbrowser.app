@@ -8,7 +8,7 @@ La [guida alle porzioni di Wilton](https://blog.wilton.com/cake-baking-serving-g
 
 Per una festa, taglia un cerchio a 2 pollici dal bordo. Dividi l’anello esterno in **12 fette** e il centro in **4 spicchi**. Ottieni così **16 porzioni**. Per un matrimonio, con fette più piccole, ne ricavi 18 dall’anello e 6 dal centro, per un totale di **24 porzioni**.
 
-Il calcolatore divide il raggio in segmenti uguali di circa 2 pollici, arrotondandone il numero all’intero più vicino, con un minimo di un segmento. Divide l’area di ogni zona per l’area di riferimento di una porzione e arrotonda ogni risultato per difetto. Le fette possono variare leggermente da un anello all’altro e quelle esterne hanno più glassa sul bordo. Lo schema è indicativo e non è a grandezza naturale.
+Il calcolatore divide il raggio in segmenti uguali di circa 2 pollici, arrotondandone il numero all’intero più vicino, con un minimo di un segmento. Divide l’area di ogni zona per l’area di riferimento di una porzione e arrotonda ogni risultato per difetto. Le fette possono variare da un anello all’altro e quelle esterne hanno più glassa sul bordo. Lo schema è indicativo e non è a grandezza naturale. La stima vale per il taglio illustrato. Con altri tagli si possono ottenere più porzioni. Quando cambia il numero di zone, una torta più grande può dare meno porzioni. Per esempio, per una festa, da una torta di 9,99 pollici divisa in due zone si ricavano 25 porzioni. A 10 pollici, con tre zone, se ne ricavano 24.
 
 ## Come tagliare una torta rettangolare da 13 × 9 pollici
 

@@ -7,16 +7,16 @@ afterEach(cleanup)
 test("counts party and wedding slices separately for each circular band", () => {
   expect(plan("round", "in", "party", 8, 8)).toMatchObject({
     total: 16,
-    rings: [4, 12],
-    band: 2,
+    rings: [12, 4],
+    diameter: 8,
   })
   expect(plan("round", "cm", "wedding", 20.32, 20.32)).toMatchObject({
     total: 24,
-    rings: [6, 18],
-    band: 5.08,
+    rings: [18, 6],
+    diameter: 20.32,
   })
   expect(plan("round", "cm", "party", 15.24, 15.24)).toMatchObject({
-    rings: [2, 7],
+    rings: [7, 2],
   })
 })
 test("chooses the better grid in either orientation and includes exact metric fits", () => {
@@ -108,4 +108,16 @@ test("keeps separate shape and unit drafts and resets the cut plan", () => {
   expect(status.textContent).toContain("6 × 9")
   fireEvent.click(screen.getByRole("button", { name: m.reset }))
   expect(status.textContent).toContain("12 + 4")
+})
+test("rounds half steps up for displayed ring widths and grid spacing", () => {
+  const { edit, status, select } = setup()
+  edit("10.11")
+  expect(status.textContent).toContain("1.69 in")
+  edit("9.99")
+  expect(status.querySelector("strong")?.textContent).toBe("25")
+  edit("10")
+  expect(status.querySelector("strong")?.textContent).toBe("24")
+  select(m.shape, "rectangle")
+  edit("12.45")
+  expect(status.textContent).toContain("2.08 × 1.5 in")
 })

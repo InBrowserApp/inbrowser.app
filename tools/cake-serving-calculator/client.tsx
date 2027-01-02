@@ -49,6 +49,9 @@ export default function CakeServingCalculator({
   const result =
     size && depth ? plan(shape, unit, portion, size, depth) : undefined
   const fmt = new Intl.NumberFormat(lang, { maximumFractionDigits: 2 }).format
+  // Round the cut spacing in hundredths so exact half steps round up.
+  const spacing = (side: number, count: number) =>
+    Math.round(Math.round(side * 100) / count) / 100
   const dimensions = (x: number, y: number) =>
     fmt(x) + " × " + fmt(y) + " " + unit
   const inch = unit === "cm" ? 2.54 : 1
@@ -68,8 +71,8 @@ export default function CakeServingCalculator({
         [
           m.slice,
           dimensions(
-            result.width / result.columns,
-            result.height / result.rows
+            spacing(result.width, result.columns),
+            spacing(result.height, result.rows)
           ),
         ]
       )
@@ -81,18 +84,20 @@ export default function CakeServingCalculator({
       }
     } else {
       details.push(
-        [m.rings, [...result.rings].reverse().map(fmt).join(" + ")],
-        [m.band, fmt(result.band) + " " + unit]
+        [m.rings, result.rings.map(fmt).join(" + ")],
+        [
+          m.band,
+          fmt(spacing(result.diameter, 2 * result.rings.length)) + " " + unit,
+        ]
       )
       guide = m.roundGuide
     }
   }
+  function isolate(value: string) {
+    return lang === "ar" || lang === "he" ? "\u2066" + value + "\u2069" : value
+  }
   function line(key: string, value: string) {
-    return (
-      key +
-      " " +
-      (lang === "ar" || lang === "he" ? "\u2066" + value + "\u2069" : value)
-    )
+    return key + " " + isolate(value)
   }
   const copy = result?.total
     ? [
@@ -144,7 +149,10 @@ export default function CakeServingCalculator({
             role="alert"
             id={id + key + "error"}
           >
-            {m.sizeError.replace("{max}", fmt(maximum[unit]) + " " + unit)}
+            {m.sizeError.replace(
+              "{max}",
+              isolate(fmt(maximum[unit]) + " " + unit)
+            )}
           </p>
         )}
       </div>

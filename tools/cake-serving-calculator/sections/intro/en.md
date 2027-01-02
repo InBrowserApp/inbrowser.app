@@ -8,7 +8,9 @@ The [Wilton cake serving guide](https://blog.wilton.com/cake-baking-serving-guid
 
 For party portions, cut a circle 2 inches in from the edge. Divide the outer ring into **12 pieces** and the center into **4 wedges**. That gives **16 servings**. For smaller wedding portions, the same two regions give 18 and 6 pieces, or **24 servings**.
 
-The calculator divides the radius into equal bands about 2 inches wide, rounding the number of bands to the nearest whole number with a minimum of one. It divides each band’s area by the target area and rounds down separately. Pieces can differ slightly between rings, and the outer pieces have more edge frosting. The diagram is a guide, not a full-size template.
+The calculator divides the radius into equal bands about 2 inches wide, rounding the number of bands to the nearest whole number with a minimum of one. It divides each band’s area by the target area and rounds down separately. Pieces can differ in size between rings, and the outer pieces have more edge frosting. Use the diagram as a guide. It is not drawn to actual size.
+
+The count applies to the cuts shown. Other layouts may yield more servings. When the number of rings changes, a larger cake can even yield fewer portions. For example, a 9.99-inch cake gives 25 party portions with two bands, but at 10 inches three bands give 24.
 
 ## How to cut a 13 × 9 inch sheet cake
 

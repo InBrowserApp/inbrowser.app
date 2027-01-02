@@ -8,7 +8,7 @@ Le [guide des parts de gâteau de Wilton](https://blog.wilton.com/cake-baking-se
 
 Pour une fête, découpez un cercle à 2 pouces du bord. Divisez la couronne extérieure en **12 parts** et le centre en **4 quartiers**. Vous obtenez **16 parts**. Pour un mariage, les parts plus petites permettent d’en faire 18 dans la couronne et 6 au centre, soit **24 parts**.
 
-Le calculateur divise le rayon en segments égaux d’environ 2 pouces. Il arrondit leur nombre à l’entier le plus proche, avec un minimum d’un segment. Il divise la surface de chaque zone par la surface visée pour une part et arrondit chaque résultat à l’entier inférieur. La taille des parts peut varier légèrement d’une couronne à l’autre. Les parts du bord ont davantage de glaçage. Le schéma sert de repère et n’est pas à taille réelle.
+Le calculateur divise le rayon en segments égaux d’environ 2 pouces. Il arrondit leur nombre à l’entier le plus proche, avec un minimum d’un segment. Il divise la surface de chaque zone par la surface visée pour une part et arrondit chaque résultat à l’entier inférieur. La taille des parts peut varier d’une couronne à l’autre. Les parts du bord ont davantage de glaçage. Le schéma sert de repère et n’est pas à taille réelle. L’estimation correspond à la découpe illustrée. Une autre découpe peut donner davantage de parts. Quand le nombre de zones change, un gâteau plus grand peut donner moins de parts. Pour une fête, par exemple, un gâteau de 9,99 pouces divisé en deux zones donne 25 parts. À 10 pouces, les trois zones donnent 24 parts.
 
 ## Comment découper un gâteau rectangulaire de 13 × 9 pouces
 

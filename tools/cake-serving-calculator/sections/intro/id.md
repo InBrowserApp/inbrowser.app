@@ -8,7 +8,9 @@ Ukur permukaan atas kue yang sudah jadi. Untuk kue bulat, ukur diameter melalui 
 
 Untuk porsi pesta, potong membentuk lingkaran sejauh 2 inci dari tepi ke arah dalam. Bagi cincin luar menjadi **12 potong** dan bagian tengah menjadi **4 iris**. Hasilnya **16 porsi**. Untuk porsi pernikahan yang lebih kecil, buat 18 potong di cincin luar dan 6 di tengah sehingga totalnya **24 porsi**.
 
-Kalkulator membagi jari-jari menjadi beberapa bagian sama lebar, masing-masing sekitar 2 inci. Jumlah bagian dibulatkan ke bilangan bulat terdekat, minimal satu. Luas setiap bagian dibagi dengan luas target per porsi, lalu setiap hasil dibulatkan ke bawah secara terpisah. Ukuran potongan antarcincin bisa sedikit berbeda. Potongan terluar mendapat lebih banyak krim dari sisi kue. Diagram hanya sebagai panduan dan tidak berskala penuh.
+Kalkulator membagi jari-jari menjadi beberapa bagian sama lebar, masing-masing sekitar 2 inci. Jumlah bagian dibulatkan ke bilangan bulat terdekat, minimal satu. Luas setiap bagian dibagi dengan luas target per porsi, lalu setiap hasil dibulatkan ke bawah secara terpisah. Ukuran potongan antarcincin bisa berbeda. Potongan terluar mendapat lebih banyak krim dari sisi kue. Diagram hanya sebagai panduan dan tidak berskala penuh.
+
+Perkiraan ini berlaku untuk pola potong pada diagram. Pola lain bisa menghasilkan lebih banyak porsi. Saat jumlah cincin berubah, kue yang lebih besar bisa menghasilkan lebih sedikit porsi. Misalnya, kue berdiameter 9,99 inci dengan dua zona menghasilkan 25 porsi pesta, sedangkan kue berdiameter 10 inci dengan tiga zona menghasilkan 24 porsi.
 
 ## Cara memotong kue persegi panjang 13 × 9 inci
 

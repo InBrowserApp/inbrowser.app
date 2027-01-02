@@ -34,7 +34,7 @@ export function Diagram({ plan, label }: { plan: Plan; label: string }) {
       viewBox="-102 -102 204 204"
       strokeWidth={0.72}
     >
-      {[...plan.rings].reverse().map((count, i) => {
+      {plan.rings.map((count, i) => {
         const outer = (100 * (n - i)) / n
         const inner = (100 * (n - i - 1)) / n
         return (

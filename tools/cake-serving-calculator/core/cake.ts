@@ -38,11 +38,11 @@ export function plan(
     )
     const band = radius / bands
     const rings = Array.from({ length: bands }, (_, i) =>
-      Math.floor((Math.PI * band ** 2 * (2 * i + 1)) / (short * long))
+      Math.floor((Math.PI * band ** 2 * (2 * (bands - i) - 1)) / (short * long))
     )
     return {
       kind: "round" as const,
-      band,
+      diameter: size,
       rings,
       total: rings.reduce((a, b) => a + b, 0),
     }

@@ -8,7 +8,9 @@ Ukur permukaan atas kek yang sudah siap. Untuk kek bulat, ukur diameter melalui 
 
 Untuk hidangan parti, potong satu bulatan pada jarak 2 inci dari tepi ke arah dalam. Bahagikan gelang luar kepada **12 potong** dan bahagian tengah kepada **4 baji**. Hasilnya ialah **16 hidangan**. Untuk hidangan perkahwinan yang lebih kecil, buat 18 potongan di gelang luar dan 6 di tengah untuk mendapatkan **24 hidangan**.
 
-Kalkulator membahagikan jejari kepada beberapa bahagian yang sama lebar, kira-kira 2 inci setiap satu. Bilangan bahagian dibundarkan kepada nombor bulat terdekat dengan minimum satu. Luas setiap bahagian dibahagi dengan luas sasaran setiap hidangan dan hasilnya dibundarkan ke bawah secara berasingan. Saiz potongan mungkin berbeza sedikit antara gelang. Potongan paling luar mendapat lebih banyak aising dari tepi kek. Rajah ini sekadar panduan dan tidak mengikut saiz sebenar.
+Kalkulator membahagikan jejari kepada beberapa bahagian yang sama lebar, kira-kira 2 inci setiap satu. Bilangan bahagian dibundarkan kepada nombor bulat terdekat dengan minimum satu. Luas setiap bahagian dibahagi dengan luas sasaran setiap hidangan dan hasilnya dibundarkan ke bawah secara berasingan. Saiz potongan mungkin berbeza antara gelang. Potongan paling luar mendapat lebih banyak aising dari tepi kek. Rajah ini sekadar panduan dan tidak mengikut saiz sebenar.
+
+Anggaran ini berdasarkan potongan dalam rajah. Susunan lain mungkin menghasilkan lebih banyak hidangan. Apabila bilangan gelang berubah, kek yang lebih besar boleh menghasilkan lebih sedikit hidangan. Contohnya, kek berdiameter 9.99 inci yang dibahagikan kepada dua zon menghasilkan 25 hidangan parti, manakala kek berdiameter 10 inci dengan tiga zon menghasilkan 24 hidangan.
 
 ## Cara memotong kek segi empat tepat berukuran 13 × 9 inci
 

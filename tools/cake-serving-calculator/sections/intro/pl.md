@@ -8,7 +8,7 @@ Zmierz gotowy tort od góry. W przypadku okrągłego tortu zmierz średnicę prz
 
 Na przyjęcie wytnij okrąg w odległości 2 cali od brzegu. Podziel zewnętrzny pierścień na **12 kawałków**, a środek na **4 kliny**. Otrzymasz **16 porcji**. Przy mniejszych porcjach weselnych te same części tortu dają 18 i 6 kawałków, czyli **24 porcje**.
 
-Kalkulator dzieli promień na równe odcinki o długości około 2 cali. Ich liczbę zaokrągla do najbliższej liczby całkowitej, przyjmując co najmniej jeden odcinek. Powierzchnię każdego pierścienia i środka dzieli przez docelową powierzchnię porcji, a każdy wynik osobno zaokrągla w dół. Kawałki z różnych pierścieni mogą się nieco różnić wielkością. Te zewnętrzne mają więcej kremu z brzegu. Schemat jest poglądowy i nie zachowuje rzeczywistej skali.
+Kalkulator dzieli promień na równe odcinki o długości około 2 cali. Ich liczbę zaokrągla do najbliższej liczby całkowitej, przyjmując co najmniej jeden odcinek. Powierzchnię każdego pierścienia i środka dzieli przez docelową powierzchnię porcji, a każdy wynik osobno zaokrągla w dół. Kawałki z różnych pierścieni mogą się różnić wielkością. Te zewnętrzne mają więcej kremu z brzegu. Schemat jest poglądowy i nie zachowuje rzeczywistej skali. Szacunek dotyczy pokazanego sposobu krojenia i nie określa maksymalnej liczby porcji. Gdy zmienia się liczba pierścieni, większy tort może dać mniej porcji. Przy średnicy 9,99 cala podział na dwie strefy daje 25 porcji na przyjęcie, a przy 10 calach podział na trzy strefy daje 24.
 
 ## Jak pokroić ciasto z blachy o wymiarach 13 × 9 cali?
 

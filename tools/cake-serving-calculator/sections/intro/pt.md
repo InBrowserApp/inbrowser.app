@@ -8,7 +8,7 @@ O [guia de porções da Wilton](https://blog.wilton.com/cake-baking-serving-guid
 
 Para uma festa, corte um círculo a 2 polegadas da borda. Divida o anel externo em **12 fatias** e o centro em **4 fatias triangulares**. O bolo rende **16 porções**. Com as fatias menores de casamento, o anel rende 18 e o centro rende 6, totalizando **24 porções**.
 
-A calculadora divide o raio em faixas iguais de cerca de 2 polegadas. Arredonda o número de faixas para o inteiro mais próximo, com um mínimo de uma faixa. Depois divide a área de cada região pela área de referência de uma fatia e arredonda cada resultado para baixo. O tamanho das fatias pode variar um pouco de um anel para outro. As fatias da borda têm mais cobertura. O desenho serve de guia e não está em tamanho real.
+A calculadora divide o raio em faixas iguais de cerca de 2 polegadas. Arredonda o número de faixas para o inteiro mais próximo, com um mínimo de uma faixa. Depois divide a área de cada região pela área de referência de uma fatia e arredonda cada resultado para baixo. O tamanho das fatias pode variar de um anel para outro. As fatias da borda têm mais cobertura. O desenho serve de guia e não está em tamanho real. A estimativa vale para o corte ilustrado. Outros cortes podem render mais fatias. Quando o número de faixas muda, um bolo maior pode render menos porções. Por exemplo, para uma festa, um bolo de 9,99 polegadas dividido em duas faixas rende 25 porções. Com 10 polegadas e três faixas, rende 24.
 
 ## Como cortar um bolo retangular de 13 × 9 polegadas
 

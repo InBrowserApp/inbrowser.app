@@ -8,7 +8,7 @@ Der [Portionsleitfaden von Wilton](https://blog.wilton.com/cake-baking-serving-g
 
 Schneide für Partyportionen im Abstand von 2 Zoll zum Rand einen Kreis. Teile den äußeren Ring in **12 Stücke** und die Mitte in **4 Tortenviertel**. Das ergibt **16 Portionen**. Für kleinere Hochzeitsportionen ergeben dieselben Bereiche 18 und 6 Stücke, also **24 Portionen**.
 
-Der Rechner teilt den Radius in gleich breite Abschnitte von etwa 2 Zoll. Er rundet die Anzahl auf die nächste ganze Zahl, mindestens auf eins. Für jeden Ring und die Mitte teilt er die Fläche durch die gewünschte Fläche pro Stück und rundet einzeln ab. Die Stückgrößen können je nach Ring leicht variieren. Die äußeren Stücke haben mehr Creme vom Rand. Der Schnittplan dient zur Orientierung und ist keine Schablone in Originalgröße.
+Der Rechner teilt den Radius in gleich breite Abschnitte von etwa 2 Zoll. Er rundet die Anzahl auf die nächste ganze Zahl, mindestens auf eins. Für jeden Ring und die Mitte teilt er die Fläche durch die gewünschte Fläche pro Stück und rundet einzeln ab. Die Stückgrößen können je nach Ring variieren. Die äußeren Stücke haben mehr Creme vom Rand. Der Schnittplan dient zur Orientierung und ist keine Schablone in Originalgröße. Die Schätzung gilt für den gezeigten Schnittplan und gibt keine Höchstzahl an. Ändert sich die Anzahl der Ringe, kann eine größere Torte weniger Portionen ergeben. Bei 9,99 Zoll Durchmesser ergeben zwei Bereiche 25 Partyportionen, bei 10 Zoll ergeben drei Bereiche 24.
 
 ## So schneidest du einen Blechkuchen von 13 × 9 Zoll
 

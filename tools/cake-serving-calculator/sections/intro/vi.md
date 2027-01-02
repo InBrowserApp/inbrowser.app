@@ -8,7 +8,7 @@ Theo [hướng dẫn chia phần bánh của Wilton](https://blog.wilton.com/cak
 
 Với tiệc thường, đo từ mép bánh vào 2 inch rồi cắt theo một đường tròn. Chia đều vòng ngoài thành 12 miếng và phần giữa thành 4 miếng hình quạt, tổng cộng 16 phần. Với tiệc cưới, mỗi phần nhỏ hơn nên hai vùng này lần lượt chia được 18 và 6 miếng, tổng cộng 24 phần.
 
-Công cụ chia bán kính thành các đoạn bằng nhau dài khoảng 2 inch, làm tròn số đoạn đến số nguyên gần nhất và lấy tối thiểu một đoạn. Diện tích từng vòng và phần giữa được chia riêng cho diện tích dự kiến của một phần rồi làm tròn xuống. Kích thước miếng bánh có thể chênh lệch đôi chút giữa các vòng. Các miếng ở vòng ngoài có nhiều kem phủ bên hông hơn. Sơ đồ chỉ minh họa cách cắt, không thể dùng làm khuôn theo kích thước thật.
+Công cụ chia bán kính thành các đoạn bằng nhau dài khoảng 2 inch, làm tròn số đoạn đến số nguyên gần nhất và lấy tối thiểu một đoạn. Diện tích từng vòng và phần giữa được chia riêng cho diện tích dự kiến của một phần rồi làm tròn xuống. Kích thước miếng bánh có thể chênh lệch giữa các vòng. Các miếng ở vòng ngoài có nhiều kem phủ bên hông hơn. Sơ đồ chỉ minh họa cách cắt, không thể dùng làm khuôn theo kích thước thật. Số phần ước tính áp dụng cho cách cắt trong hình, không phải số phần tối đa có thể chia. Khi số vòng thay đổi, bánh lớn hơn có thể chia được ít phần hơn. Ví dụ, với tiệc thường, bánh đường kính 9,99 inch chia thành hai vòng được 25 phần, còn bánh đường kính 10 inch chia thành ba vòng được 24 phần.
 
 ## Cách cắt bánh hình chữ nhật 13 × 9 inch
 

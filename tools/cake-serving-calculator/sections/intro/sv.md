@@ -8,7 +8,7 @@ Mät den färdiga tårtans ovansida. Mät diametern genom mitten på en rund tå
 
 För festbitar skär du en cirkel 2 tum innanför kanten. Dela den yttre ringen i **12 bitar** och mitten i **4 klyftor**. Det ger **16 portioner**. För mindre bröllopsbitar ger samma områden 18 och 6 bitar, totalt **24 portioner**.
 
-Kalkylatorn delar radien i lika breda fält på cirka 2 tum. Antalet avrundas till närmaste heltal med minst ett fält. Arean för varje ring och mittpartiet delas med önskad area per bit och varje resultat avrundas nedåt. Bitarnas storlek kan variera något mellan ringarna. De yttersta bitarna har mer glasyr från kanten. Skärschemat är en vägledning och visas inte i naturlig storlek.
+Kalkylatorn delar radien i lika breda fält på cirka 2 tum. Antalet avrundas till närmaste heltal med minst ett fält. Arean för varje ring och mittpartiet delas med önskad area per bit och varje resultat avrundas nedåt. Bitarnas storlek kan variera mellan ringarna. De yttersta bitarna har mer glasyr från kanten. Skärschemat är en vägledning och visas inte i naturlig storlek. Beräkningen gäller det visade skärschemat och anger inget maxantal. När antalet ringar ändras kan en större tårta ge färre portioner. Vid en diameter på 9,99 tum ger två fält 25 festbitar, medan tre fält vid 10 tum ger 24.
 
 ## Så skär du en långpannetårta på 13 × 9 tum
 

@@ -8,7 +8,7 @@ Pastayı hazırladıktan sonra üst yüzeyini ölçün. Yuvarlak pastada merkezd
 
 Parti porsiyonları için kenardan 2 inç içeride bir daire kesin. Dış halkayı **12 dilime**, ortadaki bölümü **4 üçgen dilime** ayırın. Böylece **16 porsiyon** elde edersiniz. Daha küçük düğün dilimleriyle dış halkadan 18, ortadan 6 dilim çıkar ve toplam **24 porsiyon** elde edilir.
 
-Hesaplama aracı yarıçapı yaklaşık 2 inç genişliğinde eşit bölümlere ayırır. Bölüm sayısını en yakın tam sayıya yuvarlar ve en az bir bölüm kullanır. Her bölümün alanını hedef porsiyon alanına böler ve her sonucu ayrı ayrı aşağı yuvarlar. Dilimlerin boyutu halkalar arasında biraz değişebilir. Dış dilimlerde pastanın kenarındaki kremadan daha fazla bulunur. Şema kesime yardımcı olur ve gerçek boyutlu bir kalıp değildir.
+Hesaplama aracı yarıçapı yaklaşık 2 inç genişliğinde eşit bölümlere ayırır. Bölüm sayısını en yakın tam sayıya yuvarlar ve en az bir bölüm kullanır. Her bölümün alanını hedef porsiyon alanına böler ve her sonucu ayrı ayrı aşağı yuvarlar. Dilimlerin boyutu halkalar arasında değişebilir. Dış dilimlerde pastanın kenarındaki kremadan daha fazla bulunur. Şema kesime yardımcı olur ve gerçek boyutlu bir kalıp değildir. Tahmin şemadaki kesim için geçerlidir. Başka bir kesimle daha fazla porsiyon elde edilebilir. Bölüm sayısı değiştiğinde daha büyük bir pastadan daha az porsiyon çıkabilir. Örneğin parti porsiyonları için 9,99 inç çapındaki pastadan iki bölümde 25 porsiyon çıkarken 10 inç çapındaki pastadan üç bölümde 24 porsiyon çıkar.
 
 ## 13 × 9 inçlik dikdörtgen pasta nasıl kesilir?
 
